@@ -42,15 +42,18 @@ Kommentar Anastasia: Werde ich noch einfügen
 ### 3.1 Datenerhebung (Daten generieren und bearbeiten)
 
 ****A. Beschreibung der zu erhebenden Forschungsdaten****
+
 Voraussetzung: Einverständniserklärungen…
 Folgende Variablen werden erhoben:
 Die Forschungsdaten werden erfasst über …
 Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
 
 ****B. Beschreibung der zu erhebenden Forschungsdaten****
+
 Transkription, Bereinigung, Anonymisierung
 Die statistische Analyse erfolgt mit …
 
 ****C. Maßnahmen zur Qualitätssicherung****
+
 Die Qualität der Daten wird überprüft auf … mittels …
 
