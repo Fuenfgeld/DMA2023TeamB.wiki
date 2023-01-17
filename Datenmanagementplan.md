@@ -26,3 +26,10 @@ to be updated:
 | Geplantes Publikationsdatum / Zeitraum der Datenpublikation  | tbd  |
 | Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)  | tbd  |
 | Datum der Erstellung/Änderung DMP, Version  | tbd  |
+
+## 2. Verantwortlichkeiten (Kontaktdaten)
+
+| Rolle | Name / Kontaktdaten | 
+Kommentar |
+| ------------- | ------------- | ------------- |
+| Forscher | tbd  | tbd  |
