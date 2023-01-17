@@ -15,4 +15,14 @@ to be updated:
 | Projekt ID | tbd  |
 | Projektname  | tbd  |
 | Projekttitel  | tbd |
+| Projektbeschreibung mit Datensatzbeschreibung  | tbd  |
 | Projektlaufzeit  | 17.01.2023 - 28.02.2023  |
+| Forschungsförderer und –programm bzw. Eigenfinanzierung  | Eigenfinanzierung|
+| Projektleiter ICON  | tbd  |
+| Studienleiter (Principal Investigator), falls bekannt ORCID  | tbd  |
+| Zuständige Ethikkommission, Votum  | tbd  |
+| Relevante Policies (falls vorhanden)  | tbd  |
+| Zu beachtende Vorgaben von Dritten, optional  | tbd  |
+| Geplantes Publikationsdatum / Zeitraum der Datenpublikation  | tbd  |
+| Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)  | tbd  |
+| Datum der Erstellung/Änderung DMP, Version  | tbd  |
