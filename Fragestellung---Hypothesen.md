@@ -10,4 +10,4 @@ Da in den Quelldatensätzen aller zur Verfügung gestellten Krankheitscluster Da
 
 **3. Patient:innen, die vor SARS-CoV2-Infektion geimpft wurden und Antikoagulation erhielten, wiesen einen besonders günstigen Erkrankungsverlauf im Vergleich zu Geimpften ohne Antikoagulation bzw. Ungeimpften auf.**
 
-Die Entwicklung der Analysen kann in diesem Wiki und im [**ANTICOVIS**-Master] File nachvollzogen werden. Die Ergebnisse sind unter [Forschungsergebnisse] abrufbar.
+Die Entwicklung des Projekts kann in diesem Wiki und im [**ANTICOVIS**-Master] File nachvollzogen werden. Die Ergebnisse sind unter [Forschungsergebnisse] abrufbar.
