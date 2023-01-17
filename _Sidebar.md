@@ -1,1 +1,1 @@
-* Wiki-HomeWiki-Home
+* [Wiki-Home](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Wiki-Home)
