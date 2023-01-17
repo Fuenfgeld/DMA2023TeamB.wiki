@@ -5,7 +5,7 @@ Die Quell-Datensätze liegen im CSV Format vor und umfassen die Erkrankungen All
 
 Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19](Kommmentar Anastasia: muss noch verlinkt werden) Datensatz analysiert. 
 
-# Struktur des COVID-19 csv Dateien
+# Struktur des COVID-19 csv Datensatzes
 
 | CSV-Datei  | Beschreibung |
 | ------------- | ------------- |
