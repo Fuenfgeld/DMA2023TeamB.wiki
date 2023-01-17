@@ -41,4 +41,4 @@ Kommentar Anastasia: Werde ich noch einfügen
 
 ### 3.1 Datenerhebung (Daten generieren und bearbeiten)
 
-****Beschreibung der zu erhebenden Forschungsdaten
+****Beschreibung der zu erhebenden Forschungsdaten****
