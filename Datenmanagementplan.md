@@ -29,7 +29,6 @@ to be updated:
 
 ## 2. Verantwortlichkeiten (Kontaktdaten)
 
-| Rolle | Name / Kontaktdaten | 
-Kommentar |
+| Rolle | Name / Kontaktdaten | Kommentar |
 | ------------- | ------------- | ------------- |
 | Forscher | tbd  | tbd  |
