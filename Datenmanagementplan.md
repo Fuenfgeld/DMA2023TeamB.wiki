@@ -57,3 +57,27 @@ Die statistische Analyse erfolgt mit …
 
 Die Qualität der Daten wird überprüft auf … mittels …
 
+### 3.2 Datenspeicherung und Datenzugriff
+
+****A. Datenorganisation inklusive Versionierung****
+
+Die Ordnerstruktur ist hierarchisch klar organisiert.
+Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
+<Projektname>_<Datensatzname>_ID_Version
+
+Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
+
+****B. Datenerhaltung (inkl. Speicherung und Backup)****
+
+Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
+Das Backup erfolgt 1mal wöchentlich.
+
+****C. Zugriffssicherheit****
+
+Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
+Beschreibung des Rechtemanagements (Beratung IT?)
+
+
+
+
+
