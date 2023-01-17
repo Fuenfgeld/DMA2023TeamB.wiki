@@ -32,3 +32,6 @@ to be updated:
 | Rolle | Name / Kontaktdaten | Kommentar |
 | ------------- | ------------- | ------------- |
 | Forscher | tbd  | tbd  |
+| DIZ| tbd  | tbd  |
+| Datenmanager | tbd  | tbd  |
+| Externe Partner | tbd  | tbd  |
