@@ -4,6 +4,7 @@ to be updated:
 
 # Inhaltsverzeichnis
 
+Kommentar Anastasia: Werde ich noch einfügen 
 
 
 
@@ -40,4 +41,4 @@ to be updated:
 
 ### 3.1 Datenerhebung (Daten generieren und bearbeiten)
 
-**** Beschreibung der zu erhebenden Forschungsdaten
+****Beschreibung der zu erhebenden Forschungsdaten
