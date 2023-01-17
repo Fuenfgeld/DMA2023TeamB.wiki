@@ -35,3 +35,9 @@ to be updated:
 | DIZ| tbd  | tbd  |
 | Datenmanager | tbd  | tbd  |
 | Externe Partner | tbd  | tbd  |
+
+## 3. Datenmanagement
+
+### 3.1 Datenerhebung (Daten generieren und bearbeiten)
+
+**** Beschreibung der zu erhebenden Forschungsdaten
