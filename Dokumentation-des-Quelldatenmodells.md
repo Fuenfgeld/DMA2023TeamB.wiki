@@ -11,9 +11,20 @@ Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19]
 | ------------- | ------------- |
 | careplans.csv  | Patientenbezogene Daten über Behandlungspläne für Infektionskrankheiten  |
 | conditions.csv  | Patientenbezogene Daten über Symptome und Diagnosen |
-| devices.csv 
-| Patientenbezogene Daten über angewendete Medizinprodukte |
 | devices.csv | Patientenbezogene Daten über angewendete Medizinprodukte |
+| disease.csv | Kommentar Anastasia: Dieses File ist bei mir leer, bei euch auch? |
+| encounters.csv | Patientenbezogene Falldaten |
+| imaging_studies.csv | Kommentar Anastasia: Dieses File ist bei mir leer, bei euch auch? |
+| immunizations.csv | Patientenbezogene Daten über erhaltene Impfungen |
+| medications.csv | Patientenbezogene Daten zur Medikation |
+| observations.csv | Patientenbezogene Daten zu den klinischen Befunden, Vitalzeichen und Laborparameter |
+| organizations.csv | Daten zu den Kliniken und Ambulanzen inklusive Standortdaten |
+| patients.csv | Personenbezogene Patientendaten |
+| payer_transitions.csv | Patientenbezogene Daten zum Versicherungsschutz |
+| payers.csv | Daten der Kostenträgerorganisation |
+| procedures.csv | Patientenbezogene Daten zu Prozeduren und Operationen |
+| providers.csv | Daten zu Leistunsergbringern (Ärztedaten) |
+| supplies.csv |Kommentar Anastasia: Dieses File ist bei mir leer, bei euch auch? |
 
 
 
