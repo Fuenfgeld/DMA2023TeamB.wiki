@@ -1,2 +1,2 @@
-* [Wiki-Home](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Wiki-Home)
+* [Wiki-Home](https://github.com/Fuenfgeld/DMA2023TeamB/wiki)
 * [Fragestellung Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung---Hypothesen)
