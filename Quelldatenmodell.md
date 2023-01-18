@@ -285,6 +285,8 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 
 ### Tabelle _supplies_
 
+| Spaltenname | Datentyp | Eigenschaften |
+| -- | -- | -- |
 | date | DATE |  DEFAULT NULL |
 | patient_id | NVARCHAR(256) | FOREIGN KEY REFERENCES patients (id) |
 | encounter_id | NVARCHAR(256) | FOREIGN KEY REFERENCES tb_encounters (id) |
