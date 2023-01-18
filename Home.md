@@ -7,3 +7,22 @@
 **ANTICOVIS** basiert auf Patient:innendaten, die durch Synthea erzeugt wurden (Walonoski et al. 2017).
 
 Dieses Wiki dient als Dokumentation der Datenverwaltung sowie des Projektverlaufes.
+
+## **Struktur**
+
+### **Administrative Dokumentation**
+
+* [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)
+
+
+### **Technische Dokumentation**
+
+* **[System-Umgebung]**
+* [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell)
+* **[ETL-Prozess]**
+* **[Datenqualität]**
+
+
+### **Wissenschaftliche Erkenntnisse**
+
+* **[Forschungsergebnisse]**
