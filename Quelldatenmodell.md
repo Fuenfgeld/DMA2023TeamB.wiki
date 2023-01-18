@@ -5,7 +5,7 @@ Die Quell-Datensätze liegen im CSV Format vor und umfassen die Erkrankungen All
 
 Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19](Kommmentar Anastasia: muss noch verlinkt werden) Datensatz analysiert. 
 
-# Struktur des COVID-19 csv Datensatzes
+# Struktur des COVID-19 csv Quelldatensatzes
 
 | CSV-Datei  | Beschreibung |
 | ------------- | ------------- |
@@ -31,5 +31,7 @@ Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrank
 * disease.csv
 * imaging_studies.csv
 
+# Implementierung einer Datenbank
 
-
+Für die Implementierung der Datenbank wurde ein Google Colab Notebook, eine Cloud-gehostete Version von Jupyter Notizbuch, verwendet. 
+Hierbei erfolgte ein Import in eine SQLite-Datenbank über ein Python Script. 
