@@ -162,8 +162,8 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 |  Spaltenname | Datentyp | Eigenschaften | 
 | -- | -- | -- | 
 | date | TIMESTAMP |  DEFAULT NULL |
-| patient_id | NVARCHAR(256) | FOREIGN KEY REFERENCES tb_patients (id) |
-| encounter_id | NVARCHAR(256) | FOREIGN KEY REFERENCES tb_encounters (id) |
+| patient_id | NVARCHAR(256) | FOREIGN KEY REFERENCES patients (id) |
+| encounter_id | NVARCHAR(256) | FOREIGN KEY REFERENCES encounters (id) |
 | code | NVARCHAR(256) | PRIMARY KEY |
 | description | NVARCHAR(256) | DEFAULT NULL |
 | value | NVARCHAR(256) |  DEFAULT NULL |
