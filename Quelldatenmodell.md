@@ -26,7 +26,7 @@ Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19]
 | providers.csv | Daten zu Leistunsergbringern (Ärztedaten) |
 | supplies.csv |Kommentar Anastasia: Dieses File ist bei mir leer, bei euch auch? |
 
-Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrankung, manche CSV Dateien enthalten jedoch keine Daten. Für den COVID-19 Datensatz enthalten die folgenden CSV Dateien keinerlei Daten: 
+Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrankung, manche CSV Dateien enthalten jedoch keine Daten. Für den analysierten COVID-19 Datensatz enthalten die folgenden CSV Dateien keinerlei Daten: 
 
 * disease.csv
 * imaging_studies.csv
@@ -35,3 +35,9 @@ Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrank
 
 Für die Implementierung der Datenbank wurde ein Google Colab Notebook, eine Cloud-gehostete Version von Jupyter Notizbuch, verwendet. 
 Hierbei erfolgte der Import der csv Dateien des COVID-19 Datensatzes in eine SQLite-Datenbank über ein Python Script. 
+
+## Quellcode
+
+Der Code zur Implementierung der Datenbank wird unter (hier Link einfügen) dokumentiert. 
+
+
