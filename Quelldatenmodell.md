@@ -221,7 +221,33 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 | Spaltenname | Datentyp | Eigenschaften |
 | -- | -- | -- |
 | patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES patients (id) |
-| start_year | INT | DEFAULT NULL |
-| end_year | INT | DEFAULT NULL |
+| start_year | INT | PRIMARY KEY |
+| end_year | INT | PRIMARY KEY |
 | payer_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES payers (id) |
 | ownership | NVARCHAR(256) | DEFAULT NULL |
+
+### Tabelle _payers_
+
+| Spaltenname | Datentyp | Eigenschaften |
+| -- | -- | -- |
+| id | NVARCHAR(256) | PRIMARY KEY |
+| name | NVARCHAR(256) | DEFAULT NULL |
+| address | NVARCHAR(256) | DEFAULT NULL |
+| city | NVARCHAR(256) | DEFAULT NULL |
+| state_headquartered | NVARCHAR(2) | DEFAULT NULL |
+| zip | NVARCHAR(256) | DEFAULT NULL |
+| phone | NVARCHAR(256) | DEFAULT NULL |
+| amount_covered | NUMERIC(10, 2) | DEFAULT NULL |
+| amount_uncovered | NUMERIC(10, 2) | DEFAULT NULL |
+| revenue | INT | DEFAULT NULL |
+| covered_encounters | INT | DEFAULT NULL |
+| uncovered_encounters | INT | DEFAULT NULL |
+| covered_medications | INT | DEFAULT NULL |
+| uncovered_medications | INT | DEFAULT NULL |
+| covered_procedures | INT | DEFAULT NULL |
+| uncovered_procedures | INT | DEFAULT NULL |
+| covered_immunizations | INT | DEFAULT NULL |
+| uncovered_immunizations | INT | DEFAULT NULL |
+| unique_customers | INT | DEFAULT NULL |
+| qols_avg | NUMERIC(12, 10) | DEFAULT NULL |
+| member_months | INT | DEFAULT NULL |
