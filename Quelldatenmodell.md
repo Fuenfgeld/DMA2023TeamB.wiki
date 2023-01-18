@@ -26,6 +26,10 @@ Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19]
 | providers.csv | Daten zu Leistunsergbringern (Ärztedaten) |
 | supplies.csv |Kommentar Anastasia: Dieses File ist bei mir leer, bei euch auch? |
 
+Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrankung, manche CSV Dateien enthalten jedoch keine Daten. Für den COVID-19 Datensatz enthalten die folgenden CSV Dateien keinerlei Daten: 
+
+* disease.csv
+* imaging_studies.csv
 
 
 
