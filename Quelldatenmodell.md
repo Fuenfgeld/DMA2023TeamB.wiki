@@ -60,4 +60,15 @@ Der Code zur Implementierung der Datenbank wird unter (hier Link einfügen) doku
 | reasondescription | NVARCHAR(256) | DEFAULT NULL |
 | dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 
+### Tabelle _conditions_
+
+| Spaltenname | Datentyp | Eigenschaften |
+| -- | -- | -- |
+| start | DATE | PRIMARY KEY |
+| stop | DATE | PRIMARY KEY |
+| patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES patients (id) |
+| encounter_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES encounters (id) |
+| code | NVARCHAR(256) | PRIMARY KEY |
+| description | NVARCHAR(256) | DEFAULT NULL |
+| dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 
