@@ -1,7 +1,3 @@
-to be updated: 
-* [Wiki-Home](https://github.com/Fuenfgeld/DMA2023TeamB/wiki)
-* [Fragestellung Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung---Hypothesen)
-
 # Inhaltsverzeichnis
 
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#1-administrative-daten)
@@ -18,7 +14,6 @@ to be updated:
 
 
 
-
 ## 1. Administrative Daten 
 
 | Administrative Daten  | Beschreibung |
@@ -28,9 +23,9 @@ to be updated:
 | Projekttitel  | Anticoagulation impact on COVID-19 disease severity |
 | Projektlaufzeit  | 01/2023 - 02/2023  |
 | Forschungsförderung  | Eigenfinanzierung|
-| Projektleiter / Modulleiter | Maximilian Fünfgeld|
-| Studienleiter | n.a. |
-| Zuständige Ethikkommission | n.a. |
+| Projektleitung / Modulleitung | Maximilian Fünfgeld|
+| Studienleitung | TeamB |
+| Zuständige Ethikkommission | N/A |
 
 ### Projektbeschreibung mit Datensatzbeschreibung
 Das ANTICOVIS-Projekt werden synthetische Patient:innendaten retrospektiv analysiert. Eine genuine Neuerhebung von Daten erfolgt nicht. Durch die synthethische Natur der Datengrundlage ist weder eine Einwilligung von Patient:innen zur Teilnahme noch ein Ethikvotum erforderlich.
@@ -46,7 +41,7 @@ Beachte hierzu auch die **[Datenschutzfolgeabschätzung]**.
 
 | Richtlinie | Beschreibung |
 | ------------- | ------------- |
-| Relevante Policies (falls vorhanden)  | tbd  |
+| Relevante Policies | keine  |
 | Geplantes Publikationsdatum / Zeitraum der Datenpublikation  | 17.02.2023 |
 | Geplante Kosten (z.B. für Datenmanagement (FAIRe Daten), Archivierung)  | keine |
 | Datum der Erstellung/ Änderung DMP  | Version 1.2, 18.01.2023 |
@@ -58,7 +53,7 @@ Beachte hierzu auch die **[Datenschutzfolgeabschätzung]**.
 | Geidel, Glenn | Arzt| Universitätsklinikum Hamburg-Eppendorf, Klinik und Poliklinik für Dermatologie und Venerologie, Martinistraße 52, 20246 Hamburg, [glenn.geidel@master-bids.de](glenn.geidel@master-bids.de)|
 | Takoh, Jonathan | Arzt  | Asklepios Klinik Barmbek, Klinik für Allgemein- und Viszeralchirurgie, Rübenkamp 220, 22307 Hamburg, [jonathan.takoh@master-bids.de](jonathan.takoh@master-bids.de)|
 | Viebrock, Anastasia | Consultant  | **tbd  **|
-| n.a. | Datenmanager:in | |
+| n.a. | Datenmanager:in |  |
 | n.a. | Externe Partner |  |
 
 
@@ -85,7 +80,12 @@ Da es sich um synthetische Daten handelt, ist eine umfassende Datenbereinigung n
 
 ****Datenverarbeitung****
 
-Die Qualität der Daten wird überprüft auf … mittels …
+Der Workflow der einzelnen Datenverarbeitungsschritte ist in der [visuellen Projektzusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamB) von ANTICOVIS ersichtlich.
+Die technischen Verarbeitungsschritte sind im ANTICOVIS-Wiki dokumentiert. Im Einzelnen beinhalten diese:
+
+**[# EINZUFÜGEN]**
+
+
 
 ### 3.2 Datenspeicherung und Datenzugriff
 
@@ -119,20 +119,20 @@ Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
 ### 3.4 Data Sharing
 
-****A. Publikation, Verfügbarmachung der Daten****
+****Publikation, Verfügbarmachung der Daten****
 
-Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
+Alle Daten werden verfügbar gemacht. Es bestehen unterschiedliche Zugriffslevel für unterschiedlich "sensitive" Datenebenen. So lasssen sich die noch patientenidentifizierende Merkmale enthaltenden Quelldaten in die höchste "sensitive" Datenebene einstufen. Diese sind ausschließlich den Projektbeteiligten zugänglich. Beim Projektteam (siehe auch Kontaktdaten oben) kann Zugang zu diesen Daten beantragt werden.
+Ferner wurde von letzterer die nieder-"sensitive" Datenebene bereits anonymisierter bzw. irreversibel pseudonymisierter Daten differenziert. Daten dieser Ebene sind öffentlich zugänglich und im Rahmen einer Datenbankdatei [XXX] in einem öffentlichen Google Drive Ordner abgelegt.
+Die Verfügbarmachung und Bereitstellung de Daten erfolgt über das öffentliche GitHub-Repositorium [Fuenfgeld/DMA2023TeamB](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung).
 
-Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.
-Lizenztyp: Creative Commons CC BY Lizenz.
-Urheberrechte: ?
+**Lizenztyp: Creative Commons CC BY Lizenz.**
 
-****B. Langzeitarchivierung****
+**Urheberrechte: ?**
 
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
-Die zu erwartende Gesamtgröße beträgt maximal xx GB.
-Zusätzlich werden alle Daten intern abgelegt unter ….
 
+****Langzeitarchivierung****
+
+Genauere Erläuterungen zur Eignung dieses GitHub-Repositoriums zur (Langzeit-) Archivierung der Daten gemäß allgemein gültiger Standards findet sich in unserer FAIR-basierten Beschreibung des [ANTICOVIS-Archivierungskonzepts](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Archivierung).
 
 
 
