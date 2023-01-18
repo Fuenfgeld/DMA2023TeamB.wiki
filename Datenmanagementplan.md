@@ -52,7 +52,7 @@ Beachte hierzu auch die **[Datenschutzfolgeabschätzung]**.
 | ------------- | ------------- | ------------- |
 | Geidel, Glenn | Arzt| Universitätsklinikum Hamburg-Eppendorf, Klinik und Poliklinik für Dermatologie und Venerologie, Martinistraße 52, 20246 Hamburg, [glenn.geidel@master-bids.de](glenn.geidel@master-bids.de)|
 | Takoh, Jonathan | Arzt  | Asklepios Klinik Barmbek, Klinik für Allgemein- und Viszeralchirurgie, Rübenkamp 220, 22307 Hamburg, [jonathan.takoh@master-bids.de](jonathan.takoh@master-bids.de)|
-| Viebrock, Anastasia | Senior Consultant  | Capgemini Deutschland, Lübecker Straße 128, 22087 Hamburg, Deutschland, [anastasia.viebrock@master-bids.de](anastasia.viebrock@master-bids.de)  |
+| Viebrock, Anastasia | Consultant  | Capgemini Deutschland, Lübecker Straße 128, 22087 Hamburg, Deutschland, [anastasia.viebrock@master-bids.de](anastasia.viebrock@master-bids.de)  |
 | n.a. | Datenmanager:in |  |
 | n.a. | Externe Partner |  |
 
