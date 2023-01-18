@@ -266,7 +266,7 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 | reasoncode | NVARCHAR(256) | DEFAULT NULL |
 | reasondescription | NVARCHAR(256) | DEFAULT NULL |
 
-### Tabelle _procedures_
+### Tabelle _providers_
 
 | Spaltenname | Datentyp | Eigenschaften |
 | -- | -- | -- |
@@ -282,3 +282,12 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 | lat | NUMERIC(8, 6) | DEFAULT NULL |
 | lon | NUMERIC(8, 6) | DEFAULT NULL |
 | utilization | INT | DEFAULT NULL |
+
+### Tabelle _supplies_
+
+| date | DATE |  DEFAULT NULL |
+| patient_id | NVARCHAR(256) | FOREIGN KEY REFERENCES patients (id) |
+| encounter_id | NVARCHAR(256) | FOREIGN KEY REFERENCES tb_encounters (id) |
+| code | NVARCHAR(256) | PRIMARY KEY |
+| description | NVARCHAR(256) | DEFAULT NULL |
+| quantity | INT | DEFAULT NULL |
