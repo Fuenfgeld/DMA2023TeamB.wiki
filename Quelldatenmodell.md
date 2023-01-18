@@ -51,14 +51,11 @@ Der Code zur Implementierung der Datenbank wird unter (hier Link einfügen) doku
 | start | DATE | DEFAULT NULL |
 | stop | DATE | DEFAULT NULL |
 | patient_id | NVARCHAR(256) | FOREIGN KEY REFERENCES patients (id) |
-| patient_dso | NVARCHAR(256) | FOREIGN KEY REFERENCES encounters (dataset_origin) |
 | encounter_id | NVARCHAR(256) | FOREIGN KEY REFERENCES encounters (id) |
-| encounter_dso | NVARCHAR(256) | FOREIGN KEY REFERENCES patients (dataset_origin) |
 | code | NVARCHAR(256) | DEFAULT NULL |
 | description | NVARCHAR(256) | DEFAULT NULL |
 | reasoncode | NVARCHAR(256) | DEFAULT NULL |
 | reasondescription | NVARCHAR(256) | DEFAULT NULL |
-| dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 
 ### Tabelle _conditions_
 
@@ -70,5 +67,4 @@ Der Code zur Implementierung der Datenbank wird unter (hier Link einfügen) doku
 | encounter_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES encounters (id) |
 | code | NVARCHAR(256) | PRIMARY KEY |
 | description | NVARCHAR(256) | DEFAULT NULL |
-| dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 
