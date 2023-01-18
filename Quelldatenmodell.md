@@ -34,4 +34,4 @@ Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrank
 # Implementierung einer Datenbank
 
 Für die Implementierung der Datenbank wurde ein Google Colab Notebook, eine Cloud-gehostete Version von Jupyter Notizbuch, verwendet. 
-Hierbei erfolgte ein Import in eine SQLite-Datenbank über ein Python Script. 
+Hierbei erfolgte der Import der csv Dateien des COVID-19 Datensatzes in eine SQLite-Datenbank über ein Python Script. 
