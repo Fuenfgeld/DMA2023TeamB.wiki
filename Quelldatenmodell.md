@@ -220,9 +220,8 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 
 | Spaltenname | Datentyp | Eigenschaften |
 | -- | -- | -- |
-| patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES tb_patients (id) |
-| start_year | INT | PRIMARY KEY |
-| end_year | INT | PRIMARY KEY |
-| payer_id | NVARCHAR(256) | FOREIGN KEY REFERENCES tb_payers (id) |
+| patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES patients (id) |
+| start_year | INT | DEFAULT NULL |
+| end_year | INT | DEFAULT NULL |
+| payer_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES payers (id) |
 | ownership | NVARCHAR(256) | DEFAULT NULL |
-| dataset_origin | NVARCHAR(256) | PRIMARY KEY |
