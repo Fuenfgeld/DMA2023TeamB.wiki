@@ -40,4 +40,5 @@ Hierbei erfolgte der Import der csv Dateien des COVID-19 Datensatzes in eine SQL
 
 Der Code zur Implementierung der Datenbank wird unter (hier Link einfügen) dokumentiert. 
 
+## Datenmodell
 
