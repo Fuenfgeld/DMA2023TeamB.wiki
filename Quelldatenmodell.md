@@ -216,4 +216,13 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 | healthcare_expenses | NUMERIC(10, 2) | DEFAULT NULL |
 | healthcare_coverage | NUMERIC(10, 2) | DEFAULT NULL |
 
+### Tabelle _payer_transitions_
 
+| Spaltenname | Datentyp | Eigenschaften |
+| -- | -- | -- |
+| patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES tb_patients (id) |
+| start_year | INT | PRIMARY KEY |
+| end_year | INT | PRIMARY KEY |
+| payer_id | NVARCHAR(256) | FOREIGN KEY REFERENCES tb_payers (id) |
+| ownership | NVARCHAR(256) | DEFAULT NULL |
+| dataset_origin | NVARCHAR(256) | PRIMARY KEY |
