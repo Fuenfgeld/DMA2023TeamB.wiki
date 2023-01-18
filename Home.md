@@ -25,4 +25,4 @@ Dieses Wiki dient als Dokumentation der Datenverwaltung sowie des Projektverlauf
 
 ### **Wissenschaftliche Erkenntnisse**
 
-* **[Forschungsergebnisse]**
+* [Forschungsergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Forschungsergebnisse)
