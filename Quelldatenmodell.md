@@ -251,3 +251,34 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 | unique_customers | INT | DEFAULT NULL |
 | qols_avg | NUMERIC(12, 10) | DEFAULT NULL |
 | member_months | INT | DEFAULT NULL |
+
+
+### Tabelle _procedures_
+
+| Spaltenname | Datentyp | Eigenschaften |
+| -- | -- | -- |
+| date | TIMESTAMP | PRIMARY KEY |
+| patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES patients (id) |
+| encounter_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES encounters (id)
+| code | NVARCHAR(256) | PRIMARY KEY |
+| description | NVARCHAR(256) | DEFAULT NULL |
+| base_cost | NUMERIC(10, 2) | DEFAULT NULL |
+| reasoncode | NVARCHAR(256) | DEFAULT NULL |
+| reasondescription | NVARCHAR(256) | DEFAULT NULL |
+
+### Tabelle _procedures_
+
+| Spaltenname | Datentyp | Eigenschaften |
+| -- | -- | -- |
+| id | NVARCHAR(256) | PRIMARY KEY |
+| organization_id | NVARCHAR(256) | FOREIGN KEY REFERENCES organizations (id) |
+| name | NVARCHAR(256) | DEFAULT NULL |
+| gender | CHAR(1) | DEFAULT NULL |
+| speciality | NVARCHAR(256) | DEFAULT NULL |
+| address | NVARCHAR(256) | DEFAULT NULL |
+| city | NVARCHAR(256) | DEFAULT NULL |
+| state | NVARCHAR(256) | DEFAULT NULL |
+| zip | NVARCHAR(256) | DEFAULT NULL |
+| lat | NUMERIC(8, 6) | DEFAULT NULL |
+| lon | NUMERIC(8, 6) | DEFAULT NULL |
+| utilization | INT | DEFAULT NULL |
