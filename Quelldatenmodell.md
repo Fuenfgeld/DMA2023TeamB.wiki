@@ -42,7 +42,7 @@ Der Code zur Implementierung der Datenbank wird unter (hier Link einfügen) doku
 
 ## Datenmodell
 
-### careplans tabelle
+### Tabelle _careplans_
 
 
 |Spaltenname | Datentyp | Eigenschaften |
