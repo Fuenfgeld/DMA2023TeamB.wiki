@@ -83,39 +83,53 @@ Da es sich um synthetische Daten handelt, ist eine umfassende Datenbereinigung n
 Der Workflow der einzelnen Datenverarbeitungsschritte ist in der [visuellen Projektzusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamB) von ANTICOVIS ersichtlich.
 Die technischen Verarbeitungsschritte sind im ANTICOVIS-Wiki dokumentiert. Im Einzelnen beinhalten diese:
 
-**[# EINZUFÜGEN]**
-
+**Kommentar Glenn: XXXXXeinfügenXXXXXX**
 
 
 ### 3.2 Datenspeicherung und Datenzugriff
 
-****A. Datenorganisation inklusive Versionierung****
+****Allgemeines zur Datenspeicherung und zum Datenzugriff****
 
-Die Ordnerstruktur ist hierarchisch klar organisiert.
-Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
-<Projektname>_<Datensatzname>_ID_Version
+Die Speicherung der Daten erfolgt als einzelne *.CSV Tabellen, die innerhalb des Google-Drive in einem geteilten Ordner (Zugriff nur für die Studienleitung, s.o.) abgelegt werden.
 
-Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
+**ERGÄNZEN IM VERLAUF XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX**
 
-****B. Datenerhaltung (inkl. Speicherung und Backup)****
 
-Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
-Das Backup erfolgt 1mal wöchentlich.
+****Datenorganisation inklusive Versionierung****
 
-****C. Zugriffssicherheit****
+Die Datenorganisation inklusive Versionierung ist in Form des **[ANTICOVIS-Mastercodes XXXNOCH EINFÜGENXXX]** und der [System-Umgebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/System-Umgebung) klar organisiert und dokumentiert. Die Ordnerstruktur ist hierarchisch klar organisiert. Dateien sind eindeutig identifizierbar und versioniert. Die Daten werden aus den Formaten '.csv' über '.ipynb', '.py' und '.sql' generiert und als '*.db' im **[Öffentlichen ANTICOVIS-Ordner XXXNOCHEINFÜGENXXX]** aufbewahrt und verfügbar gemacht.
 
-Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
-Beschreibung des Rechtemanagements (Beratung IT?)
+****Datenerhaltung (inkl. Speicherung und Backup)****
+
+Datenerhaltung inkl. Speicherung und Backup werden während der Projektlaufzeit durch den Projektleiter in Kooperation mit dem HLZ sichergestellt. Das Backup erfolgt einmal wöchentlich.
+
+****Zugriffssicherheit****
+
+Die Quelldaten sind nur für Teilnehmende des berufsbegleitenden Masterstudiengangs [Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/) der Hochschule Mannheim bzw. Teilnehmende des Zertifikatskurses [Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html) auf Google-Drive zugänglich.
+Weitere technische oder organisatorische Schutzmaßnahmen erfolgen aufgrund der fiktiven Natur der Daten Nicht. Die Verarbeitung der Daten erfolgt innerhalb der Systemlandschaft von Google (Colab). Ein Transfer erfolgt nicht. Eine Verschlüsselung erfolgt nicht.
+
 
 ### 3.3 Datendokumentation und Metadaten erstellen 
 
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
-Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die Datawarehouse-Datensätze, die Transformation sowie der Ergebnisse wird in einem [GitHub Repository](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung) zur Verfügung gestellt. Alle Codes werden außerdem als Archiv in Google-Drive gespeichert. Auswertungen und Berechnungen auf Grundlage der Daten bleiben als Ausgabe im Google Colab-Book einsehbar. Ebenfalls werden erzeugte Grafiken bzw. wissenschaftliche Datenauswertungen im Google-Drive-Ordner des ANTICOVIS-Projekts gespeichert. Eine genaue technische Dokumentation der Datenbearbeitung bzw. des Datenflusses im Rahmen des Projekts sowie Dokumentation der Forschungsdatenauswertung erfolgt im [Wiki des ANTICOVIS-Repositoriums](https://github.com/Fuenfgeld/DMA2023TeamB/wiki) über Schlagwörter nach fachspezifischen Thesauri.
+Eine Dokumentationsübersicht ist im [Wiki-Inhaltsverzeichnis von ANTICOVIS](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Inhaltsverzeichnis) ersichtlich.
+
+
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-Auflistung aller generierten relevanten (Roh-) Datensätze 
-Auflistung aller relevanten Methoden, Programme, log-files
-Auflistung der Ergebnisdateien
-Metadaten werden in einem XML Schema zur Verfügung gestellt.
+
+**XXXXXXXXXXXXNOCH EINFÜGEN IM VERLAUFXXXXXXXXXXXXXXXXXXXXXX**
+**Auflistung aller generierten relevanten Data-Warehouse-Datensätze **
+
+**Auflistung aller relevanten Programme**
+
+**Auflistung aller relevanten Methoden**
+
+**Auflistung der Ergebnisdateien**
+
+**Metadaten werden in einem XML Schema zur Verfügung gestellt.**
+
+**Visuelle Zusammenfasssung von ANTICOVIS (Daten- und Arbeitsfluss)**
+
 
 ### 3.4 Data Sharing
 
@@ -125,9 +139,9 @@ Alle Daten werden verfügbar gemacht. Es bestehen unterschiedliche Zugriffslevel
 Ferner wurde von letzterer die nieder-"sensitive" Datenebene bereits anonymisierter bzw. irreversibel pseudonymisierter Daten differenziert. Daten dieser Ebene sind öffentlich zugänglich und im Rahmen einer Datenbankdatei [XXX] in einem öffentlichen Google Drive Ordner abgelegt.
 Die Verfügbarmachung und Bereitstellung de Daten erfolgt über das öffentliche GitHub-Repositorium [Fuenfgeld/DMA2023TeamB](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung).
 
-**Lizenztyp: Creative Commons CC BY Lizenz.**
-
-**Urheberrechte: ?**
+**XXXXXX Noch zu klären: Lizenztyp und Urheberrechte XXXXXXXXXXXXXXXXXXXX**
+Lizenztyp: Apache License 2.0 // Creative Commons CC BY Lizenz.
+Urheberrechte: synthetichealth/Synthea
 
 
 ****Langzeitarchivierung****
