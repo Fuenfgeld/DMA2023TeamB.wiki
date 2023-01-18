@@ -145,7 +145,7 @@ dataset_origin | NVARCHAR(256) | PRIMARY KEY |
 | start | TIMESTAMP | DEFAULT NULL  | 
 | stop | TIMESTAMP | DEFAULT NULL | 
 | patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES patients (id) | 
-| payer_id | NVARCHAR(256) | FOREIGN KEY REFERENCES payers (id) | 
+| payer_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES payers (id) | 
 | encounter_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES encounters (id) | 
 | code | NVARCHAR(256) | PRIMARY KEY | 
 | description | VARCHAR(256) | DEFAULT NULL | 
