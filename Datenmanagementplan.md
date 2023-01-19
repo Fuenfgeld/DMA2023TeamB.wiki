@@ -140,8 +140,8 @@ Alle Daten werden verfügbar gemacht. Es bestehen unterschiedliche Zugriffslevel
 Ferner wurde von letzterer die nieder-"sensitive" Datenebene bereits anonymisierter bzw. irreversibel pseudonymisierter Daten differenziert. Daten dieser Ebene sind öffentlich zugänglich und im Rahmen einer Datenbankdatei [XXX] in einem öffentlichen Google Drive Ordner abgelegt.
 Die Verfügbarmachung und Bereitstellung de Daten erfolgt über das öffentliche GitHub-Repositorium [Fuenfgeld/DMA2023TeamB](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung).
 
-**XXXXXX Noch zu klären: Lizenztyp und Urheberrechte XXXXXXXXXXXXXXXXXXXX**
-Lizenztyp: Apache License 2.0 // Creative Commons CC BY Lizenz.
+Lizenztyp: Apache License 2.0
+
 Urheberrechte: synthetichealth/Synthea
 
 
