@@ -5,10 +5,10 @@
 |  id | NVARCHAR(256) | PRIMARY KEY | 
 |  start | TIMESTAMP | DEFAULT NULL | 
 |  stop | TIMESTAMP | DEFAULT NULL | 
-|  patient_id | NVARCHAR(256) | FOREIGN KEY REFERENCES patients (id) | 
-| organization_id | NVARCHAR(256) | FOREIGN KEY REFERENCES organizations (id) | 
-| provider_id | NVARCHAR(256) | FOREIGN KEY REFERENCES providers (id) | 
-| payer_id | NVARCHAR(256) | FOREIGN KEY REFERENCES payers (id) | 
+|  patient_id | NVARCHAR(256) | FOREIGN KEY REFERENCES [patients (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-patients) | 
+| organization_id | NVARCHAR(256) | FOREIGN KEY REFERENCES [organizations (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-organizations) | 
+| provider_id | NVARCHAR(256) | FOREIGN KEY REFERENCES [providers (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-providers) | 
+| payer_id | NVARCHAR(256) | FOREIGN KEY REFERENCES [payers (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-payers) | 
 | encounterclass | NVARCHAR(256) | DEFAULT NULL | 
 | code | NVARCHAR(256) | DEFAULT NULL | 
 | description | NVARCHAR(256) | DEFAULT NULL | 
