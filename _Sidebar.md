@@ -1,7 +1,7 @@
 * [Inhaltsverzeichnis]
 * [Startseite](https://github.com/Fuenfgeld/DMA2023TeamB/wiki)
 * [Fragestellung Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung---Hypothesen)
-* Datenmanagementplan
+* [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)
    *  Datenschutzfolgeabschätzung
 * System-Umgebung
 * [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell)
