@@ -296,4 +296,4 @@ Der Code zur Implementierung der Datenbank wird unter (hier Link einfügen) doku
 
 ## ER-Modell der Quelldaten: 
 
-![ER-Modell Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/blob/290f60dc80f090b8764545d57015c328b05f7eaa/ER%20Diagramm%20Quelldaten.jpg)
+![Quelldaten ER Modell](https://github.com/Fuenfgeld/DMA2023TeamB/blob/3af44ccaa0785afd242b0d58715e633ffdd06e81/ER%20Modell%20Quelldaten.jpg)
