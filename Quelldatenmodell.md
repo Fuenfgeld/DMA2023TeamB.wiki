@@ -292,3 +292,8 @@ Der Code zur Implementierung der Datenbank wird unter (hier Link einfügen) doku
 | code | NVARCHAR(256) | PRIMARY KEY |
 | description | NVARCHAR(256) | DEFAULT NULL |
 | quantity | INT | DEFAULT NULL |
+
+
+## ER-Modell der Quelldaten: 
+
+![Datenmanagement und Archivierung - Dokumentation der Quelldaten.jpg](https://github.com/Fuenfgeld/DMA2023TeamB/blob/7102163c71ecea3dbe8897ad4ab9bca51b7c1d0a/Datenmanagement%20und%20Archivierung%20-%20Dokumentation%20der%20Quelldaten.jpg)
