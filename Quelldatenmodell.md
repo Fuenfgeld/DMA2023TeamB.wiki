@@ -12,9 +12,9 @@ Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19]
 | careplans.csv  | Patientenbezogene Daten über Behandlungspläne für Infektionskrankheiten  |
 | conditions.csv  | Patientenbezogene Daten über Symptome und Diagnosen |
 | devices.csv | Patientenbezogene Daten über angewendete Medizinprodukte |
-| disease.csv | Kommentar Anastasia: Dieses File ist bei mir leer, bei euch auch? |
+| disease.csv | Patientenbezogene Daten zur Erkrankungsspezifikationen |
 | encounters.csv | Patientenbezogene Falldaten |
-| imaging_studies.csv | Kommentar Anastasia: Dieses File ist bei mir leer, bei euch auch? |
+| imaging_studies.csv | Patientenbezogene Metadaten zur bildgebenden Diagnostik |
 | immunizations.csv | Patientenbezogene Daten über erhaltene Impfungen |
 | medications.csv | Patientenbezogene Daten zur Medikation |
 | observations.csv | Patientenbezogene Daten zu den klinischen Befunden, Vitalzeichen und Laborparameter |
@@ -24,7 +24,7 @@ Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19]
 | payers.csv | Daten der Kostenträgerorganisation |
 | procedures.csv | Patientenbezogene Daten zu Prozeduren und Operationen |
 | providers.csv | Daten zu Leistunsergbringern (Ärztedaten) |
-| supplies.csv |Kommentar Anastasia: Dieses File ist bei mir leer, bei euch auch? |
+| supplies.csv | Daten zu Materialien |
 
 Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrankung, manche CSV Dateien enthalten jedoch keine Daten. Für den analysierten COVID-19 Datensatz sind in den folgenden CSV Dateien keinerlei Daten hinterlegt: 
 
