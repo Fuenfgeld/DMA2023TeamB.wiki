@@ -11,8 +11,8 @@ Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19]
 | ------------- | ------------- |
 | careplans.csv  | Patientenbezogene Daten über Behandlungspläne für Infektionskrankheiten  |
 | conditions.csv  | Patientenbezogene Daten über Symptome und Diagnosen |
-| devices.csv | Patientenbezogene Daten über angewendete Medizinprodukte |
-| disease.csv | Patientenbezogene Daten zur Erkrankungsspezifikationen |
+| devices.csv | Patientenbezogene Daten zu angewendeten Medizinprodukten |
+| disease.csv | Patientenbezogene Daten zu Erkrankungsspezifikationen |
 | encounters.csv | Patientenbezogene Falldaten |
 | imaging_studies.csv | Patientenbezogene Metadaten zur bildgebenden Diagnostik |
 | immunizations.csv | Patientenbezogene Daten über erhaltene Impfungen |
