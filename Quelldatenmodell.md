@@ -38,7 +38,7 @@ Hierbei erfolgte der Import der csv Dateien des COVID-19 Datensatzes in eine SQL
 
 ## Quellcode
 
-Der Code zur Implementierung der Datenbank wird unter ([Anticovis Python Skript](https://github.com/Fuenfgeld/DMA2023TeamB/blob/3af44ccaa0785afd242b0d58715e633ffdd06e81/Kopie_von_ANTICOVIS.ipynb) dokumentiert. 
+Der Code zur Implementierung der Datenbank wird unter [Anticovis Python Skript](https://github.com/Fuenfgeld/DMA2023TeamB/blob/3af44ccaa0785afd242b0d58715e633ffdd06e81/Kopie_von_ANTICOVIS.ipynb) dokumentiert. 
 
 
 
