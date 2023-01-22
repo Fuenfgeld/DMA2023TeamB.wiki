@@ -21,7 +21,7 @@ Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19]
 | organizations.csv | Daten zu den Kliniken und Ambulanzen inklusive Standortdaten |
 | patients.csv | Personenbezogene Patientendaten |
 | payer_transitions.csv | Patientenbezogene Daten zum Versicherungsschutz |
-| payers.csv | Daten der Kostenträgerorganisation |
+| payers.csv | Daten zu Kostenträgerorganisationen |
 | procedures.csv | Patientenbezogene Daten zu Prozeduren und Operationen |
 | providers.csv | Daten zu Leistunsergbringern (Ärztedaten) |
 | supplies.csv | Daten zu Materialien |
