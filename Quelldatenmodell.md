@@ -42,6 +42,8 @@ Der Code zur Implementierung der Datenbank wird unter [Anticovis Skript](https:/
 
 
 
-## ER-Modell der Quelldaten: 
+## ER-Modell der Quelldaten
+
+Das ER-Modell der Quelldaten ist wie folgt aufgebaut:
 
 ![Quelldaten ER Modell](https://github.com/Fuenfgeld/DMA2023TeamB/blob/3af44ccaa0785afd242b0d58715e633ffdd06e81/ER%20Modell%20Quelldaten.jpg)
