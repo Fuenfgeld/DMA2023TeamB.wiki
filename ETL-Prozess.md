@@ -17,7 +17,7 @@ Gegebenenfalls relevant sind die folgenden Tabellen:
 * _observations_: Gibt es Parameter, die uns dabei helfen, Hypothese zu beantworten wie O2 Gehalt oder SARS-COV2-RNA? Dies ist zu klären. 
 
 Nicht relevant für die Beantwortung der Hypothesen sind die folgenden Tabellen: 
-* _disease _
+* _disease_
 * _imaging_studies_
 * _organizations_
 * _providers_
