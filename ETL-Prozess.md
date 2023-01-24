@@ -7,7 +7,7 @@ Zur Beantwortung der Forschungsfrage werden die folgenden Tabellen verwendet wer
 * _conditions_: PatientenId, Start, Stop, EncounterId, Code und Description (Cough, Fever, Covid, ...). Caveat: Stimmt Covid Diagnose in Conditions mit Careplans überein? 
 * _devices_: PatientenId, EncounterId, Start, Stop, Code und Description (Hemodialysis machine device...)
 * _immunizations_: PatientId, EncounterId, Date, Code und Description (Influenza, Pneumococcal)
-* _medications_: PatientId, EncounterId, Start, Stop, Code und Description (Enoxoparin, Warfarin, ...). Caveat: Reasoncode und Reasondescription nicht benötigt? 
+* _medications_: PatientId, EncounterId, Start, Stop, Code und Description (Enoxoparin, Warfarin, ...). Caveat: Reasoncode und Reasondescription nicht benötigt? Informationen fehlen hierzu oft.
 * _patients_: PatientId, Birthdate, Deathdate, Race, Ethnicity benötigt als Satellitentabelle. Ist die Patientenid Unique? 
 * _procedures:_ PatientId, EncounterId, Code und Description (Face Mask, Oxygen Administration by Mask, ...) Reasoncode und Reasondescription (Codid, Suspected Covid, Hypoxemia). Procedures verweist auf Encounters. Encounter Tabelle sehr unübersichtlich. Ist dies relevant? Nutzen fraglich. 
 
