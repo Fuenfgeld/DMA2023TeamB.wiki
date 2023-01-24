@@ -1,1 +1,26 @@
-Seite im Aufbau
+# Datenqualität 
+
+Für die Beantwortung des Forschungsfrage, ist es notwendig, die vorliegenden Tabellen des COVID-19 Datensatzes zu betrachten und auf Qualität zu überprüfen. 
+Zur Beantwortung der Forschungsfrage werden die folgenden Tabellen verwendet werden (Issues müssen noch verlinkt werden):  
+
+* _careplans_: PatientenId, EncounterId Start und Stop, Reasoncode und Reasondescription (COVID vs. suspected COVID). Caveat: ID vs Patienten-ID?
+* _conditions_: PatientenId, Start, Stop, EncounterId, Code und Description (Cough, Fever, Covid, ...). Caveat: Stimmt Covid Diagnose in Conditions mit Careplans überein? 
+* _devices_: PatientenId, EncounterId, Start, Stop, Code und Description (Hemodialysis machine device...)
+* _immunizations_: PatientId, EncounterId, Date, Code und Description (Influenza, Pneumococcal)
+* _medications_: PatientId, EncounterId, Start, Stop, Code und Description (Enoxoparin, Warfarin, ...). Caveat: Reasoncode und Reasondescription nicht benötigt? 
+* _patients_: PatientId, Birthdate, Deathdate, Race, Ethnicity benötigt als Satellitentabelle 
+* _procedures:_ PatientId, EncounterId, Code und Description (Face Mask, Oxygen Administration by Mask, ...) Reasoncode und Reasondescription (Codid, Suspected Covid, Hypoxemia). Procedures verweist auf Encounters. Encounter Tabelle sehr unübersichtlich. Ist dies relevant? Nutzen fraglich. 
+
+Gegebenenfalls relevant sind die folgenden Tabellen: 
+
+* _encounters_: Alle Tabellen referenzieren auf den FK von encounters, gegebenenfalls nur relevant für Encounter for Symptom
+* _observations_: Gibt es Parameter, die uns dabei helfen, Hypothese zu beantworten wie O2 Gehalt oder SARS-COV2-RNA? Dies ist zu klären. 
+
+Nicht relevant für die Beantwortung der Hypothesen sind die folgenden Tabellen: 
+* _disease _
+* _imaging_studies_
+* _organizations_
+* _providers_
+* _payers_
+* _payer_transitions_
+* _supplies_
