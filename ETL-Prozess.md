@@ -8,7 +8,7 @@ Zur Beantwortung der Forschungsfrage werden die folgenden Tabellen verwendet wer
 * _devices_: PatientenId, EncounterId, Start, Stop, Code und Description (Hemodialysis machine device...)
 * _immunizations_: PatientId, EncounterId, Date, Code und Description (Influenza, Pneumococcal)
 * _medications_: PatientId, EncounterId, Start, Stop, Code und Description (Enoxoparin, Warfarin, ...). Caveat: Reasoncode und Reasondescription nicht benötigt? 
-* _patients_: PatientId, Birthdate, Deathdate, Race, Ethnicity benötigt als Satellitentabelle 
+* _patients_: PatientId, Birthdate, Deathdate, Race, Ethnicity benötigt als Satellitentabelle. Ist die Patientenid Unique? 
 * _procedures:_ PatientId, EncounterId, Code und Description (Face Mask, Oxygen Administration by Mask, ...) Reasoncode und Reasondescription (Codid, Suspected Covid, Hypoxemia). Procedures verweist auf Encounters. Encounter Tabelle sehr unübersichtlich. Ist dies relevant? Nutzen fraglich. 
 
 Gegebenenfalls relevant sind die folgenden Tabellen: 
