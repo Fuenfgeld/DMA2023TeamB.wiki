@@ -13,7 +13,7 @@ Zur Beantwortung der Forschungsfrage werden die folgenden Tabellen verwendet wer
 
 Gegebenenfalls relevant sind die folgenden Tabellen: 
 
-* _encounters_: Alle Tabellen referenzieren auf den FK von encounters, gegebenenfalls nur relevant für Encounter for Symptom
+* _encounters_: Alle Tabellen referenzieren auf den FK von encounters, gegebenenfalls nur relevant für Encounter for Symptom, inpatient
 * _observations_: Gibt es Parameter, die uns dabei helfen, Hypothese zu beantworten wie O2 Gehalt oder SARS-COV2-RNA? Dies ist zu klären. 
 
 Nicht relevant für die Beantwortung der Hypothesen sind die folgenden Tabellen: 
