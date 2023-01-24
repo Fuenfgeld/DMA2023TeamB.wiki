@@ -25,4 +25,4 @@ Nicht relevant für die Beantwortung der Hypothesen sind die folgenden Tabellen:
 * _payer_transitions_
 * _supplies_
 
-![https://github.com/Fuenfgeld/DMA2023TeamB/blob/d4da9322baa4cc144c6788adfb904fd20a709440/Required%20Source%20Data.jpg](Source Data)
+[Source Data](https://github.com/Fuenfgeld/DMA2023TeamB/blob/d4da9322baa4cc144c6788adfb904fd20a709440/Required%20Source%20Data.jpg)
