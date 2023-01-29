@@ -71,7 +71,4 @@ ETL-Star-Schema
 ETL-Code
 
 
-
-
-
-![Dataware House Star Schema](https://github.com/Fuenfgeld/DMA2023TeamB/blob/ddcc7aa2827f9f114124c25b3ff4cc952b171915/DW%20Star%20Schema.png)
+![Datawarehouse Star Schema](https://github.com/Fuenfgeld/DMA2023TeamB/blob/fa4e859a889f5863f9b5e96cc580055ed0fe3251/DW%20Star%20Schema.png)
