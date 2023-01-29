@@ -20,7 +20,7 @@ Dieses Wiki dient als Dokumentation der Datenverwaltung sowie des Projektverlauf
 * [System-Umgebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/System-Umgebung)
 * [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell)
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
-* **[Datenqualität]**
+
 
 
 ### **Wissenschaftliche Erkenntnisse**
