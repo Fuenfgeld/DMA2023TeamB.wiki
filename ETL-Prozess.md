@@ -73,6 +73,5 @@ ETL-Code
 
 
 
-![Source Data](https://github.com/Fuenfgeld/DMA2023TeamB/blob/d4da9322baa4cc144c6788adfb904fd20a709440/Required%20Source%20Data.jpg)
 
 ![Dataware House Star Schema](https://github.com/Fuenfgeld/DMA2023TeamB/blob/ddcc7aa2827f9f114124c25b3ff4cc952b171915/DW%20Star%20Schema.png)
