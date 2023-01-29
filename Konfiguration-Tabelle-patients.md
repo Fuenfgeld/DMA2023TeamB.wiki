@@ -1,29 +1,29 @@
 ### Tabelle _patients_
 
-| Spaltenname | Datentyp | Eigenschaften |
-| -- | -- | -- |
-| id | NVARCHAR(256) | PRIMARY KEY |
-| birthdate | DATE | DEFAULT NULL |
-| deathdate | DATE | DEFAULT NULL |
-| ssn | NVARCHAR(256) | DEFAULT NULL |
-| drivers | NVARCHAR(256) | DEFAULT NULL |
-| passport | NVARCHAR(10) | DEFAULT NULL |
-| prefix | NVARCHAR(4) | DEFAULT NULL |
-| first | NVARCHAR(256) | DEFAULT NULL |
-| last | NVARCHAR(256) | DEFAULT NULL |
-| suffix | NVARCHAR(10) | DEFAULT NULL |
-| maiden | NVARCHAR(256) | DEFAULT NULL |
-| marital | CHAR(1) | DEFAULT NULL |
-| race | NVARCHAR(256) | DEFAULT NULL |
-| ethnicity | NVARCHAR(256) | DEFAULT NULL |
-| gender | CHAR(1) | DEFAULT NULL |
-| birthplace | NVARCHAR(256) | DEFAULT NULL |
-| address | NVARCHAR(256) | DEFAULT NULL |
-| city | NVARCHAR(256) | DEFAULT NULL |
-| state | NVARCHAR(256) | DEFAULT NULL |
-| county | NVARCHAR(256) | DEFAULT NULL |
-| zip | NVARCHAR(256) | DEFAULT NULL |
-| lat | NUMERIC(8, 6) | DEFAULT NULL |
-| lon | NUMERIC(8, 6) | DEFAULT NULL |
-| healthcare_expenses | NUMERIC(10, 2) | DEFAULT NULL |
-| healthcare_coverage | NUMERIC(10, 2) | DEFAULT NULL |
+| Spaltenname | Datentyp | Eigenschaften | Beschreibung |
+| -- | -- | -- | -- |
+| id | NVARCHAR(256) | PRIMARY KEY | Einmalige Patient:innen-ID |
+| birthdate | DATE | DEFAULT NULL | Geburtsdatum |
+| deathdate | DATE | DEFAULT NULL | Sterbedatum |
+| ssn | NVARCHAR(256) | DEFAULT NULL | Social Security Nummer |
+| drivers | NVARCHAR(256) | DEFAULT NULL | Führerscheinnummer |
+| passport | NVARCHAR(10) | DEFAULT NULL | Passnummer |
+| prefix | NVARCHAR(4) | DEFAULT NULL | Herr / Frau |
+| first | NVARCHAR(256) | DEFAULT NULL | Vorname |
+| last | NVARCHAR(256) | DEFAULT NULL | Nachname |
+| suffix | NVARCHAR(10) | DEFAULT NULL | dem Nachnamen hinterstellte Bezeichnung |
+| maiden | NVARCHAR(256) | DEFAULT NULL | Mädchenname |
+| marital | CHAR(1) | DEFAULT NULL | Ehestatus |
+| race | NVARCHAR(256) | DEFAULT NULL | Hautfarbe |
+| ethnicity | NVARCHAR(256) | DEFAULT NULL | Ethnie |
+| gender | CHAR(1) | DEFAULT NULL | Geschlecht |
+| birthplace | NVARCHAR(256) | DEFAULT NULL | Geburtsort
+| address | NVARCHAR(256) | DEFAULT NULL | Adresse (Hausnr, Straßenname) |
+| city | NVARCHAR(256) | DEFAULT NULL | Wohnort |
+| state | NVARCHAR(256) | DEFAULT NULL | Staat, in dem sich Wohnort befindet |
+| county | NVARCHAR(256) | DEFAULT NULL | Land, in dem sich Wohnort befindet |
+| zip | NVARCHAR(256) | DEFAULT NULL | Postleitzahl |
+| lat | NUMERIC(8, 6) | DEFAULT NULL | Geographische Koordinaten |
+| lon | NUMERIC(8, 6) | DEFAULT NULL | Geographische Koordinaten |
+| healthcare_expenses | NUMERIC(10, 2) | DEFAULT NULL | Gesundheitskosten |
+| healthcare_coverage | NUMERIC(10, 2) | DEFAULT NULL | Deckungssumme für Gesundheitsausgaben |
