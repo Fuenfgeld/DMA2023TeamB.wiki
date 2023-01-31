@@ -2,7 +2,7 @@
 
 | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- |
-| date | TIMESTAMP | PRIMARY KEY | Datumsangabe YYYY-MM-DD T HH-MM-SS |
+| date | TIMESTAMP | PRIMARY KEY | Zeitpunkt der Prozedur YYYY-MM-DD T HH-MM-SS |
 | patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES [patients (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-patients) | Siehe Referenztabelle |
 | encounter_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES [encounters (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-encounters) | Siehe Referenztabelle |
 | code | NVARCHAR(256) | PRIMARY KEY | SNOMED-CT Prozedurencode |
