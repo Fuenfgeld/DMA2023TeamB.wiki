@@ -10,7 +10,7 @@
 | code | NVARCHAR(256) | PRIMARY KEY | SNOMED-CT Code Medikation |
 | description | VARCHAR(256) | DEFAULT NULL | Beschreibung des SNOMED-CT Codes |
 | base_cost | NUMERIC(10, 2) | DEFAULT NULL | Kosten pro Dosis eines Medikaments |
-| payer_coverage | NUMERIC(10, 2) | DEFAULT NULL | Anteil der Kostenübernahme |
+| payer_coverage | NUMERIC(10, 2) | DEFAULT NULL | Anteil der Kostenübernahme des Versicherers |
 | dispenses | INT | DEFAULT NULL | Anzahl der Einheiten des Medikaments |
 | totalcost | NUMERIC(10, 2) | DEFAULT NULL | Gesamtkosten |
 | reasoncode | NVARCHAR(256) | DEFAULT NULL | SNOMED-CT Code |
