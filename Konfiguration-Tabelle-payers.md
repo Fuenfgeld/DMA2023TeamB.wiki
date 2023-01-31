@@ -2,7 +2,7 @@
 
 | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- |
-| id | NVARCHAR(256) | PRIMARY KEY | Primärschlüssel der Tabelle (z.B. Versicherung) |
+| id | NVARCHAR(256) | PRIMARY KEY | Primärschlüssel, ID der Versicherung |
 | name | NVARCHAR(256) | DEFAULT NULL | Name des Zahlenden |
 | address | NVARCHAR(256) | DEFAULT NULL | Adresse (Hausnummer Straßenname) |
 | city | NVARCHAR(256) | DEFAULT NULL | Stadt, in der Straßenadresse liegt |
