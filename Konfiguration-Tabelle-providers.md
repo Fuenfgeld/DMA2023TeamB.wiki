@@ -2,7 +2,7 @@
 
 | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- |
-| id | NVARCHAR(256) | PRIMARY KEY | Primärschlüssel für Klinik(er) |
+| id | NVARCHAR(256) | PRIMARY KEY | Primärschlüssel, ID der Klinik(er) |
 | organization_id | NVARCHAR(256) | FOREIGN KEY REFERENCES [organizations (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-organizations) | Siehe Referenztabelle |
 | name | NVARCHAR(256) | DEFAULT NULL | Vor- und Nachname des Klinikers |
 | gender | CHAR(1) | DEFAULT NULL | Geschlecht. M für männlich, F für weiblich |
