@@ -2,7 +2,7 @@
 
 | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- |
-| id | NVARCHAR (256) | PRIMARY KEY | einmalige ID pro Organisation |
+| id | NVARCHAR (256) | PRIMARY KEY | Primärschlüssel, ID der Organisation |
 | name | NVARCHAR (256) | DEFAULT NULL | Name der Organisation |
 | address | NVARCHAR (256) | DEFAULT NULL | Adressangabe der Organisation (Straßennr, Straßenname) |
 | city | NVARCHAR (256) | DEFAULT NULL | Stadt |
