@@ -21,6 +21,6 @@
    * [Konfiguration Tabelle procedures](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-procedures)
    * [Konfiguration Tabelle providers](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-providers)
    * [Konfiguration Tabelle supplies](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-supplies)
-   * [Konfiguration Externe Tabellen](Link einfügen)
+   * [Konfiguration Externe Tabellen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Externe-Tabellen)
 
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
