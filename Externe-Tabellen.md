@@ -16,11 +16,11 @@
 | immunizations_code| INTEGER | PRIMARY KEY | SNOWMED-CT Code für [immunizations (code)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-immunizations) |
 | immunizations_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung des SNOWMED-CT Codes |
 
-### Medication classifications Tabelle 
+### Medications classifications Tabelle 
 
 | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- |
-| medication_classification | INTEGER | DEFAULT NULL | Klassifizierung der Medikation |
-| medication_classification_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung der Klassifizierung für Medikation|
+| medications_classification | INTEGER | DEFAULT NULL | Klassifizierung der Medikation |
+| medications_classification_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung der Klassifizierung für Medikation|
 | medications_code| INTEGER | PRIMARY KEY | SNOWMED-CT Code für [medications (code)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-medications) |
 | medications_code_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung des SNOWMED-CT Codes |
