@@ -70,4 +70,4 @@ Zur Beantwortung der Forschungsfrage werden untenstehende Tabellen mit entsprech
 ETL-Star-Schema
 ETL-Code
 
-![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/8f5e8a9d732700eb7a64bb0c7144157b9db881db/Darstellungen/Star%20Schema%20DWH.png)
+![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/DWH%20Star%20Schema.png)
