@@ -22,5 +22,5 @@
 | -- | -- | -- | -- |
 | medication_classification | INTEGER | DEFAULT NULL | Klassifizierung der Medikation |
 | medication_classification_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung der Klassifizierung für Medikation|
-| medications_code| INTEGER | PRIMARY KEY | SNOWMED-CT Code für [medications](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-medications) |
+| medications_code| INTEGER | PRIMARY KEY | SNOWMED-CT Code für [medications code](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-medications) |
 | immunizations_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung des SNOWMED-CT Codes |
