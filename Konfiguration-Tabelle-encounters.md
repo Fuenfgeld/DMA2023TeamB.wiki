@@ -14,6 +14,6 @@
 | description | NVARCHAR(256) | DEFAULT NULL | SNOMED CT Concept Procedure General examination of patient (procedure) Beschreibung|
 | base_encounter_cost | NUMERIC(10, 2) | DEFAULT NULL | Kosten des Falls abzüglich Medikation, Impfungen, Prozeduren, etc. |
 | total_claim_cost | NUMERIC(10, 2) | DEFAULT NULL | Gesamtkosten des Falls |
-| payer_coverage | NUMERIC(10, 2) | DEFAULT NULL | Erstattungskosten des Versicherers |
+| payer_coverage | NUMERIC(10, 2) | DEFAULT NULL | Anteil der Kostenübernahme des Versicherers |
 | reasoncode | NVARCHAR(256) | DEFAULT NULL | Diagnose gemäß SNOMED-CT |
 | reasondescription | NVARCHAR(256) | DEFAULT NULL | Beschreibung der SNOMED-CT Diagnose |
