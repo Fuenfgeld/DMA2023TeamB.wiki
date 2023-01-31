@@ -13,5 +13,5 @@
 | -- | -- | -- | -- |
 | immunizations_classification | INTEGER | DEFAULT NULL | Klassifizierung der Impfungen |
 | immunizations_classification_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung der Klassifizierung für Impfungen |
-| immunizations_code| INTEGER | PRIMARY KEY | SNOWMED-CT Code für conditions, devices und procedures |
+| immunizations_code| INTEGER | PRIMARY KEY | SNOWMED-CT Code für [immunizations (code)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-immunizations) |
 | immunizations_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung des SNOWMED-CT Codes |
