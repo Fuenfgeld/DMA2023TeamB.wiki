@@ -2,7 +2,7 @@
 
 | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- |
-| id | NVARCHAR(256) | PRIMARY KEY | Einmalige Patient:innen-ID |
+| id | NVARCHAR(256) | PRIMARY KEY | Primärschlüssel, Patient:innen-ID |
 | birthdate | DATE | DEFAULT NULL | Geburtsdatum |
 | deathdate | DATE | DEFAULT NULL | Sterbedatum |
 | ssn | NVARCHAR(256) | DEFAULT NULL | Social Security Nummer |
