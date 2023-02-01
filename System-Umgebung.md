@@ -19,15 +19,15 @@ Das ER-Diagramm zum Quelldatenmodell, sowie das Star Schema des Date Warehouse w
 
 # 2. Software 
 
-2.1 Arbeitsumgebung und Versionierung 
+## 2.1 Arbeitsumgebung und Versionierung 
 
 Die gemeinsame Arbeitsumgebung für die Entwicklung und Versionierung der Codes erfolgte über das [GitHub](https://github.com/Fuenfgeld/DMA2023TeamB/tree/main/code)-System mithilfe von Branches und push und pull Requests über den GitHub Desktop Client. 
 
-2.2 Entwicklungsumgebung
+## 2.2 Entwicklungsumgebung
 
 Als Entwicklungsumgebung diente [Google Colaboratory](https://colab.research.google.com/), eine Google Cloud Lösung. DIm Rahmen der Google Cloud Lösungen werden sämtliche Serverstrukturen inklusive Hardware, sowie Back-up Lösungen zur Verfügung gestellt. 
 
-2.3 Programmiersprachen und Pakete
+## 2.3 Programmiersprachen und Pakete
 
 Als Programmiersprache wurde [Python](https://www.python.org/) verwendet. 
 Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle beschrieben: 
