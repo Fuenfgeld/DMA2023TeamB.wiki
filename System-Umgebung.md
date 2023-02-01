@@ -55,6 +55,7 @@ Zudem wurde außerhalb von Python die folgende Software verwendet:
 | Software | Version |  Zweck |
 | -- | -- | -- | 
 | Drawio Desktop | 20.8.10 | Erstellung von ER-Diagrammen und Star Schema |
-| PowerPoint | 2019  | Darstellung des Projekts und Datenflussschemas |
+| Microsoft PowerPoint | 2019  | Darstellung des Projekts und Datenflussschemas |
+| Microsoft Excel | 2019  | Zur Erstellung der externen Taballen |
 | sqliteonline| 0.0.4 beta | Analyse von Datenbanken und SQL-Tabellen |
 
