@@ -3,7 +3,7 @@
 ## 1.1 Rohdaten
 
 Die synthetischen Rohdaten für das Anticovis liegen im CSV Format vor. Sie sind frei zugänglich und wurden sowohl im [GitHub Repositoy](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten), als auch in einem [Google Shared Drive](https://drive.google.com/drive/folders/1IvZ1BXfn_-s6OpOXp0Pn-_h6aTluPNLT?usp=share_link) hochgeladen. Die externen Tabellen, welche zu einem späteren Zeitpunkt für die Beantwortung der Forschungsfrage herangezogen werden, wurden ebenfalls im CSV Format erstellt und liegen im Google Drive vor (https://drive.google.com/drive/folders/0AB_dMgpVq8tnUk9PVA).
-Informationen zur Struktur der Rohdaten ist dem Kapitel [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell) hinterlegt. 
+Informationen zur Struktur der Rohdaten ist in dem Kapitel [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell) hinterlegt. 
 
 ## 1.2 SQL Quelldatenbank
 
