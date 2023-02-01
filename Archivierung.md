@@ -1,4 +1,4 @@
-# Archivierung des Projekts
+## Archivierung des Projekts
 
 Die Archivierung des Projekts, inklusive der Daten und der Skripte erfolgt auf der GitHub Plattform, die eine Versionierung der gesamten Projektdokumentation ermöglicht. Zudem erfüllt GitHub die FAIR-Kriterien. 
 ### 1. Findable: 
