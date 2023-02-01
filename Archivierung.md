@@ -12,4 +12,5 @@ GitHub unterstützt eine Vielzahl von Datenformaten, einschließlich CSV, JSON, 
 
 ### 4. Reusable: 
 GitHub bietet eine Versionierungsfunktion, die es Nutzer:innen ermöglicht, Änderungen an Daten und Analysen nachzuverfolgen und zu verwalten. Dies bedeutet, dass Nutzer:innen Daten und Analysen jederzeit wiederverwenden können, wenn sie erneut benötigt werden. Alle Daten und Skripte mit Beschreibungen und Quellcode werden auf GitHub innerhalb des Projekts für die Nachnutzung abgelegt. 
-### Zusammenfassend bietet GitHub eine flexible, effiziente und zuverlässige Plattform für die Archivierung von Forschungsdaten und Analysen, die die FAIR-Kriterien erfüllt. Dies macht es zu einem wertvollen Werkzeug für Forscher:innen und Softwareentwickler:innen, die ihre Daten und Analysen organisieren, teilen und wiederverwenden möchten.
+
+Zusammenfassend bietet GitHub eine flexible, effiziente und zuverlässige Plattform für die Archivierung von Forschungsdaten und Analysen, die die FAIR-Kriterien erfüllt. Dies macht es zu einem wertvollen Werkzeug für Forscher:innen und Softwareentwickler:innen, die ihre Daten und Analysen organisieren, teilen und wiederverwenden möchten.
