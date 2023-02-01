@@ -58,4 +58,5 @@ Zudem wurde außerhalb von Python die folgende Software verwendet:
 | Microsoft PowerPoint | 2019  | Darstellung des Projekts und Datenflussschemas |
 | Microsoft Excel | 2019  | Zur Erstellung der externen Taballen |
 | sqliteonline| 0.0.4 beta | Analyse von Datenbanken und SQL-Tabellen |
+| GitHub Desktop Client | 3.1.5 | Lokale GitHub Version |
 
