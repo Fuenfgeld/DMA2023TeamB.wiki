@@ -67,7 +67,9 @@ Zur Beantwortung der Forschungsfrage werden untenstehende Tabellen mit entsprech
 
 ## ETL-Konstrukte:
 
-ETL-Star-Schema
-ETL-Code
+### ETL-Star-Schema
 
-![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/DWH%20Star%20Schema.png)
+![https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Starschema.png](Darstellung DWH Starschema)
+
+[DWH Starschema](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Data%20Warehouse%20Star%20Schema.png)
+
