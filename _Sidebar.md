@@ -24,3 +24,4 @@
    * [Konfiguration Externe Tabellen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Externe-Tabellen)
 
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
+* [Archivierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Archivierung)
