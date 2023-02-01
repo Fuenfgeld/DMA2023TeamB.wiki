@@ -74,4 +74,4 @@ Zur Beantwortung der Forschungsfrage werden untenstehende Tabellen mit entsprech
 
 
 
-![https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Data%20Warehouse%20Star%20Schema.png](DWH SS)
+![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Data%20Warehouse%20Star%20Schema.png)
