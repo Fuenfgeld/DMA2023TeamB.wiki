@@ -27,24 +27,30 @@ Die gemeinsame Arbeitsumgebung für die Entwicklung und Versionierung der Codes 
 
 Als Entwicklungsumgebung diente [Google Colaboratory](https://colab.research.google.com/), eine Google Cloud Lösung. DIm Rahmen der Google Cloud Lösungen werden sämtliche Serverstrukturen inklusive Hardware, sowie Back-up Lösungen zur Verfügung gestellt. 
 
-## 2.3 Programmiersprachen und Pakete
+## 2.3 Programmiersprachen, Pakete und unterstützende Software
 
-Als Programmiersprache wurde [Python](https://www.python.org/) verwendet. 
-Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle beschrieben: 
+Zum Zeitpunkt des Projekts wurde die Programmiersprache [Python](https://www.python.org/) in der Version 3.11.1 verwendet. 
+Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle gelistet: 
 
 | Paket | Version |  Zweck |
 | -- | -- | -- | 
 | requests | 2.23.0 |  Importieren von Code außerhalb des Colabbook |
 | sqlite3 | 2.6.0 | Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen) |
-| pandas | 1.3.5| Datenanalyse, Data Wrangling, Einlesen von csv-Dateien |
+| pandas | 1.3.5| Datenanalyse, Data Wrangling, Einlesen von CSV-Dateien |
 | numpy | 1.19.5 | Datenverarbeitung außerhalb SQLite |
 | google.colab | 1.0.0 | Zum Mounten von Google-Drive-Ordnern und Verzeichnissen |
-| seaborn | 0.11.1 |   | Graphische Darstellung von Ergebnissen |
-| matplotlib | 3.2.2 |   | Graphische Darstellung von Ergebnissen |
-| sklearn | 0.22.2.post1 |   | Datenanalyse, Preprocessing, Machine Learning |
-| graphviz | 0.10.1 |   | Darstellung von Decision Tree Learning Modellen |
+| seaborn | 0.11.1 | Graphische Darstellung von Ergebnissen |
+| matplotlib | 3.2.2 | Graphische Darstellung von Ergebnissen |
+| sklearn | 0.22.2.post1 | Datenanalyse, Preprocessing, Machine Learning |
+| graphviz | 0.10.1 | Darstellung von Decision Tree Learning Modellen |
+| ipython-sql | 0.10.1 | Zur Ausführung von SQL Anfragen auf der Datenbank |
+| SQLAlchemy  | 2.0.1 | SQL-Toolkit |
+| petl  | 1.7.12 | Zur Exkraktion, Transformation und Laden von Daten |
+| sys  | 3.7.0 | Zur Verfügungstellung von Informationen in Konstanten, Funktionen und Methoden über den Python-Interpreter|
+| datetime  | 1.7.12 | Zur Manipulation von Zeiten und Daten |
+| dmatplotlib.pyplot  | 3.1.2 | Zur Erstellung von Graphen |
 
-Zudem wurde die folgende Software verwendet: 
+Zudem wurde außerhalb von Python die folgende Software verwendet: 
 
 | Software | Version |  Zweck |
 | -- | -- | -- | 
