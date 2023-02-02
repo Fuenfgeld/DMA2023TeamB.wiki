@@ -62,7 +62,7 @@ Beachte hierzu auch die [Datenschutzfolgeabschätzung](https://github.com/Fuenfg
 ### 3.1 Datenerhebung (Daten generieren und bearbeiten)
 
 Die Datenbasis von ANTICOVIS ist vollständig synthetisch und wurde von [Synthea](https://github.com/synthetichealth/synthea) erzeugt.
-Nährere Informationen zum Aufbau der synthetischen Daten sind [hier](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell) zu finden.
+Nährere Informationen zum Aufbau der synthetischen Daten sind [hier](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten) zu finden.
 
 ****Beschreibung der zu erhebenden Forschungsdaten****
 
