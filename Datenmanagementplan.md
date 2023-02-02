@@ -35,7 +35,7 @@ Folgende Hypothesen sollen untersucht werden:
 > 3. Patient:innen, die vor SARS-CoV2-Infektion geimpft wurden und Antikoagulation erhielten, wiesen einen besonders günstigen Erkrankungsverlauf im Vergleich zu Geimpften ohne Antikoagulation bzw. Ungeimpften auf.
 
 Die Ergebnisse von ANTICOVIS können eine Grundlage für die fiktive Empfehlung einer prophylaktischen Antikoagulation von Patient:innen mit Risikokonstellation vor bzw. bei Diagnose einer SARS-CoV2-Infektion darstellen. Wenn durch diese Maßnahmen schwere Erkrankungsverläufe reduziert werden können, ist auch aus gesundheitswirtschaftlicher Perspektive ein Nutzen für die fiktive Allgemeinbevölkerung zu erwarten: Reduktion der Dauer stationärer Aufenthalte bzw. der therapeutischen Breite / Invasivität der Maßnahmen führt zu Kostenreduktion sowie erhöhter Kapazität dieser Ressourcen für das residuelle hierfür vorzusehende (ggf. auch zu "triagierende") Patient:innenkollektiv.
-Beachte hierzu auch die **[Datenschutzfolgeabschätzung]XXXXXXNOCH EINFÜGEN.**
+Beachte hierzu auch die [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung).
 
 ### Richtlinien für das Forschungsdatenmanagement
 
