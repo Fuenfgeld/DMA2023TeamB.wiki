@@ -119,8 +119,8 @@ _5) [Projektübersicht](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C
 
 * Extraktion der Forschungsdaten aus der Datenbank (siehe [ETL_Prozess/Extraktion: Interne Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Extraktion:-Interne-Quelldaten)), damit einhergehend:
 
-* * Anonymisierung der Daten (Details siehe obiger Link zur Extraktion von Daten sowie unsere [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)).
-* * [Integration externer Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Integration-externer-Quelldaten-und-Datenbank-Update).
+  * Anonymisierung der Daten (Details siehe obiger Link zur Extraktion von Daten sowie unsere [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)).
+  * [Integration externer Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Integration-externer-Quelldaten-und-Datenbank-Update).
 
 * Transformation der Forschungsdaten (Details siehe [ETL_Prozess/Star-Shema und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema-und-Datentransformation)).
 
