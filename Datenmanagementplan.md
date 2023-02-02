@@ -147,7 +147,7 @@ Urheberrechte: synthetichealth/Synthea
 
 ****Langzeitarchivierung****
 
-Genauere Erläuterungen zur Eignung dieses GitHub-Repositoriums zur (Langzeit-) Archivierung der Daten gemäß allgemein gültiger Standards findet sich in unserer FAIR-basierten Beschreibung des [ANTICOVIS-Archivierungskonzepts](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Archivierung).
+Genauere Erläuterungen zur Eignung dieses GitHub-Repositoriums zur (Langzeit-) Archivierung der Daten gemäß allgemein gültiger Standards findet sich in unserer FAIR-basierten Beschreibung des [ANTICOVIS-Archivierungskonzepts](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Data-Sharing,-Access-und-Archivierung).
 
 
 
