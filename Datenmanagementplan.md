@@ -53,35 +53,93 @@ Beachte hierzu auch die [Datenschutzfolgeabschätzung](https://github.com/Fuenfg
 | Geidel, Glenn | Arzt| Universitätsklinikum Hamburg-Eppendorf, Klinik und Poliklinik für Dermatologie und Venerologie, Martinistraße 52, 20246 Hamburg, [glenn.geidel@master-bids.de](glenn.geidel@master-bids.de)|
 | Takoh, Jonathan | Arzt  | Asklepios Klinik Barmbek, Klinik für Allgemein- und Viszeralchirurgie, Rübenkamp 220, 22307 Hamburg, [jonathan.takoh@master-bids.de](jonathan.takoh@master-bids.de)|
 | Viebrock, Anastasia | Consultant  | Capgemini Deutschland, Lübecker Straße 128, 22087 Hamburg, Deutschland, [anastasia.viebrock@master-bids.de](anastasia.viebrock@master-bids.de)  |
-| n.a. | Datenmanager:in | n.a. |
-| n.a. | Externe Partner | n.a. |
+| n.a. | Datenmanager:in |  |
+| n.a. | Externe Partner |  |
 
 
 ## 3. Datenmanagement
 
-### 3.1 Datenerhebung (Daten generieren und bearbeiten)
+### 3.1. Datenerhebung
 
 Die Datenbasis von ANTICOVIS ist vollständig synthetisch und wurde von [Synthea](https://github.com/synthetichealth/synthea) erzeugt.
-Nährere Informationen zum Aufbau der synthetischen Daten sind [hier](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten) zu finden.
+Nährere Informationen zum Aufbau der synthetischen Daten sind [hier](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell) zu finden.
 
 ****Beschreibung der zu erhebenden Forschungsdaten****
 
-Es erfolgt die retrospektive Auswertung und Analyse fiktiver patient:innenbezogener klinischer Datenbestände mit Fokus auf den Variablen SARS-CoV2-Infektion, Behandlungsmaßnahmen sowie Medikation der Patient:innen. Die erhobenen Daten können unter den **Tabellen-Informationen des Quelldatenmodells** eingesehen werden. Eine genaue Dokumentation hierzu findet sich auf den Seiten dieses [Wiki/Quelldatenmodells](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten).
+Es erfolgt die retrospektive Auswertung und Analyse fiktiver patient:innenbezogener klinischer Datenbestände mit Fokus auf den Variablen SARS-CoV2-Infektion, Behandlungsmaßnahmen sowie Medikation der Patient:innen. Im ANTICOVIS-Projekt wird zwischen internen und externen Daten unterschieden. Hintergrund ist, dass nach Sichtung der internen Synthea-Quelldaten zur Beantwortung der [Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen) eine Klassifizierung bzw. ein Grading von Elementen der Datenbank für eine hypothesenbeantwortende spätere Analyse erforderlich war. Als externe Daten bezeichnen wir in diesem Projekt solche Quelldaten, welche im Rahmen von Fachliteratur und wissenschaftlichem Kenntnisstand zu den internen Quelldaten von Synthea zugefügt wurden.
+Die internen Synthea-Quelldaten können genauer im [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten) bzw. einzelne Tabellen unter entsprechenden Konfigurationsseiten unseres Wikis eingesehen werden.
+Externe Daten enthalten keine patient:innenspezifischen identifizierenden Merkmale und sind grundsätzlich basierend auf einer Einteilung von Medikamenten oder Impfstoffen in Klassen (siehe [immunizations_classification Tabelle](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-immunizations_classification-Tabelle) und [medication_classification Tabelle](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-medication_classification-Tabelle)) sowie einer Einteilung von Symptomen oder Prozeduren in Schweregrade einer COVID-Erkrankung 
+(siehe [grading Tabelle](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-grading-Tabelle)). Grundlage und vernetzendes Element dieser Klassifikation und Graduierung sind einmalige und eindeutige SNOMED-CT Codes, welche in der internen Quelldatenbank verwendet werden.
 
 Grundsätzlich fällt die Datenverarbeitung von Gesundheitsdaten unter DSGVO Art. 9 (Verarbeitung besonderer Kategorien personenbezogener Daten) bzw. §22 BDSG. Die Rechtmäßigkeit der Datenverarbeitung von Daten, die nicht zur besonderen Kategorie personenbezogener Daten gehören, ist über DSGVO Art. 6 (1) lit.e. begründet. Ferner werden die Grundrichtlinien der Verarbeitung und Speicherung personenbezogener Daten über DSGVO Art. 5 (1) lit.f festgehalten:
+
 > „Personenbezogene Daten müssen in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“)" (DSGVO Art. 5 (1) lit.f ).
 
-Eine vorherige Einwilligung zur Studienteilnahme ist nicht erforderlich, da die Patient:innen inklusive des zugehörigen Datensatzes fiktiv erzeugt wurden, eine Verarbeitung der Patient:innendaten nach vorheriger Anonymisierung erfolgt und die Auswertungen einem höheren öffentlichen Interesse dienen.
+Eine vorherige Einwilligung zur Studienteilnahme ist nicht erforderlich, da die Patient:innen inklusive des zugehörigen Datensatzes fiktiv erzeugt wurden - grundsätzlich wäre hierfür jedoch ein Ethik-Votum erforderlich, welches auch die Patient:inneninformation und Patient:inneneinwilligungserklärung zuvor unter Berücksichtigung eines detaillierten Fragenkataloges und Studienprotokolls des Forschungsvorhabens berücksichtigt. In den internen Quelldaten liegen Pseudonyme (Patient:innen Identifier) inklusive Klarnamen der fiktiven Patient:innen vor. Eine pseudonymisierte Auswertung solcher Daten ist gemäß Ethikkommission Hamburg nur nach vorheriger positivier Votierung gemäß [koordiniertem BO-Studienverfahren](https://www.aerztekammer-hamburg.org/sonstige_studien.html) zulässig.
+Der hier nicht vorliegende Fall einer vorherigen Anonymisierung der internen Quelldaten wäre im Rahmen eines ["Wissenschaftlichen Falls"](https://www.aerztekammer-hamburg.org/wissenschaftlicher_fall.html) der Ethikkommission zur Beratung vor jeglicher Bearbeitung vorzulegen. Die Verarbeitung der Patient:innendaten in unserem Projekt erfolgt nach vorheriger Anonymisierung der bereits pseudonymisierten internen Quelldaten durch Ersatz der Patient:innenidentifier mittels Anonymisierungssoftware in einen zweiten Patient:innenidentifier, der keine weitere Rückverfolgung zu der einzelnen Patient:in in den internen Quelldaten erlaubt. Nachfolgend werden die anonymisierten Daten aus der Datenbank in unser Data Warehouse geladen. Bezüglich der externen Quelldaten ist keine Anonymisierung erfolderlich, da sie keine identifizierenden Merkmale, sondern lediglich allgemeine klassifizierende Elemente enthalten. Allgemein ist hinsichtlich der DSGVO zu konstatieren, dass die Auswertung der internen Quelldaten angesichts unserer drängenden medizinischen Fragestellung ebenfalls einem höheren öffentlichen Interesse dienen.
 
 ****Maßnahmen zur Datenbereinigung und Qualitätssicherung****
 
-Da es sich um synthetische Daten handelt, ist eine umfassende Datenbereinigung nicht erforderlich. Zur Qualitätssicherung wird der Datensatz auf Duplizität von Datensätzen und Vorhandensein leerer Datensätze geprüft. Eine Anonymisierung der Daten erfolgt über eine die Extraktion identifizierender Attribute im **ETL-Prozess** sowie nachfolgender zusätzlicher Pseudonymisierung mittels Transformation (Cape_privacy Package; [Cape Privacy, Inc.](https://docs.capeprivacy.com/getting-started/)) Diese Pseudonymisierung ist nicht umkehrbar. Siehe hierzu auch die projektspezifische **Datenschutz-Folgeabschätzung**. Eine Dokumentation und der Ausschluss unplausibler Datensätze wird unter [Datenqualität und Bereinigung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t) näher erläutert.
+Zur Qualitätssicherung und Datenbereinigung wird der Datensatz auf Duplizität von Datensätzen und Vorhandensein leerer Datensätze geprüft. Eine Anonymisierung der Daten erfolgt über eine die Extraktion identifizierender Attribute im [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess) sowie nachfolgender Anonymisierung mittels Transformation (Cape_privacy Package; [Cape Privacy, Inc.](https://docs.capeprivacy.com/getting-started/)) Diese Anonymisierung ist nicht umkehrbar. Siehe hierzu auch die projektspezifische [Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung). Eine Dokumentation und der Ausschluss unplausibler Datensätze wird unter [Präliminäre Datenexploration und Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t) erläutert.
 
 
-****Datenverarbeitung****
+### 3.2. Datenverarbeitung
 
-Der Workflow der einzelnen Datenverarbeitungsschritte ist in der [visuellen Projektzusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamB) von ANTICOVIS ersichtlich.
-Die technischen Verarbeitungsschritte sind im ANTICOVIS-Wiki dokumentiert. Im Einzelnen beinhalten diese:
+Der Workflow der einzelnen Datenverarbeitungsschritte ist in der [visuellen Projektzusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenflussdiagramm) im Wiki unseres ANTICOVIS-Projekts ersichtlich.
+Die technischen Verarbeitungsschritte sind im ANTICOVIS-Wiki dokumentiert.
+
+**Das ANTICOVIS-Wiki ist für eine intuitive Einsicht von Sekundärnutzer:innen und Interessierten gemäß unseres Vorgehens im Rahmen des Moduls Datenmanagement und Archivierung aufgebaut:**
+_1) [Initiationsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation):_
+    Beschreibt unsere initiale interne Quelldatensichtung und darauf basierende Formulierung von Forschungsfrage bzw. Hypothesen.
+_2) [Planungs- und Organisationsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Organisation):_
+    Beinhaltet hochrelevante Überlegungen vor der eigentlichen Datenverarbeitung in Form dieses 
+    Datenmanagementplans, einer Datenschutzfolgeabschätzung sowie unserer Datenbankerstellung 
+    aus internen Quelldaten.
+_3) [Datenverarbeitungsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung):_
+    Diese umfasst den ETL-Prozess des ANTICOVIS-Projekts. Oben beschriebene interne Quelldaten 
+    wurden exploriert und hinsichtlich ihrer Datenqualität analysiert. Es wurde sich auf die für 
+    unsere Hypothesenbeantwortung relevanten Quelldaten (COVID-19 Datensatz) sowie darin 
+    entsprechende Tabellen konzentriert. Hierbei fiel zur Prozessbeschleunigung und für eine 
+    effiziente Datenanalyse durch Verfassung eines Star-Schemas mit Faktentabelle auf, dass 
+    externe Klassifizierungs- und Graduierungsdaten erforderlich waren. Diese wurden mittels 
+    umfassender Literaturrecherche geneiert und sodann in unsere bestehende Datenbank geladen. 
+    Es erfolgte die Datentransformation mit Laden der Daten in unser Data Warehouse.
+_4) [Datenauswertungsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung):_
+    Wir überlegten uns zielführende Analysepfade und explorierten Methoden, diese zu 
+    realisieren. Ebenfalls sind in unserem Wiki die hieraus resultierenden Ergebisse 
+    beschrieben.
+_5) [Projektübersicht](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C3%BCbersichten):_
+    Nach Abschluss der Phasen haben wir uns für eine um- und zusammenfassende Übersicht des 
+    gesamten Prozesses (Datenflussdiagramm), unserer Codes (Übersicht GitHub Repository) sowie 
+    unserer benutzten Methoden (Systemumgebung) entschieden. Ferner sind hier zentrale 
+    Ausführungen zu Data Sharing, Access Management und Archivierung hinterlegt.
+
+**Ferner bestanden unsere Schritte der Datenverarbeitung aus folgenden Schritten:**
+* Laden der .csv-Quelldaten in eine SQLite3 Quelldatenbank (siehe [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenbankerstellung)).
+
+* Extraktion der Forschungsdaten aus der Datenbank (siehe [ETL_Prozess/Extraktion: Interne Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Extraktion:-Interne-Quelldaten)), damit einhergehend:
+
+* * Anonymisierung der Daten (Details siehe obiger Link zur Extraktion von Daten sowie unsere [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)).
+* * [Integration externer Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Integration-externer-Quelldaten-und-Datenbank-Update).
+
+* Transformation der Forschungsdaten (Details siehe [ETL_Prozess/Star-Shema und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema-und-Datentransformation)).
+
+* Laden der Forschungsdaten in ein SQLite3-basiertes Data Warehouse (Details zum Mapping siehe [ETL_Prozess/Mapping-Tabellen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema-und-Datentransformation)).
+
+### 3.3. Datenauswertung XXX Bearbeiten
+
+****Deskriptive Analysen****
+
+Forschungsfragen:
+
+Die Beantwortung der Forschungsfragen folgte folgendem Schema:
+
+SQL-Abfrage des Data Warehouse und Speicherung der Rückgabe in einem DataFrame (Pandas, SQLite3)
+ggf. Preprocessing Schritte, Umwandeln von kategorialen Variablen in numerische Werte, Diskretisierung von kontinuierlichen Variablen (Sci-Kit Learn)
+ggf. Machine Learning Algorithmen, statistische Auswertungen (Sci-Kit Learn)
+Darstellung der Ergebnisse (Seaborn, Matplotlib)
+Für die Datenauswertung eigens entwickelte Code-Abschnitte sind im [Google-Colabbook Masterfile](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) hinterlegt. Für die Auswertung genutzte Pakete sind unter [System-Umgebung/Versionsinformation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#versionsinformation-zum-zeitpunkt-der-projekterstellung) aufgeführt.
+
 
 **Kommentar Glenn: XXXXXeinfügenXXXXXX**
 
@@ -148,6 +206,3 @@ Urheberrechte: synthetichealth/Synthea
 ****Langzeitarchivierung****
 
 Genauere Erläuterungen zur Eignung dieses GitHub-Repositoriums zur (Langzeit-) Archivierung der Daten gemäß allgemein gültiger Standards findet sich in unserer FAIR-basierten Beschreibung des [ANTICOVIS-Archivierungskonzepts](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Data-Sharing,-Access-und-Archivierung).
-
-
-
