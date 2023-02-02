@@ -53,8 +53,8 @@ Beachte hierzu auch die [Datenschutzfolgeabschätzung](https://github.com/Fuenfg
 | Geidel, Glenn | Arzt| Universitätsklinikum Hamburg-Eppendorf, Klinik und Poliklinik für Dermatologie und Venerologie, Martinistraße 52, 20246 Hamburg, [glenn.geidel@master-bids.de](glenn.geidel@master-bids.de)|
 | Takoh, Jonathan | Arzt  | Asklepios Klinik Barmbek, Klinik für Allgemein- und Viszeralchirurgie, Rübenkamp 220, 22307 Hamburg, [jonathan.takoh@master-bids.de](jonathan.takoh@master-bids.de)|
 | Viebrock, Anastasia | Consultant  | Capgemini Deutschland, Lübecker Straße 128, 22087 Hamburg, Deutschland, [anastasia.viebrock@master-bids.de](anastasia.viebrock@master-bids.de)  |
-| n.a. | Datenmanager:in |  |
-| n.a. | Externe Partner |  |
+| n.a. | Datenmanager:in | n.a. |
+| n.a. | Externe Partner | n.a. |
 
 
 ## 3. Datenmanagement
@@ -66,7 +66,7 @@ Nährere Informationen zum Aufbau der synthetischen Daten sind [hier](https://gi
 
 ****Beschreibung der zu erhebenden Forschungsdaten****
 
-Es erfolgt die retrospektive Auswertung und Analyse fiktiver patient:innenbezogener klinischer Datenbestände mit Fokus auf den Variablen SARS-CoV2-Infektion, Behandlungsmaßnahmen sowie Medikation der Patient:innen. Die erhobenen Daten können unter den **Tabellen-Informationen des Quelldatenmodells** eingesehen werden. Eine genaue Dokumentation hierzu findet sich auf den Seiten dieses [Wiki/Quelldatenmodells](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell).
+Es erfolgt die retrospektive Auswertung und Analyse fiktiver patient:innenbezogener klinischer Datenbestände mit Fokus auf den Variablen SARS-CoV2-Infektion, Behandlungsmaßnahmen sowie Medikation der Patient:innen. Die erhobenen Daten können unter den **Tabellen-Informationen des Quelldatenmodells** eingesehen werden. Eine genaue Dokumentation hierzu findet sich auf den Seiten dieses [Wiki/Quelldatenmodells](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten).
 
 Grundsätzlich fällt die Datenverarbeitung von Gesundheitsdaten unter DSGVO Art. 9 (Verarbeitung besonderer Kategorien personenbezogener Daten) bzw. §22 BDSG. Die Rechtmäßigkeit der Datenverarbeitung von Daten, die nicht zur besonderen Kategorie personenbezogener Daten gehören, ist über DSGVO Art. 6 (1) lit.e. begründet. Ferner werden die Grundrichtlinien der Verarbeitung und Speicherung personenbezogener Daten über DSGVO Art. 5 (1) lit.f festgehalten:
 > „Personenbezogene Daten müssen in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“)" (DSGVO Art. 5 (1) lit.f ).
