@@ -4,13 +4,17 @@
 2. [Verantwortlichkeiten (Kontaktdaten)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#2-verantwortlichkeiten-kontaktdaten)
 3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#3-datenmanagement)
 
-    3.1. [Datenerhebung (Daten generieren und bearbeiten)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#31-datenerhebung-daten-generieren-und-bearbeiten)
+    3.1. [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan/_edit#31-datenerhebung)
+    
+    3.2. [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan/_edit#32-datenverarbeitung)
 
-    3.2. [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#32-datenspeicherung-und-datenzugriff)
+    3.3. [Datenauswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan/_edit#33-datenauswertung-xxx-bearbeiten)
 
-    3.3. [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#33-datendokumentation-und-metadaten-erstellen)
+    3.4. [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan/_edit#34-datenspeicherung-und-datenzugriff)
 
-    3.4. [Data Sharing](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#34-data-sharing)
+    3.5. [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan/_edit#35-datendokumentation-und-metadaten-erstellen)
+
+    3.6. [Data Sharing, Accessmanagement und Archivierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan/_edit#36-data-sharing-accessmanagement-und-archivierung)
 
 
 
@@ -144,7 +148,7 @@ Für die Datenauswertung eigens entwickelte Code-Abschnitte sind im [Google-Cola
 **Kommentar Glenn: XXXXXeinfügenXXXXXX**
 
 
-### 3.2 Datenspeicherung und Datenzugriff
+### 3.4. Datenspeicherung und Datenzugriff
 
 ****Allgemeines zur Datenspeicherung und zum Datenzugriff****
 
@@ -167,7 +171,7 @@ Die Quelldaten sind nur für Teilnehmende des berufsbegleitenden Masterstudienga
 Weitere technische oder organisatorische Schutzmaßnahmen erfolgen aufgrund der fiktiven Natur der Daten Nicht. Die Verarbeitung der Daten erfolgt innerhalb der Systemlandschaft von Google (Colab). Ein Transfer erfolgt nicht. Eine Verschlüsselung erfolgt nicht.
 
 
-### 3.3 Datendokumentation und Metadaten erstellen 
+### 3.5. Datendokumentation und Metadaten erstellen 
 
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die Datawarehouse-Datensätze, die Transformation sowie der Ergebnisse wird in einem [GitHub Repository](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung) zur Verfügung gestellt. Alle Codes werden außerdem als Archiv in Google-Drive gespeichert. Auswertungen und Berechnungen auf Grundlage der Daten bleiben als Ausgabe im Google Colab-Book einsehbar. Ebenfalls werden erzeugte Grafiken bzw. wissenschaftliche Datenauswertungen im Google-Drive-Ordner des ANTICOVIS-Projekts gespeichert. Eine genaue technische Dokumentation der Datenbearbeitung bzw. des Datenflusses im Rahmen des Projekts sowie Dokumentation der Forschungsdatenauswertung erfolgt im [Wiki des ANTICOVIS-Repositoriums](https://github.com/Fuenfgeld/DMA2023TeamB/wiki) über Schlagwörter nach fachspezifischen Thesauri.
 Eine Dokumentationsübersicht ist im [Wiki-Inhaltsverzeichnis von ANTICOVIS](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Inhaltsverzeichnis) ersichtlich.
@@ -190,7 +194,7 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 **Visuelle Zusammenfasssung von ANTICOVIS (Daten- und Arbeitsfluss)**
 
 
-### 3.4 Data Sharing
+### 3.6. Data Sharing, Accessmanagement und Archivierung
 
 ****Publikation, Verfügbarmachung der Daten****
 
