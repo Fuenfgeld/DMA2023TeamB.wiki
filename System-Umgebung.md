@@ -25,7 +25,7 @@ Die gemeinsame Arbeitsumgebung für die Entwicklung und Versionierung der Codes 
 
 ## 2.2 Entwicklungsumgebung
 
-Als Entwicklungsumgebung diente [Google Colaboratory](https://colab.research.google.com/), eine Google Cloud Lösung. DIm Rahmen der Google Cloud Lösungen werden sämtliche Serverstrukturen inklusive Hardware, sowie Back-up Lösungen zur Verfügung gestellt. 
+Als Entwicklungsumgebung diente [Google Colaboratory](https://colab.research.google.com/), eine Google Cloud Lösung. Im Rahmen der Google Cloud Lösungen werden sämtliche Serverstrukturen inklusive Hardware, sowie Back-up Lösungen zur Verfügung gestellt. 
 
 ## 2.3 Programmiersprachen, Pakete und unterstützende Software
 
