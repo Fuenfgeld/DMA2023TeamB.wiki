@@ -24,7 +24,7 @@
 ### **[Planung und Organisation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Organisation)**
 * [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)
 * [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)
-* [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenbankerstellung)
+* [Implementierung der SQL-Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenbankerstellung)
 
 ### **[Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung)**
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
