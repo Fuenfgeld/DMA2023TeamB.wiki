@@ -38,7 +38,7 @@
       * [Mapping-Faktentabelle Tabelle "F_Erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22F_Erkrankungsverlauf%22)
       * [Mapping-Dimensionstabelle "d_patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_patients%22)
       * [Mapping-Dimensionstabelle "d_devices"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensiontabelle-%22d_devices%22)
-      * [Mapping-Tabelle "D_immunizations_classification"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22D_immunizations_classification%22)
+      * [Mapping-Dimensionstabelle "d_immunizations"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_immunizations%22)
       * [Mapping-Tabelle "D_medication_classification"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22D_medication_classification%22)
    * [Implementation in ANTICOVIS-Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Implementation-in-ANTICOVIS-Data-Warehouse)
 
