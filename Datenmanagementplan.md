@@ -1,4 +1,4 @@
-# Inhaltsverzeichnis
+# Struktur des Datenmanagementplans
 
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#1-administrative-daten)
 2. [Verantwortlichkeiten (Kontaktdaten)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#2-verantwortlichkeiten-kontaktdaten)
