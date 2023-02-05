@@ -1,5 +1,3 @@
-### d_patients Tabelle
-
 ### Tabelle _d_patients_
 
 | Schlüssel | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
