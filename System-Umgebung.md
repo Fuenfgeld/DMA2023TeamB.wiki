@@ -30,7 +30,7 @@ Als Entwicklungsumgebung diente [Google Colaboratory](https://colab.research.goo
 ## 2.3 Programmiersprachen, Pakete und unterstützende Software
 
 Zum Zeitpunkt des Projekts wurde die Programmiersprache [Python](https://www.python.org/) in der Version 3.11.1 verwendet. 
-Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle gelistet: 
+Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle gelistet: #40: Muss noch geupdated werden
 
 | Paket | Version |  Zweck |
 | -- | -- | -- | 
