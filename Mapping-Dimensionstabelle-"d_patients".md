@@ -1,4 +1,4 @@
-### Tabelle _d_patients_
+### Dimensionstabelle _d_patients_
 
 | Schlüssel | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- | -- |
