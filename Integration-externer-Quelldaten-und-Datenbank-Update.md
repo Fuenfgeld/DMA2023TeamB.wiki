@@ -28,4 +28,6 @@ In dem ursprünglichen Design des DWH sollten externe Quelldaten zur Analyse und
 | | medications_code_description | NVARCHAR(256) | DEFAULT NULL | Beschreibung des SNOWMED-CT Codes |
 
 
+![Star Schema DWH Darstellung - Altes Design](https://github.com/Fuenfgeld/DMA2023TeamB/blob/772624074f4194a4e81dddddd4e1565a07cb1eec/Darstellungen/Star%20Schema%20DWH%20Darstellung%20-%20Altes%20Design.png)
 
+![Star Schema DWH Drawio - Altes Design](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Star%20Schema%20DWH%20Drawio%20-%20Altes%20Design.png)
