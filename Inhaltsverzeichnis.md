@@ -1,45 +1,45 @@
 # [Initiation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation)
 ## [Datengrundlage und Quellmodell intern erhobener Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten)
 ### [Konfiguration Tabelle _careplans_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-careplans)
-### Konfiguration Tabelle _conditions_
-### Konfiguration Tabelle _disease_
-### Konfiguration Tabelle _encounters_
-### Konfiguration Tabelle _imaging_studies_
-### Konfiguration Tabelle _immunizations_
-### Konfiguration Tabelle _medications_
-### Konfiguration Tabelle _observations_
-### Konfiguration Tabelle _organizations_
-### Konfiguration Tabelle _patients_
-### Konfiguration Tabelle _payer_transitions_
-### Konfiguration Tabelle _payers_
-### Konfiguration Tabelle _procedures_
-### Konfiguration Tabelle _providers_
-### Konfiguration Tabelle _supplies_
-## Fragestellung und Hypothesen
-# Planung und Organisation
-## Datenmanagementplan
-## Datenschutzfolgeabschätzung
-## Datenbankerstellung
-# Datenverarbeitung 
-## ETL-Prozess 
+### [Konfiguration Tabelle _conditions_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-conditions)
+### [Konfiguration Tabelle _disease_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-devices)
+### [Konfiguration Tabelle _encounters_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-encounters)
+### [Konfiguration Tabelle _imaging_studies_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-imaging_studies)
+### [Konfiguration Tabelle _immunizations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-immunizations)
+### [Konfiguration Tabelle _medications_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-medications)
+### [Konfiguration Tabelle _observations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-observations)
+### [Konfiguration Tabelle _organizations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-organizations)
+### [Konfiguration Tabelle _patients_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-patients)
+### [Konfiguration Tabelle _payer_transitions_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-payer_transitions)
+### [Konfiguration Tabelle _payers_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-payers)
+### [Konfiguration Tabelle _procedures_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-procedures)
+### [Konfiguration Tabelle _providers_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-providers)
+### [Konfiguration Tabelle _supplies_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-supplies)
+## [Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen)
+# [Planung und Organisation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Organisation)
+## [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)
+## [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)
+## [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenbankerstellung)
+# [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung)
+## [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
 ### Präliminäre Datenexploration und Datenqualität
-### Extraktion: Interne Quelldaten
-### Integration externer Quelldaten und Update Datenbank 
-### Star-Schema und Datentransformation 
-* Mapping-Tabelle "F_Erkrankungsverlauf"
-* Mapping-Tabelle "D_Patients"
-* Mapping-Tabelle "D_Conditions"
-* Mapping-Tabelle "D_Devices"
-* Mapping-Tabelle "D_Medications"
-* Mapping-Tabelle "D_Immunizations"
-* Mapping-Tabelle "D_Encounters"
-* Mapping-Tabelle "D_Procedures" 
-### Implementation in ANTICOVIS-Data Warehouse
-# Datenauswertung
-## Datenanalyse 
-## Ergebnisse 
-# Projektübersichten 
-## Datenflussdiagramm 
-## Übersicht GitHub Repository 
-## Systemumgebung
-## Data Sharing, Access und Archivierung
+### [Extraktion: Interne Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t)
+### [Integration externer Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Integration-externer-Quelldaten-und-Datenbank-Update)
+### [Star-Schema und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema-und-Datentransformation)
+* [Mapping-Tabelle "F_Erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22F_Erkrankungsverlauf%22)
+* [Mapping-Tabelle "D_Patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22D_patients%22)
+* Mapping-Tabelle "D_Conditions" - noch zu erstellen
+* Mapping-Tabelle "D_Devices" - noch zu erstellen
+* Mapping-Tabelle "D_Medications" - noch zu erstellen
+* Mapping-Tabelle "D_Immunizations" - noch zu erstellen
+* Mapping-Tabelle "D_Encounters" - noch zu erstellen
+* Mapping-Tabelle "D_Procedures" - noch zu erstellen
+### [Implementation in ANTICOVIS Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Implementation-in-ANTICOVIS-Data-Warehouse)
+# [Datenauswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung)
+## [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenanalyse)
+## [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Ergebnisse)
+# [Projektübersichten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C3%BCbersichten)
+## [Datenflussdiagramm](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenflussdiagramm)
+## [Übersicht GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/%C3%9Cbersicht-GitHub-Repository)
+## [Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/System-Umgebung)
+## [Data Sharing, Access und Archivierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Data-Sharing,-Access-und-Archivierung)
