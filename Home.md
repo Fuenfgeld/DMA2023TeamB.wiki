@@ -8,21 +8,4 @@
 
 Dieses Wiki dient als Dokumentation der Datenverwaltung sowie des Projektverlaufes.
 
-## **Struktur**
-
-### **Administrative Dokumentation**
-
-* [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)
-
-
-### **Technische Dokumentation**
-
-* [System-Umgebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/System-Umgebung)
-* [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenmodell)
-* [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
-
-
-
-### **Wissenschaftliche Erkenntnisse**
-
-* [Forschungsergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Forschungsergebnisse)
+Die Struktur des Projekts ist im [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Inhaltsverzeichnis) wiedergegeben.
