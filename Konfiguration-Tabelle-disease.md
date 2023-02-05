@@ -1,10 +1,10 @@
 ### Tabelle _disease_
 
-| Schlüssel | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
+| | Column Name | Data Type | Features | Description |
 | -- | -- | -- | -- | -- |
-|| start | DATE (YYYY-MM-DD) | DEFAULT NULL | Datum Beginn der Erkrankung |
-|| stop | DATE (YYYY-MM-DD) | DEFAULT NULL | Datum Ende der Erkrankung |
-| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) ![image](https://user-images.githubusercontent.com/122311381/215612323-32baff3f-93a5-448b-87d7-8a86c3098883.png) | patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES [patients (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-patients) | Beschreibung siehe verlinkte Tabelle |
-| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) ![image](https://user-images.githubusercontent.com/122311381/215612323-32baff3f-93a5-448b-87d7-8a86c3098883.png) | encounter_id | NVARCHAR(256) |  PRIMARY KEY, FOREIGN KEY REFERENCES [encounters (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-encounters) | Beschreibung siehe verlinkte Tabelle |
+|| start | DATE (YYYY-MM-DD) | DEFAULT NULL | Beginning of disease. |
+|| stop | DATE (YYYY-MM-DD) | DEFAULT NULL | End of disease, if applicable. |
+| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) ![image](https://user-images.githubusercontent.com/122311381/215612323-32baff3f-93a5-448b-87d7-8a86c3098883.png) | patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES [patients (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-patients) | Foreign key to the patient. |
+| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) ![image](https://user-images.githubusercontent.com/122311381/215612323-32baff3f-93a5-448b-87d7-8a86c3098883.png) | encounter_id | NVARCHAR(256) |  PRIMARY KEY, FOREIGN KEY REFERENCES [encounters (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-encounters) | Foreign key to the Encounter when the disease was diagnosed. |
 | ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) | code | NVARCHAR(256) | PRIMARY KEY | SNOMED CT Concept Clinical finding Code |
-|| description | NVARCHAR(256) | DEFAULT NULL | SNOMED CT Concept Clinical finding Beschreibung |
+|| description | NVARCHAR(256) | DEFAULT NULL | SNOMED CT Concept Clinical finding description. |
