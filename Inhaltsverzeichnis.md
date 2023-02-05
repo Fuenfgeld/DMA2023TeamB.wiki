@@ -1,31 +1,66 @@
-# [Initiation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation)
-## [Datengrundlage und Quellmodell intern erhobener Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten)
-### [Konfiguration Tabelle _careplans_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-careplans)
-### [Konfiguration Tabelle _conditions_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-conditions)
-### [Konfiguration Tabelle _disease_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-devices)
-### [Konfiguration Tabelle _encounters_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-encounters)
-### [Konfiguration Tabelle _imaging_studies_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-imaging_studies)
-### [Konfiguration Tabelle _immunizations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-immunizations)
-### [Konfiguration Tabelle _medications_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-medications)
-### [Konfiguration Tabelle _observations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-observations)
-### [Konfiguration Tabelle _organizations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-organizations)
-### [Konfiguration Tabelle _patients_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-patients)
-### [Konfiguration Tabelle _payer_transitions_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-payer_transitions)
-### [Konfiguration Tabelle _payers_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-payers)
-### [Konfiguration Tabelle _procedures_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-procedures)
-### [Konfiguration Tabelle _providers_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-providers)
-### [Konfiguration Tabelle _supplies_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-supplies)
-## [Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen)
-# [Planung und Organisation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Organisation)
-## [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)
-## [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)
-## [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenbankerstellung)
-# [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung)
-## [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
-### [Präliminäre Datenexploration und Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t)
-### [Extraktion: Interne Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t)
-### [Integration externer Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Integration-externer-Quelldaten-und-Datenbank-Update)
-### [Star-Schema und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema-und-Datentransformation)
+# Einleitende Worte zu Struktur und Inhalt des ANTICOVIS-Wikis:
+**Das ANTICOVIS-Wiki ist für eine intuitive Einsicht von Sekundärnutzer:innen und Interessierten gemäß unseres Vorgehens im Rahmen des Moduls Datenmanagement und Archivierung aufgebaut:**
+
+_1) [Initiationsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation):_
+    Beschreibt unsere initiale interne Quelldatensichtung und darauf basierende Formulierung von Forschungsfrage bzw. Hypothesen.
+
+_2) [Planungs- und Organisationsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Organisation):_
+    Beinhaltet hochrelevante Überlegungen vor der eigentlichen Datenverarbeitung in Form dieses 
+    Datenmanagementplans, einer Datenschutzfolgeabschätzung sowie unsere Datenbankerstellung 
+    aus internen Quelldaten.
+
+_3) [Datenverarbeitungsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung):_
+    Diese umfasst den ETL-Prozess des ANTICOVIS-Projekts. Oben beschriebene interne Quelldaten 
+    werden exploriert und hinsichtlich ihrer Datenqualität analysiert. Es wrid sich auf die für 
+    unsere Hypothesenbeantwortung relevanten Quelldaten (COVID-19 Datensatz) sowie darin 
+    entsprechende Tabellen konzentriert. Zur Prozessbeschleunigung und für eine 
+    effiziente Datenanalyse wird auf externe Klassifizierungs- und Graduierungsinformationen zurückgegriffen. Diese werden mittels 
+    umfassender Literaturrecherche generiert und auf die internen Daten bei der Analyse angewendet.
+
+_4) [Datenauswertungsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung):_
+    Überlegen zielführender Analysepfade und Exploration von Methoden, diese zu 
+    realisieren. Ebenfalls werden in unserem Wiki die hieraus resultierenden Ergebnisse 
+    beschrieben.
+
+_5) [Projektübersicht](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C3%BCbersichten):_
+    Nach Abschluss der Phasen soll eine um- und zusammenfassende Übersicht des 
+    gesamten Prozesses (Datenflussdiagramm), unserer Codes (Übersicht GitHub Repository) sowie 
+    unserer benutzten Methoden (Systemumgebung) erstellt werden. Ferner sind hier zentrale 
+    Ausführungen zu Data Sharing, Access Management und Archivierung zu hinterlegen.
+
+Nachfolgend sind die einzelnen Wiki-Abschnitte in Form eines verlinkten Inhaltsverzeichnisses zur Übersicht aufgeführt:
+
+
+# [1. Initiation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation)
+## [1.1. Datengrundlage und Quellmodell intern erhobener Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten)
+### [1.1.1. Konfiguration Tabelle _careplans_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-careplans)
+### [1.1.2. Konfiguration Tabelle _conditions_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-conditions)
+### [1.1.3. Konfiguration Tabelle _disease_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-devices)
+### [1.1.4. Konfiguration Tabelle _encounters_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-encounters)
+### [1.1.5. Konfiguration Tabelle _imaging_studies_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-imaging_studies)
+### [1.1.6. Konfiguration Tabelle _immunizations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-immunizations)
+### [1.1.7. Konfiguration Tabelle _medications_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-medications)
+### [1.1.8. Konfiguration Tabelle _observations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-observations)
+### [1.1.9. Konfiguration Tabelle _organizations_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-organizations)
+### [1.1.10. Konfiguration Tabelle _patients_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-patients)
+### [1.1.11. Konfiguration Tabelle _payer_transitions_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-payer_transitions)
+### [1.1.12. Konfiguration Tabelle _payers_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-payers)
+### [1.1.13. Konfiguration Tabelle _procedures_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-procedures)
+### [1.1.14. Konfiguration Tabelle _providers_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-providers)
+### [1.1.15. Konfiguration Tabelle _supplies_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-supplies)
+## [1.2. Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen)
+
+# [2. Planung und Organisation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Organisation)
+## [2.1. Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)
+## [2.2. Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)
+## [2.3. Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenbankerstellung)
+
+# [3. Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung)
+## [3.1. ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
+### [3.1.1. Präliminäre Datenexploration und Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t)
+### [3.1.2. Extraktion: Interne Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t)
+### [3.1.3. Integration externer Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Integration-externer-Quelldaten-und-Datenbank-Update)
+### [3.1.4. Star-Schema und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema-und-Datentransformation)
 * [Mapping-Tabelle "F_Erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22F_Erkrankungsverlauf%22)
 * [Mapping-Tabelle "D_Patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22D_patients%22)
 * Mapping-Tabelle "D_Conditions" - noch zu erstellen
@@ -34,12 +69,14 @@
 * Mapping-Tabelle "D_Immunizations" - noch zu erstellen
 * Mapping-Tabelle "D_Encounters" - noch zu erstellen
 * Mapping-Tabelle "D_Procedures" - noch zu erstellen
-### [Implementation in ANTICOVIS Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Implementation-in-ANTICOVIS-Data-Warehouse)
-# [Datenauswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung)
-## [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenanalyse)
-## [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Ergebnisse)
-# [Projektübersichten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C3%BCbersichten)
-## [Datenflussdiagramm](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenflussdiagramm)
-## [Übersicht GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/%C3%9Cbersicht-GitHub-Repository)
-## [Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/System-Umgebung)
-## [Data Sharing, Access und Archivierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Data-Sharing,-Access-und-Archivierung)
+### [3.1.5. Implementation in ANTICOVIS Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Implementation-in-ANTICOVIS-Data-Warehouse)
+
+# [4. Datenauswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung)
+## [4.1. Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenanalyse)
+## [4.2. Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Ergebnisse)
+
+# [5. Projektübersichten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C3%BCbersichten)
+## [5.1. Datenflussdiagramm](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenflussdiagramm)
+## [5.2. Übersicht GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/%C3%9Cbersicht-GitHub-Repository)
+## [5.3. Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/System-Umgebung)
+## [5.4. Data Sharing, Access und Archivierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Data-Sharing,-Access-und-Archivierung)
