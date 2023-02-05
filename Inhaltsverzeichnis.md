@@ -1,4 +1,3 @@
-# Startseite ANTICOVIS Seite 
 # Initiation 
 ## Datengrundlage und Quellmodell intern erhobener Daten
 ### Konfiguration Tabelle _careplans _
