@@ -1,4 +1,4 @@
-### D_medication_classification Tabelle 
+### Dimensionstabelle _d_medications_
 
 | Schlüssel | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- | -- |
