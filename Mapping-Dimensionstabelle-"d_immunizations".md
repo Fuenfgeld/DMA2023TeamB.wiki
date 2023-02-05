@@ -1,4 +1,4 @@
-### D_immunizations_classification Tabelle 
+### Dimensionstabelle _d_immunizations_
 
 | Schlüssel | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- | -- |
