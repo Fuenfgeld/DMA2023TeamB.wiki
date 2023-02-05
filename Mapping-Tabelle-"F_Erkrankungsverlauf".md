@@ -1,4 +1,4 @@
-### F_Erkrankungsverlauf Tabelle
+### F_Erkrankungsverlauf Tabelle - in Anpassung
 
 ### Tabelle _patients_
 
@@ -10,3 +10,4 @@
 | | devices_code | INTEGER | DEFAULT NULL | FOREGIN KEY zu D_grading, SNOMED-CT Code aus interner Quelldatentabelle [devices]()|
 | | procedures_code | INTEGER | DEFAULT NULL | FOREGIN KEY zu D_grading, SNOMED-CT Code aus interner Quelldatentabelle [procedures]()|
 | | immunizations_code | INTEGER | DEFAULT NULL | FOREIGN KEY zu D_immunizations_classification, SNOMED-CT Code aus interner Quelldatentabelle [immunizations]()|
+| | encounters_id| INTEGER | DEFAULT NULL | FOREIGN KEY zu D_immunizations_classification, SNOMED-CT Code aus interner Quelldatentabelle [immunizations]()|
