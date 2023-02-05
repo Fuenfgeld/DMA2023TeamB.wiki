@@ -35,7 +35,7 @@
       * [Konfiguration immunizations_classification Tabelle](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-immunizations_classification-Tabelle)
       * [Konfiguration medication_classification Tabelle](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-medication_classification-Tabelle)
    * [Star-Schema und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema-und-Datentransformation)
-      * [Mapping-Tabelle "F_Erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22F_Erkrankungsverlauf%22)
+      * [Mapping-Faktentabelle Tabelle "F_Erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22F_Erkrankungsverlauf%22)
       * [Mapping-Tabelle "D_patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22D_patients%22)
       * [Mapping-Tabelle "D_grading"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22D_grading%22)
       * [Mapping-Tabelle "D_immunizations_classification"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22D_immunizations_classification%22)
