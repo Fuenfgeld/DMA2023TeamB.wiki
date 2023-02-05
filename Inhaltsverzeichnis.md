@@ -1,6 +1,6 @@
 # [Initiation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation)
 ## [Datengrundlage und Quellmodell intern erhobener Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten)
-### Konfiguration Tabelle _careplans_
+### [Konfiguration Tabelle _careplans_](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-careplans)
 ### Konfiguration Tabelle _conditions_
 ### Konfiguration Tabelle _disease_
 ### Konfiguration Tabelle _encounters_
