@@ -1,11 +1,19 @@
 # Einleitung
 
 Das ANTICOVIS Projekt basiert auf synthetischen Patient:innendatensätzen, die durch den "[Synthea Patient Generator](https://github.com/synthetichealth/synthea)" generiert worden sind. 
-Die Quelldatensätze liegen im CSV Format vor und umfassen die Erkrankungen Allergie, Asthma, Mammakarzinom, Kolonkarzinom, COVID-19, Dermatitis, Lungenkarzinom und Metabolisches Syndrom. 
+Die Quelldatensätze liegen im CSV Format vor und umfassen die Erkrankungen
 
-Für die Beantwortung der Hypothesen des ANTICOVIS Projekts wurde der [COVID-19 Datensatz](https://github.com/Fuenfgeld/DatamanagementAndArchiving/tree/main/SynteticPatientData) selektiert - alle internen Quelldateien der übrigen Erkrankungsentitäten waren für die weiteren Prozesse im Projekt nachrangig.
+* Allergie
+* Asthma
+* Mammakarzinom
+* Kolonkarzinom
+* COVID-19
+* Dermatitis
+* Lungenkarzinom
+* Metabolisches Syndrom. 
 
-Die Struktur des COVID-19 Quelldatensatzes ist im Folgenden aufgeführt.
+Die Struktur des COVID-19 Quelldatensatzes ist im Folgenden aufgeführt. Basierend auf dem [CSV File Data Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) sind in diesem Wiki (bzw. auch in der untenstehenden Tabelle direkt verlinkt) die einzelnen Quelldatentabellen inkl. von Synthea angegebener Primär- und Fremdschlüsselbedingungen aufgeführt.
+
 
 # Struktur des COVID-19 CSV Quelldatensatzes
 
@@ -28,16 +36,29 @@ Die Struktur des COVID-19 Quelldatensatzes ist im Folgenden aufgeführt.
 | [providers.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/providers.csv) | Daten zu Leistungserbringern (Ärztedaten) |
 | [supplies.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/supplies.csv) | Daten zu Materialien |
 
-Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrankung, manche CSV Dateien enthalten jedoch keine Daten. Für den analysierten COVID-19 Datensatz sind in den folgenden CSV Dateien keinerlei Daten hinterlegt: 
+# Sichten der Quelldaten und relevanten Daten für Forschungsfragen
+Aus den bereitgestellten CSV Quelldateien wurden mittels Visualisierung der Tabellen sowie Hinzunahme des von Synthea bereitgestellten [CSV File Data Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) die relevanten Daten zur Beantwortung der Forschungsfragen des Projekts identifiziert.
+Für die Beantwortung der wissenschaftlichen Fragen ist zunächst eine Beschränkung auf das [COVID-19 Dataset](https://github.com/Fuenfgeld/DatamanagementAndArchiving/tree/main/SynteticPatientData) möglich.
+
+Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrankung, manche CSV Dateien enthalten jedoch keine Daten. Für den COVID-19 Datensatz sind in den folgenden CSV Dateien keinerlei Daten hinterlegt:
 
 * disease.csv
 * imaging_studies.csv
 
+Ferner sind zur Beantwortung der [Fragestellungen]() folgende Tabellen des COVID-19 Datensatzes nicht erforderlich:
+
+* careplans.csv
+* observations.csv
+* organizations.csv
+* payer_transitions.csv
+* payers.csv
+* providers.csv
+* supplies.csv
+
 
 # Implementierung einer Datenbank
 
-Für die Implementierung der Datenbank wurde ein Google Colab Notebook, eine Cloud-gehostete Version von Jupyter Notizbuch, verwendet. 
-Hierbei erfolgte der Import der CSV Dateien des COVID-19 Datensatzes in eine SQLite-Datenbank über ein Python Script. 
+Die Implementierung der Quelldaten erfolgte über ein Python Script unter Nutzung eines Google Colab Notebooks, eine Cloud-gehostete Version von Jupyter Notebook.
 
 ## Quellcode
 
