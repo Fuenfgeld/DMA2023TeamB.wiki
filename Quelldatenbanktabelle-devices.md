@@ -1,4 +1,4 @@
-### Tabelle _devices_
+### Quelldatenbanktabelle _devices_
 
   | Spaltenname | Datentyp | Änderung | Beschreibung
 -- | -- | -- | -- | --
