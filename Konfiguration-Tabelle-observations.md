@@ -1,5 +1,7 @@
 ### Tabelle _observations_
 
+Die Spalte "Category" ist nicht Bestandteil der Datenbanktabellen und somit nur im Data Dictionary aufgeführt.
+
   | Spaltenname | Datentyp | Erforderlich? | Beschreibung
 -- | -- | -- | -- | --
   | Date | iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') | true | The date and time the observation was performed.
