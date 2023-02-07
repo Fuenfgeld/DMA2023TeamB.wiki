@@ -1,6 +1,6 @@
 # Einleitung
 
-Das ANTICOVIS Projekt basiert auf synthetischen Patient:innendatensätzen, die durch den "[Synthea Patient Generator](https://github.com/synthetichealth/synthea)" generiert worden sind. 
+Das ANTICOVIS Projekt basiert auf synthetischen Patient:innendatensätzen, die durch den "[Synthea Patient Generator](https://github.com/synthetichealth/synthea)" generiert worden sind.
 Die Quelldatensätze liegen im CSV Format vor und umfassen die Erkrankungen
 
 * Allergie
@@ -12,10 +12,13 @@ Die Quelldatensätze liegen im CSV Format vor und umfassen die Erkrankungen
 * Lungenkarzinom
 * Metabolisches Syndrom. 
 
-Die Struktur des COVID-19 Quelldatensatzes ist im Folgenden aufgeführt. Basierend auf dem [CSV File Data Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) sind in diesem Wiki (bzw. auch in der untenstehenden Tabelle direkt verlinkt) die einzelnen Quelldatentabellen inkl. von Synthea angegebener Primär- und Fremdschlüsselbedingungen aufgeführt.
-
-
 # Struktur des COVID-19 CSV Quelldatensatzes
+
+Die Struktur des COVID-19 Quelldatensatzes ist im Folgenden aufgeführt.
+Es werden Patient:innen gelistet, denen Fälle (Encounter) mit jewweiligen Symptomen, Medikation und Prozeduren zugeordnet werden können. Zudem existiert eine mit Patient:innen verlinkte Auflistung der jeweiligen Versicherer, die einen bestimmten Betrag der entstandenen Kosten übernehmen. Items, die in einem Fall Anwendung finden, haben eine Preiszuweisung. Zudem existieren Daten zu Leistungserbringern (Ärzt:innendaten) in der Tabelle "Providers".
+
+In der untenstehenden Tabelle ist eine Übersicht der Quelldatentabellen pro Erkrankung mit Verlinkung zu der in unserem Wiki einzeln aufgeführten Tabellen dargestellt.
+Die einzelnen Tabellen werden basierend auf dem von Synthea bereitgestellten [CSV File Data Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) gelistet. Wir haben die im Synthea Data Dictionary gemachten Angaben mit dem Quelldatensatz verglichen und Diskordanzen entsprechend erläutert.
 
 | CSV-Datei  | Beschreibung |
 | ------------- | ------------- |
@@ -36,38 +39,14 @@ Die Struktur des COVID-19 Quelldatensatzes ist im Folgenden aufgeführt. Basiere
 | [providers.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/providers.csv) | Daten zu Leistungserbringern (Ärztedaten) |
 | [supplies.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/supplies.csv) | Daten zu Materialien |
 
-# Sichten der Quelldaten und relevanten Daten für Forschungsfragen
-Aus den bereitgestellten CSV Quelldateien wurden mittels Visualisierung der Tabellen sowie Hinzunahme des von Synthea bereitgestellten [CSV File Data Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) die relevanten Daten zur Beantwortung der Forschungsfragen des Projekts identifiziert.
-Für die Beantwortung der wissenschaftlichen Fragen ist zunächst eine Beschränkung auf das [COVID-19 Dataset](https://github.com/Fuenfgeld/DatamanagementAndArchiving/tree/main/SynteticPatientData) möglich.
 
-Die in der oberen Tabelle beschriebenen CSV Dateien existieren für jede Erkrankung, manche CSV Dateien enthalten jedoch keine Daten. Für den COVID-19 Datensatz sind in den folgenden CSV Dateien keinerlei Daten hinterlegt:
+## ER-Modell der Quelldaten
 
-* disease.csv
-* imaging_studies.csv
+Das ER-Modell aller Quelldaten von Synthea ist im Folgenden aufgelistet:
 
-Ferner sind zur Beantwortung der [Fragestellungen]() folgende Tabellen des COVID-19 Datensatzes nicht erforderlich:
+![ER-Modell](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ER_Modell_alle_Quelldaten.jpg)
 
-* careplans.csv
-* observations.csv
-* organizations.csv
-* payer_transitions.csv
-* payers.csv
-* providers.csv
-* supplies.csv
+# Sichtung Quelldaten zur Generierung von Forschungsfragen
 
-
-# Implementierung einer Datenbank
-
-Die Implementierung der Quelldaten erfolgte über ein Python Script unter Nutzung eines Google Colab Notebooks, eine Cloud-gehostete Version von Jupyter Notebook.
-
-## Quellcode
-
-Der Code zur Implementierung der Datenbank wird unter [Anticovis Skript](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/code/Implementierung%20der%20SQL%20Quelldatenbank.ipynb) dokumentiert. 
-
-
-
-## ER-Modell der COVID-19 Quelldaten
-
-Das ER-Modell der Quelldaten für COVID-19 ist wie folgt aufgebaut:
-
-![Quelldaten ER Modell](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ER_Modell_alle_Quelldaten.jpg)
+Alle bereitgestellten CSV Dateien wurden gesichtet und darauf aufbauend wurden Hypothesen generiert. Diese sind im Kapitel [Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen) aufgeführt.
+Weitere Informationen zur Erstellung der Quelldatenbank auf Basis der Sichtung der Quelldaten sind im Kapitel [SQL-Datenbank und Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/SQL-Datenbank-und-Datenbankschema) aufgeführt.
