@@ -1,25 +1,25 @@
 ### Tabelle _payers_
 
-| Schlüssel | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
-| -- | -- | -- | -- | -- |
-| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) | id | NVARCHAR(256) | PRIMARY KEY | Primärschlüssel, ID der Versicherung |
-| | name | NVARCHAR(256) | DEFAULT NULL | Name des Zahlenden |
-| | address | NVARCHAR(256) | DEFAULT NULL | Adresse (Hausnummer Straßenname) |
-| | city | NVARCHAR(256) | DEFAULT NULL | Stadt, in der Straßenadresse liegt |
-| | state_headquartered | NVARCHAR(2) | DEFAULT NULL | Staatsabkürzung |
-| | zip | NVARCHAR(256) | DEFAULT NULL | Postleitzahl |
-| | phone | NVARCHAR(256) | DEFAULT NULL | Telefonnummer |
-| | amount_covered | NUMERIC(10, 2) | DEFAULT NULL | Finanzieller Betrag, der Organisationen gezahlt wird |
-| | amount_uncovered | NUMERIC(10, 2) | DEFAULT NULL | Finanzieller Betrag, der Organisationen seitens der Patient:innen gezahlt wird |
-| | revenue | INT | DEFAULT NULL | Ertrag |
-| | covered_encounters | INT | DEFAULT NULL | Zahl der bezahlten Kontaktsituationen im Gesundheitswesen |
-| | uncovered_encounters | INT | DEFAULT NULL | Zahl der nicht bezahlten Kontaktsituationen im Gesundheitswesen |
-| | covered_medications | INT | DEFAULT NULL | Zahl der Medikamente, die vom Zahlenden übernommen werden |
-| | uncovered_medications | INT | DEFAULT NULL | Nicht vom Zahlenden übernommene Medikamente, die vom Patienten bezahlt werden müssen |
-| | covered_procedures | INT | DEFAULT NULL | Zahl der Prozeduren, die vom Zahlenden übernommen werden |
-| | uncovered_procedures | INT | DEFAULT NULL | Zahl der Prozeduren, die nicht vom Zahlenden übernommen werden |
-| | covered_immunizations | INT | DEFAULT NULL | Zahl der Impfungen, die vom Zahlenden übernommen werden |
-| | uncovered_immunizations | INT | DEFAULT NULL | Zahl der Impfungen, die nicht vom Zahlenden übernommen werden |
-| | unique_customers | INT | DEFAULT NULL | Anzahl einzigartiger Kunden, die bei Zahlendem versichert sind |
-| | qols_avg | NUMERIC(12, 10) | DEFAULT NULL | Durchschnittlicher Lebensqualitätsscore für alle Patienten, die bei Zahlendem versichert sind Zahl der Impfungen, die vom Zahlenden übernommen werden |
-| | member_months | INT | DEFAULT NULL | Gesamtzahl an Monaten, die Patienten bei Zahlendem versichert waren (und monatliche Prämien gezahlt wurden (wenn verfügbar)) |
+  | Spaltenname | Datentyp | Erforderlich? | Beschreibung
+-- | -- | -- | -- | --
+🔑 | Id | UUID | true | Primary key of the Payer (e.g. Insurance).
+  | Name | String | true | Name of the Payer.
+  | Address | String | false | Payer's street address without commas or newlines.
+  | City | String | false | Street address city.
+  | State_Headquartered | String | false | Street address state abbreviation.
+  | Zip | String | false | Street address zip or postal code.
+  | Phone | String | false | Payer's phone number.
+  | Amount_Covered | Numeric | true | The monetary amount paid to Organizations during the entire simulation.
+  | Amount_Uncovered | Numeric | true | The monetary amount not paid to Organizations during the entire simulation, and covered out of pocket by patients.
+  | Revenue | Numeric | true | The monetary revenue of the Payer during the entire simulation.
+  | Covered_Encounters | Numeric | true | The number of Encounters paid for by this Payer.
+  | Uncovered_Encounters | Numeric | true | The number of Encounters not paid for by this Payer, and paid out of pocket by patients.
+  | Covered_Medications | Numeric | true | The number of Medications paid for by this Payer.
+  | Uncovered_Medications | Numeric | true | The number of Medications not paid for by this Payer, and paid out of pocket by patients.
+  | Covered_Procedures | Numeric | true | The number of Procedures paid for by this Payer.
+  | Uncovered_Procedures | Numeric | true | The number of Procedures not paid for by this Payer, and paid out of pocket by patients.
+  | Covered_Immunizations | Numeric | true | The number of Immunizations paid for by this Payer.
+  | Uncovered_Immunizations | Numeric | true | The number of Immunizations not paid for by this Payer, and paid out of pocket by patients.
+  | Unique_Customers | Numeric | true | The number of unique patients enrolled with this Payer during the entire simulation.
+  | QOLS_Avg | Numeric | true | The average Quality of Life Scores (QOLS) for all patients enrolled with this Payer during the entire simulation.
+  | Member_Months | Numeric | true | The total number of months that patients were enrolled with this Payer during the simulation and paid monthly premiums (if any).
