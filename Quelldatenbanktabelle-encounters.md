@@ -1,4 +1,4 @@
-### Tabelle _encounters_
+### Quelldatenbanktabelle _encounters_
 
   | Spaltenname | Datentyp | Änderung | Beschreibung
 -- | -- | -- | -- | --
