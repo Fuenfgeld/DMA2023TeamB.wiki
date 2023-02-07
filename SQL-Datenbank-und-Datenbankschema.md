@@ -45,14 +45,13 @@ Die folgenden Datentypen sind im Synthea Data Dictionary hinterlegt. Nach Sichtu
 
 Die einzelnen Änderungen sind für die jeweiligen Quelldatenbanktabellen einzeln aufgeführt:
 
-* Quelldatenbanktabelle conditions
-* Quelldatenbanktabelle devices
-* Quelldatenbanktabelle encounters
-* Quelldatenbanktabelle medications
-* Quelldatenbanktabelle immunizations
-* Quelldatenbanktabelle patients
-* Quelldatenbanktabelle procedures
-
+* [Quelldatenbanktabelle conditions](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-conditions)
+* [Quelldatenbanktabelle devices](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-devices)
+* [Quelldatenbanktabelle encounters](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-encounters)
+* [Quelldatenbanktabelle medications](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-medications)
+* [Quelldatenbanktabelle immunizations](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-immunizations)
+* [Quelldatenbanktabelle patients](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-patients)
+* [Quelldatenbanktabelle procedures](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-procedures)
 
 # ER-Modell der selektierten Quelltabellen
 
