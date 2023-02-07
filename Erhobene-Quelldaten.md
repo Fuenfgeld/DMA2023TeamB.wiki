@@ -53,4 +53,5 @@ Weitere Informationen zur Erstellung der Quelldatenbank auf Basis der Sichtung d
 
 Bei Sichtung der Quelldaten und Vergleich mit dem Synthea Data Dictionary ist aufgefallen:
 * Einige Tabellen haben keine Primärschlüssel, sondern nur Fremdschlüssel.
-* Im Data Dictionary sind Tabellen aufgeführt, die nicht Element der Datenbank sind: Claims, Claims Transactions, Allergies
+* Im Data Dictionary sind Tabellen aufgeführt, die nicht Element der Datenbank sind: Claims, Claims Transactions, Allergies.
+* Die Tabelle Disease ist nicht im Data Dictionary aufgeführt, obwohl diese im Covid19-Datensatz besteht.
