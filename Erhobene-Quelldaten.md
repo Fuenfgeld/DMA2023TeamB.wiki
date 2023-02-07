@@ -48,5 +48,9 @@ Das ER-Modell aller Quelldaten von Synthea ist im Folgenden aufgelistet:
 
 # Sichtung Quelldaten zur Generierung von Forschungsfragen
 
-Alle bereitgestellten CSV Dateien wurden gesichtet und darauf aufbauend wurden Hypothesen generiert. Diese sind im Kapitel [Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen) aufgeführt.
+Alle bereitgestellten CSV Dateien wurden gesichtet und darauf aufbauend wurden Hypothesen für den Datensatz der Covid19-Erkrankung generiert. Diese sind im Kapitel [Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen) aufgeführt.
 Weitere Informationen zur Erstellung der Quelldatenbank auf Basis der Sichtung der Quelldaten sind im Kapitel [SQL-Datenbank und Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/SQL-Datenbank-und-Datenbankschema) aufgeführt.
+
+Bei Sichtung der Quelldaten und Vergleich mit dem Synthea Data Dictionary ist aufgefallen:
+* Einige Tabellen haben keine Primärschlüssel, sondern nur Fremdschlüssel.
+* Im Data Dictionary sind Tabellen aufgeführt, die nicht Element der Datenbank sind: Claims, Claims Transactions, Allergies
