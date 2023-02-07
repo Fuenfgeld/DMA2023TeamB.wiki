@@ -1,15 +1,15 @@
 ### Tabelle _organizations_
 
-| Schlüssel | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
-| -- | -- | -- | -- | -- |
-| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) | id | NVARCHAR (256) | PRIMARY KEY | Primärschlüssel, ID der Organisation |
-| | name | NVARCHAR (256) | DEFAULT NULL | Name der Organisation |
-| | address | NVARCHAR (256) | DEFAULT NULL | Adressangabe der Organisation (Straßennr, Straßenname) |
-| | city | NVARCHAR (256) | DEFAULT NULL | Stadt |
-| | state | NVARCHAR (256) | DEFAULT NULL | Land, in dem Organisation zu veorten ist |
-| | zip | NVARCHAR (256) | DEFAULT NULL | Postleitzahl |
-| | lat | NUMERIC (8, 6) | DEFAULT NULL | Geographische Koordinaten |
-| | lon | NUMERIC (8, 6) | DEFAULT NULL | Geographische Koordinaten |
-| | phone | NVARCHAR (256) | DEFAULT NULL | Telefonnummer |
-| | revenue | NUMERIC (10, 2) | DEFAULT NULL | Umsatz der Organisation |
-| | utilization | INT | DEFAULT NULL | Steuercode für Umsatzverwendung |
+  | Spaltenname | Datentyp | Erforderlich? | Beschreibung
+-- | -- | -- | -- | --
+🔑 | Id | UUID | true | Primary key of the Organization.
+  | Name | String | true | Name of the Organization.
+  | Address | String | true | Organization's street address without commas or newlines.
+  | City | String | true | Street address city.
+  | State | String | false | Street address state abbreviation.
+  | Zip | String | false | Street address zip or postal code.
+  | Lat | Numeric | false | Latitude of Organization's address.
+  | Lon | Numeric | false | Longitude of Organization's address.
+  | Phone | String | false | Organization's phone number.
+  | Revenue | Numeric | true | The monetary revenue of the organization during the entire simulation.
+  | Utilization | Numeric | true | The number of Encounters performed by this Organization.
