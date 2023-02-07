@@ -36,8 +36,6 @@
 ### **[Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung)**
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
    * [Präliminäre Datenexploration und Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t)
-   * [Extraktion: Interne Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Extraktion:-Interne-Quelldaten)
-   * [Integration externer Quelldaten und Update Datenbank](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Integration-externer-Quelldaten-und-Datenbank-Update)
    * [Star-Schema und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema-und-Datentransformation)
       * [Mapping-Faktentabelle "f_erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22f_erkrankungsverlauf%22)
       * [Mapping-Dimensionstabelle "d_patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_patients%22)
@@ -50,6 +48,7 @@
    * [Implementation in ANTICOVIS-Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Implementation-in-ANTICOVIS-Data-Warehouse)
 
 ### **[Datenauswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung)**
+* [Externe Informationen zu Klassifizierung und Graduierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Externe-Informationen-zu-Klassifizierung-und-Graduierung)
 * [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenanalyse)
 * [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Ergebnisse)
 
