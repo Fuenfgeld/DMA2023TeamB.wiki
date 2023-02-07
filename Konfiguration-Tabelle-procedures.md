@@ -1,12 +1,15 @@
 ### Tabelle _procedures_
 
-| Schlüssel | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
-| -- | -- | -- | -- | -- |
-| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) | date | TIMESTAMP | PRIMARY KEY | Zeitpunkt der Prozedur YYYY-MM-DD T HH-MM-SS |
-| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) ![image](https://user-images.githubusercontent.com/122311381/215612323-32baff3f-93a5-448b-87d7-8a86c3098883.png) | patient_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES [patients (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-patients) | Siehe Referenztabelle |
-| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) ![image](https://user-images.githubusercontent.com/122311381/215612323-32baff3f-93a5-448b-87d7-8a86c3098883.png) | encounter_id | NVARCHAR(256) | PRIMARY KEY, FOREIGN KEY REFERENCES [encounters (id)](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-encounters) | Siehe Referenztabelle |
-| ![image](https://user-images.githubusercontent.com/122311381/215612752-e4a213b4-d2bc-4c0c-bb4a-113f187df98b.png) | code | NVARCHAR(256) | PRIMARY KEY | SNOMED-CT Prozedurencode |
-| | description | NVARCHAR(256) | DEFAULT NULL | Beschreibung des SNOMED-CT Prozedurencodes |
-| | base_cost | NUMERIC(10, 2) | DEFAULT NULL | Basiskosten für Prozedur |
-| | reasoncode | NVARCHAR(256) | DEFAULT NULL | SNOMED-CT Code Grund für erfolgte Prozedur |
-| | reasondescription | NVARCHAR(256) | DEFAULT NULL | Beschreibung des SNOMED-CT Codes für Prozedurengrund |
+Das "Stop"-Datum ist keine Spalte in den Datenbankstabellen und somit nur im Data Dictionary aufgeführt.
+
+  | Spaltenname | Datentyp | Erforderlich? | Beschreibung
+-- | -- | -- | -- | --
+  | Date | iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') | true | The date and time the procedure was performed.
+  | Stop | iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') | false | The date and time the procedure was completed, if applicable.
+🗝️ | Patient | UUID | true | Foreign key to the Patient.
+🗝️ | Encounter | UUID | true | Foreign key to the Encounter where the procedure was performed.
+  | Code | String | true | Procedure code from SNOMED-CT
+  | Description | String | true | Description of the procedure.
+  | Base_Cost | Numeric | true | The line item cost of the procedure.
+  | ReasonCode | String | false | Diagnosis code from SNOMED-CT specifying why this procedure was performed.
+  | ReasonDescription | String | false | Description of the reason code.
