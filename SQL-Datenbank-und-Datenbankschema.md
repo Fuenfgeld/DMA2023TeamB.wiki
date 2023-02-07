@@ -27,13 +27,13 @@ Diese Tabellen wurden daher ebenfalls nicht als relevant für das Einpflegen in 
 
 Entsprechend wurden folgende Tabellen zunächst als relevant und erforderlich für die Beantwortung der Fragestellung der [Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen) erachtet:
 
-* conditions.csv
-* devices.csv
-* encounters.csv
-* medications.csv
-* immunizations.csv
-* patients.csv
-* procedures.csv
+* [conditions.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/conditions.csv)
+* [devices.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/devices.csv)
+* [encounters.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/encounters.csv)
+* [medications.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/medications.csv)
+* [immunizations.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/immunizations.csv)
+* [patients.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/patients.csv)
+* [procedures.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/procedures.csv)
 
 ## Weitere Überlegungen zu in Quelldatenbank zu ladende Tabellen
 
