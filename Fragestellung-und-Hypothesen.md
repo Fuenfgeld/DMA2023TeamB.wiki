@@ -16,5 +16,8 @@ Da in den Quelldatensätzen aller zur Verfügung gestellten Krankheitscluster Da
 
 **2. Heparinderivate sind mit einem besseren klinischen Covid-19-Verlauf als andere Antikoagulantien assoziiert.**
 
+
+## Nachverfolgen der Projektentwicklung im Wiki
+
 Die Entwicklung des Projekts kann in diesem Wiki und im [Repository](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/%C3%9Cbersicht-GitHub-Repository) nachvollzogen werden. Die Ergebnisse sind unter [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Ergebnisse) abrufbar. Der Datenfluss inkl. der einzelnen Projektphasen und -überlegungen ist im [Datenflussdiagramm](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenflussdiagramm) dargestellt.
 
