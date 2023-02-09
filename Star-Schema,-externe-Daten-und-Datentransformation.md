@@ -16,12 +16,67 @@ Unter Anderem umfassen diese:
     * conditions.description
 
 
+## Transformation in Mapping-Tabellen
+
+Aus den oben und im [vorgenannten Kapitel](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t) benannten Überlegungen und Vorhaben wurden somit **fünf Dimensions-Tabellen**, jeweils mit einem Primärschlüssel, sowie eine Faktentabelle (f_erkrankungsverlauf) mit lediglich Fremdschlüsseln, welche ihrerseits als Grundgesamtheit einen zusammengesetzten Schlüssel darstellen, formuliert.
+Im Einzelnen sind die Mapping-Tabellen wie folgt benannt und unter entsprechender Verlinkung im ANTICOVIS Wiki zu finden:
+
+* [Mapping-Faktentabelle "f_erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22f_erkrankungsverlauf%22)
+* [Mapping-Dimensionstabelle "d_patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_patients%22)
+* [Mapping-Dimensionstabelle "d_devices"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensiontabelle-%22d_devices%22)
+* [Mapping-Dimensionstabelle "d_medications"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22d_medications%22)
+* [Mapping-Dimensionstabelle "d_procedures"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_procedures%22)
+* [Mapping-Dimensionstabelle "d_conditions"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_conditions%22)
+
+In die zentrale Faktentabelle werden externe Graduierungs- und Klassifizierungsdaten als jeweilige Spalten integriert, um eine einfache Zuordnung der Symptom- und Prozedurencodes sowie der Medikationsklassen zu ermöglichen. Der Bedeutungshintergrund dieser Graduierung und Klassifizierung wird nicht direkt in das Data Warehouse geladen. Hintergrund ist die Absicht einer Entkoppelung von klinischer Wertung der Daten und dem Datensatz an sich, um mögliche Sekundärbetrachter:innen, welche mittels Rückverfolgung der Daten eine rasche Information über z.B. Schwere der Erkrankung einer Patient:in erhalten wollen, bei öffentlicher Zugänglichkeit des Data Warehouses eine sinnhafte isolierte Information deutlich zu erschweren und somit die Patient:innensicherheit zu erhöhen.
+
+## Externe Daten
+
+### Graduierung des Covid 19-Erkrankungsschweregrades
+
+Es erfolgt eine Einteilung der Symptome und Prozeduren bei Covid 19-Erkrankung nach folgender Schweregradeinstufung nach SNOMED-CT Codes, die in den Quelldaten der Tabellen _procedures_, _conditions_ und _devices_ aufgeführt sind.
+
+| Ziffer | Schweregrad / Einteilung |
+| -- | -- |
+| 0 |  nicht Covid 19-relevant**| 
+| 1 | mild |
+| 2 | moderat |
+| 3 | schwer |
+| 4 | sehr schwer|
+| 5 | kritisch |
+| 6 | Covid 19*** |
+
+** Die Angabe der Ziffer "0" für nicht Covid 19-relevante Codes ist erforderlich, um eine Differenzierung zu den Codes der Schweregrade durchzuführen, da die oben aufgeführten Tabellen entsprechend alle zu den Patient:innen dokumentierten Codes umfassen, hinter denen Informationen unabhängig von einer Aussage zum Schweregrad der Covid 19-Erkrankung der jeweiligen Patient:innen vorliegen.
+
+*** Die Angabe von Covid 19 als Code wurde in der Graduierungstabelle außerhalb der Einteilung nach tatsächlichen Schweregraden mit aufgeführt, um eine Vereinfachung der Datenanalyse sicherzustellen, da Covid 19 in den Codes der oben genannten Tabellen ebenfalls kodiert ist.
+
+Eine [genaue Dokumentation der Graduierung](XXXXXXXXXXXXXXXXXXXXXX) und der zugrundeliegenden Codes ist in unserem Repositorium separat zum ANTICOVIS Wiki hinterlegt.
+
+**Quellen der Graduierungsinformation und Synopsis:**
+* Centers for Disease Control and Prevention. (2022). CDC Science Brief: Evidence used to update the list of underlying medical conditions that increase a person's risk of severe illness from COVID-19. Updated Feb. 15. https://www.cdc.gov/coronavirus/2019-ncov/science/science-briefs/underlying-evidence-table.html.
+* https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection/guidance-documents/signs-symptoms-severity.html
+* Centres for Effective Practice. COVID-19: Clinical Guidance for Primary Care Providers. https://tools.cep.health/tool/covid-19/#screening-covid19.
+* De Giorgi, F., Fabbian, F., Greco, S., Di Simone, E., De Giorgio, R., Passaro, A., …COMorbidity Evaluation of INTernal MEDicine COVID19 (OUTCOME-INTMED-COV19) Study Collaborators. (2020). Prediction of in-hospital mortality of patients with SARS-CoV-2 infection by comorbidity indexes: an Italian internal medicine single center study Eur Rev Med Pharmacol Sci., 24(19), 10258-10266.
+* Gates, M., Pillay, J., Wingert, A., Guitard, S., Rahman, S., Zakher, B.,... Hartling, L. (2021). Risk factors associated with severe outcomes of COVID-19: An updated rapid review to inform national guidance on vaccine prioritization in Canada. medRxiv. https://doi.org/10.1101/2021.04.23.21256014.
+* Gold, J.A.W., Wong, K.K., Szablewskiet, C.M., Patel, P.R., Rossaw, J., da Silva, J., …Jackson, B.R. (2020). Characteristics and Clinical Outcomes of Adult Patients Hospitalized with COVID-19 - Georgia, March 2020. MMWR Morb Mortal Wkly Rep. 2020. 69(18);545-550.
+* Lechien, J.R., Chiesa-Estomba, C.M., Place, S., Laethem, Y.V., Cabaraux, P., Mat, Q.,... COVID-19 Task Force of YO-IFOS. (2020). Clinical and epidemiological characteristics of 1,420 European patients with mild-to-moderate coronavirus disease. 2019. J Intern Med, 288(3):335-344. doi: 10.1111/joim.13089.
+* Zue, Z.Y., Jiang, M.D., Xu, P.P., Chen, W., Ni, Q.Q., Lu, G.N., Zhang, L.J. Coronavirus Disease 2019 (COVID-19): A Perspective from China. 2020. Radiology, 296(2):E15-E25. doi: 10.1148/radiol.2020200490.
 
 
-Mit den im [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess) angestellten Überlegungen, ergibt sich für das zu implementierende Data Warehouse folgende Struktur:
+### Klassifizierung der Medikation
 
-![Darstellung Data Warehouse Struktur bulleted](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets_v2.jpg)
+1 Heparin
+2 Thrombozytenaggregationshemmer
+3 Vitamin K-Antagonist
 
-Daraus ergibt sich das folgende Star-Schema: 
 
-![Star Schema DWH](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_v2.jpg)
+## ETL-Star-Schema
+Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt sich folgendes Star-Schema
+
+#### Bulleted
+
+![Star Schema Abbildung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets_v2.jpg)
+
+#### Data Warehouse Star Schema
+
+![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_v2.jpg)
