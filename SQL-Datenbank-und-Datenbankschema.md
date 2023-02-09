@@ -14,6 +14,8 @@ Diese Tabellen wurden daher nicht als relevant für das Einpflegen in die ANTICO
 Zur Beantwortung der [Fragestellungen]() folgende Tabellen des COVID-19 Datensatzes nicht erforderlich:
 
 * [careplans.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/careplans.csv)
+* [encounters.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/encounters.csv)
+* [immunizations.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/immunizations.csv)
 * [observations.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/observations.csv)
 * [organizations.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/organizations.csv)
 * [payer_transitions](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/payer_transitions.csv)
@@ -29,9 +31,7 @@ Entsprechend wurden folgende Tabellen zunächst als relevant und erforderlich f�
 
 * [conditions.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/conditions.csv)
 * [devices.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/devices.csv)
-* [encounters.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/encounters.csv)
 * [medications.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/medications.csv)
-* [immunizations.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/immunizations.csv)
 * [patients.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/patients.csv)
 * [procedures.csv](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/CSV_Data/procedures.csv)
 
@@ -47,15 +47,13 @@ Die einzelnen Änderungen sind für die jeweiligen Quelldatenbanktabellen einzel
 
 * [Quelldatenbanktabelle conditions](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-conditions)
 * [Quelldatenbanktabelle devices](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-devices)
-* [Quelldatenbanktabelle encounters](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-encounters)
 * [Quelldatenbanktabelle medications](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-medications)
-* [Quelldatenbanktabelle immunizations](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-immunizations)
 * [Quelldatenbanktabelle patients](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-patients)
 * [Quelldatenbanktabelle procedures](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-procedures)
 
 # ER-Modell der selektierten Quelltabellen
 
-![ER-Modell spezialisiert](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ER_Modell_selektierte_Quelldaten.jpg)
+![ER-Modell spezialisiert](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ER_Modell_selektierte_Quelldaten_v2.jpg)
 
 # Implementierung der Quelldaten in die ANTICOVIS SQL-Quelldatenbank
 
