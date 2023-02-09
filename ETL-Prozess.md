@@ -80,8 +80,8 @@ Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt
 
 #### Bulleted
 
-![Star Schema Abbildung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets.jpg)
+![Star Schema Abbildung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets_v2.jpg)
 
 #### Data Warehouse Star Schema
 
-![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS.jpg)
+![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_v2.jpg)
