@@ -10,12 +10,13 @@ Immunthrombose beschreibt einen in Gefäßen ablaufenden krankhaften Prozess in 
 
 ## Hypothesen
 
-Da in den Quelldatensätzen aller zur Verfügung gestellten Krankheitscluster Daten zu Covid 19-Infektionsstatus inkl. Zeitraumangabe der Infektion, theapeutische Maßnahmen unterschiedlicher Invasivität sowie Informationen zu Medikationsstatus inklusive Antikoagulation enthalten waren, wurden für das **ANTICOVIS**-Projekt folgende Hypothesen formuliert:
+Da in den Quelldatensätzen aller zur Verfügung gestellten Krankheitscluster Daten zu Covid 19-Infektionsstatus, theapeutischen Maßnahmen unterschiedlicher Invasivität sowie Informationen zu Medikationsstatus inklusive Antikoagulation enthalten waren, wurden für das **ANTICOVIS**-Projekt folgende Hypothesen formuliert:
 
 **1. Patient:innen mit Antikoagulation weisen im Vergleich zu nicht-antikoagulierten Patient:innen einen leichteren klinischen Covid 19-Erkrankungsverlauf auf.**
 
 **2. Heparinderivate sind mit einem besseren klinischen Covid-19-Verlauf als andere Antikoagulantien assoziiert.**
 
+Es ist vor diesem Hintergrund zu beachten, dass die Quelldaten synthetischer Natur sind und somit reale klinische Zusammenhänge nicht adäquat abgebildet werden könnten. Dennoch soll diese klinisch sinnvolle Fragestellung zu Lernzwecken im Rahmen der Projektbearbeitung im Modul Datenmanagement und Archivierung weiter untersucht werden.
 
 ## Nachverfolgen der Projektentwicklung im Wiki
 
