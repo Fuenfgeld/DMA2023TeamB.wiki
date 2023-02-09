@@ -8,7 +8,6 @@
 *  Ist "Codes" in der Tabelle _procedures_ SNOMED-CT Code und eindeutig? Stimmt dieser mit der Beschreibung der Tabelle überein? (Issue [#24](https://github.com/Fuenfgeld/DMA2023TeamB/issues/24))
 *  Ist "Codes" in der Tabelle _devices_ SNOMED-CT Code und eindeutig? Stimmt dieser mit der Beschreibung der Tabelle überein? (Issue [#25](https://github.com/Fuenfgeld/DMA2023TeamB/issues/25))
 *  Welche blutgerinnungshemmenden Medikamente bzw. Klassen werden aufgeführt? Liegen ausreichend Patient:innen pro Klasse für Analyse vor? (Issue [#26](https://github.com/Fuenfgeld/DMA2023TeamB/issues/26))
-*  Welche Vakzinierungen für Atemwegserkrankungen werden aufgeführt? Liegen ausreichend Patient:innen pro Vakzinierung für Analyse vor? (Issue [#27](https://github.com/Fuenfgeld/DMA2023TeamB/issues/27))
 * Zeitangaben zu Codes aus den Tabellen "procedures", "conditions", "devices" und "medications" sind nicht relevant für die Beantwortung der Fragestellung; bei der Auswertung der Fragestellung geht es allgemein um die Frage, ob eine zugrundeliegende Antikoagulation (welche sowohl vor als auch während des Auftretens der Covid 19-Erkrankung gepoolt betrachtet werden soll, da medizinisch sinnvoll) einen Effekt auf die Schwere der Covid 19-Erkrankung haben. Ebenso ergibt sich hieraus, dass Unterschiede in den Datumsangaben wie DATETIME und DATE nicht beachtet werden müssen.
 
 
