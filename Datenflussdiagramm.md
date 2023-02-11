@@ -1,3 +1,5 @@
-Das Datenflussdiagramm ist in der unteren Darstellung abgebildet: 
+Das Datenflussdiagramm des ANTICOVIS Projekts ist in der unteren Darstellung abgebildet: 
 
 ![Datenflussdiagramm](https://github.com/Fuenfgeld/DMA2023TeamB/blob/4365007d1e0e1378200966d57f7f446cdf532f5f/Darstellungen/Datenflussdiagramm.png)
+
+_Im ersten Schritt werden die CSV-Quelldaten des Covid-19 Datensatzes in die implementierte SQL-Quelldatenbank eingelesen. Basierend auf den Quelldaten wird ein ER-Modell erstellt und die Daten für die Hypothesen und Forschungsfragen gesichtet. Die Daten werden auf die Datenqualität analysiert und vorselektiert, erst dann erfolgt das Design des ETL-Prozesses und des Star Schemas. Mithilfe des ETL-Prozesses wird ein Datawarehouse aufgesetzt, in das die transformierten Daten geladen werden. Im Datawarehouse findet die Auswertung und Analyse der Daten statt und die Hypothesen und Fragestellungen werden beantwortet. Die Publikation und Archivierung der Daten erfolgt bei GitHub. _
