@@ -1,86 +1,17 @@
-# Dokumentation der Schritte im ETL-Prozess:
+In diesem Kapitel haben wir den ETL-Prozess des ANTICOVIS-Projekts dokumentiert.
 
-## Abfragen der gegebenen Bedingungen in Quelldatensatz:
-
-*  Ist die PATIENT_ID unique in der Tabelle _patients_? (Issue [#21](https://github.com/Fuenfgeld/DMA2023TeamB/issues/21))
-*  Ist die Anzahl der Patient:innen mit "COVID-19" in _careplans_ deckungsgleich mit _conditions_? (Issue [#22](https://github.com/Fuenfgeld/DMA2023TeamB/issues/22))
-*  Ist "Codes" in der Tabelle _conditions_ SNOMED-CT Code und eindeutig? Stimmt dieser mit der Beschreibung der Tabelle überein? (Issue [#23](https://github.com/Fuenfgeld/DMA2023TeamB/issues/23))
-*  Ist "Codes" in der Tabelle _procedures_ SNOMED-CT Code und eindeutig? Stimmt dieser mit der Beschreibung der Tabelle überein? (Issue [#24](https://github.com/Fuenfgeld/DMA2023TeamB/issues/24))
-*  Ist "Codes" in der Tabelle _devices_ SNOMED-CT Code und eindeutig? Stimmt dieser mit der Beschreibung der Tabelle überein? (Issue [#25](https://github.com/Fuenfgeld/DMA2023TeamB/issues/25))
-*  Welche blutgerinnungshemmenden Medikamente bzw. Klassen werden aufgeführt? Liegen ausreichend Patient:innen pro Klasse für Analyse vor? (Issue [#26](https://github.com/Fuenfgeld/DMA2023TeamB/issues/26))
-* Zeitangaben zu Codes aus den Tabellen "procedures", "conditions", "devices" und "medications" sind nicht relevant für die Beantwortung der Fragestellung; bei der Auswertung der Fragestellung geht es allgemein um die Frage, ob eine zugrundeliegende Antikoagulation (welche sowohl vor als auch während des Auftretens der Covid 19-Erkrankung gepoolt betrachtet werden soll, da medizinisch sinnvoll) einen Effekt auf die Schwere der Covid 19-Erkrankung haben. Ebenso ergibt sich hieraus, dass Unterschiede in den Datumsangaben wie DATETIME und DATE nicht beachtet werden müssen.
+![ETL_Schema_ANTICOVIS](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ETL_Schema_ANTICOVIS.jpg)
+*_modifiziert nach [Artha Solutions](https://www.thinkartha.com/blog/etl-processes-helps-you-uncover-business-intelligence/)_
 
 
-## Identifikation für Forschungsfrage relevanter Daten
-
-Für unsere Forschungsfrage ist isoliert der Datensatz der Erkrankung Covid 19 zu betrachten. Innerhalb dieses Datensatzes wurde zuvor ausführlich die [Selektion](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/SQL-Datenbank-und-Datenbankschema) der für unsere Forschungsfrage relevanten Daten und deren Laden in die ANTICOVIS SQL-Quelldatenbank beschrieben. Ein ER-Modell dazu ist [hier](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/SQL-Datenbank-und-Datenbankschema) zu finden.
-
-Im Folgenden erfolgt die projektspezifische Erklärung unseres Vorgehens für die weitere Datenextraktion und -transformation:
-
-* _patients_ -> Die Patient:innen-Identifikationsnummer ist zentraler Bestandteil und Referenzpunkt aller anderen Tabellen.
-* _conditions_, _procedures_ und _devices_ -> Auflistung von Symptomen und Prozeduren zur Abschätzung der Schwere des Erkrankungsverlaufs
-* _medications_ -> Zentrale Datenbasis zu einem der Studienendpunkte (Antikoagulation)
-
-Nicht relevant für die Beantwortung der Hypothesen bzw. auch datenleere Tabellen: 
-* _disease_
-* _encounters_
-* _imaging_studies_
-* _immunizations_
-* _organizations_
-* _providers_
-* _payers_
-* _payer_transitions_
-* _supplies_
-* _careplans_
-* _observations_
-
-Zusätzlich zu diesen Tabellen sind externe Daten zu Klassifizierung der Medikation bezüglich der Antikoagulation erforderlich. Ebenso müssen externe Daten zur Graduierung des Schweregrads von Symptomen und Prozeduren, die bei den Covid 19-Patient:innen erforderlich waren, herangezogen werden. Eine ausführliche Dokumentation zu den externen Daten ist im entsprechenden Kapitel [Externe Informationen zu Klassifizierung und Graduierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Externe-Informationen-zu-Klassifizierung-und-Graduierung) ersichtlich.
-
-## Extrahierte Tabellen und Attribute
-
-*  Die Patient_ID entspricht in der Tabelle "patients" nicht der "ID". Das Attribut "ID" ist nicht relevant für die Beantwortung der weiteren Fragen, da seine Attributwerte isoliert pro Tupel in der Tabelle "patients" aufgelistet sind und zwar eindeutig eine Patient:in identifizieren, hierfür aber bereits die Patient_ID steht.
-* In unserer Forschungsfrage müssen Daten hoher Qualität bezüglich Symptomen und Prozeduren analysiert werden. In den entsprechenden Tabellen "conditions", "procedures" und "devices" sind SNOMED CT Codes angeführt sowie deren beschreibende Bedeutung. Für unser Data Warehouse entscheiden wir uns für eindeutige Codes, da diese leicht lesbar sind und zusätzlich die Bedeutung der Codes eine Duplizierung der Information mit langen strings bedeuten würde.
-* Entsprechend wird die Tabelle "medications" Codes (RxNorm) und Beschreibungen als Dimensionstabelle geladen.
-
-Zur Beantwortung der Forschungsfrage werden untenstehende Tabellen mit entsprechenden Attributen verwendet. Diese sind thematisch gegliedert in "Patient Data", "Symptoms and Procedure Data" sowie "Medication Data" und entsprechend in unserem ETL-Skript aufgeführt.
-
-### Patient Data:
-* _patients_: Id, Birthdate, Deathdate, Gender
-
-### Symptoms and Procedure Data:
-* _conditions_: Code und Description (Cough, Fever, Covid, ...)
-* _procedures: Code und Description (Face Mask, Oxygen Administration by Mask, ...)
-* _devices_: Code, Description (Hemodialysis machine device...)
-
-### Medication Data:
-* _medications_: Code, Description (Enoxoparin, Warfarin, ...)
-
-### Immunization Info:
-* _immunizations_: Code, Description (Influenza, Pneumococcal)
-
-
-## Transformation in Mapping-Tabellen
-Aus den oben benannten Überlegungen und Vorhaben wurden somit 7 Dimensions-Tabellen, jeweils mit einem Primärschlüssel, sowie eine Faktentabelle (f_erkrankungsverlauf) mit lediglich Fremdschlüsseln, welche ihrerseits als Grundgesamtheit einen zusammengesetzten Schlüssel darstellen, formuliert.
-Im Einzelnen sind die Mapping-Tabellen wie folgt benannt und unter entsprechender Verlinkung im ANTICOVIS Wiki zu finden:
-
-* [Mapping-Faktentabelle "f_erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22f_erkrankungsverlauf%22)
-* [Mapping-Dimensionstabelle "d_patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_patients%22)
-* [Mapping-Dimensionstabelle "d_devices"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensiontabelle-%22d_devices%22)
-* [Mapping-Dimensionstabelle "d_immunizations"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_immunizations%22)
-* [Mapping-Dimensionstabelle "d_medications"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22d_medications%22)
-* [Mapping-Dimensionstabelle "d_procedures"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_procedures%22)
-* [Mapping-Dimensionstabelle "d_conditions"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_conditions%22)
-* [Mapping-Dimensionstabelle "d_encounters"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_encounters%22)
-
-In die zentrale Faktentabelle werden externe Graduierungs- und Klassifizierungsdaten als jeweilige Spalten integriert, um eine einfache Zuordnung der Symptom- und Prozedurencodes sowie der Medikationsklassen zu ermöglichen. Der Bedeutungshintergrund dieser Graduierung und Klassifizierung wird nicht direkt in das Data Warehouse geladen. Hintergrund ist die Absicht einer Entkoppelung von klinischer Wertung der Daten und dem Datensatz an sich, um mögliche Sekundärbetrachter:innen, welche mittels Rückverfolgung der Daten eine rasche Information über z.B. Schwere der Erkrankung einer Patient:in erhalten wollen, bei öffentlicher Zugänglichkeit des Data Warehouses eine sinnhafte isolierte Information deutlich zu erschweren und somit die Patient:innensicherheit zu erhöhen.
-
-### ETL-Star-Schema
-Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt sich folgendes Star-Schema
-
-#### Bulleted
-
-![Star Schema Abbildung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets_v2.jpg)
-
-#### Data Warehouse Star Schema
-
-![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_v2.jpg)
+1. Zunächst beschreiben wir in [Präliminäre Datenexploration und Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t) unsere Datenexploration des Datenstatzen in der Quelldatenbank mit unseren Überlegungen hinsichtlich Datenstrukturen und Datenqualität sowie unsere Extraktion von Merkmalen für das geplante Data Warehouse.
+2. Anschließend beschreiben wir den [Transformationsprozess der extrahierten Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation) und die Konzeption der Fakten- und Dimensionstabellen für das geplante Data Warehouse. Ebenso ist in diesem Subkapitel das entworfene [Star-Schema](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation#etl-star-schema) unseres Data Warehouses aufgeführt.
+3. In dem Subkapitel [Externe Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation#externe-daten) ist unsere Literaturrecherche bzw. die nähere Erläuterung der Schweregradeinstufung (Grading) der Covid19 Symptom- und Prozedurendaten aufgeführt. Ebenfalls ist hier die Erläuterung der Klassifikation der Medikation des Quelldatensatzes zu finden.
+4. Die einzelnen Mapping-Tabellen sind zur benutzerfreundlichen Übersicht ebenfalls dokumentiert und unter den folgenden Links direkt abrufbar:
+    * [Mapping-Faktentabelle "f_erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22f_erkrankungsverlauf%22)
+    * [Mapping-Dimensionstabelle "d_patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_patients%22)
+    * [Mapping-Dimensionstabelle "d_devices"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensiontabelle-%22d_devices%22)
+    * [Mapping-Dimensionstabelle "d_medications"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22d_medications%22)
+    * [Mapping-Dimensionstabelle "d_procedures"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_procedures%22)
+    * [Mapping-Dimensionstabelle "d_conditions"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_conditions%22)
+5. Abschließend beschreiben wir in diesem Kapitel die [Implementation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Implementation-in-ANTICOVIS-Data-Warehouse) bzw. das Laden der transformierten Daten in das ANTICOVIS Data Warehouse.
