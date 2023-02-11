@@ -2,5 +2,5 @@
 
 |  | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- | -- |
-| 🔑 | code | INTEGER | PRIMARY KEY | Procedure code from SNOMED-CT. | 
-|  | description | VARCHAR  | DEFAULT NULL | Description of the procedure. |
+| 🔑 | Code | INTEGER | PRIMARY KEY | Procedure code from SNOMED-CT. | 
+|  | Description | VARCHAR  | DEFAULT NULL | Description of the procedure. |
