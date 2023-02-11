@@ -2,5 +2,5 @@
 
 | | Spaltenname | Datentyp | Eigenschaften | Beschreibung |
 | -- | -- | -- | -- | -- |
-| 🔑 | code| INTEGER | PRIMARY KEY | Type of device, from SNOMED-CT. | 
-|  | description | VARCHAR | DEFAULT NULL | Description of the device. |
+| 🔑 | Code| INTEGER | PRIMARY KEY | Type of device, from SNOMED-CT. | 
+|  | Description | VARCHAR | DEFAULT NULL | Description of the device. |
