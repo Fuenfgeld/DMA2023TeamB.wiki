@@ -34,7 +34,8 @@ In die zentrale Faktentabelle werden externe Graduierungs- und Klassifizierungsd
 
 ### Graduierung des Covid 19-Erkrankungsschweregrades
 
-Es erfolgt eine Einteilung der Symptome und Prozeduren bei Covid 19-Erkrankung nach folgender Schweregradeinstufung nach SNOMED-CT Codes, die in den Quelldaten der Tabellen _procedures_, _conditions_ und _devices_ aufgeführt sind.
+Aus den Quelldaten gehen Symptome und Prozeduren hervor, die bei Covid 19-Erkrankung bei den Patient:innen dokumentiert wurden. Dennoch fehlt hier eine Einteilung in Schweregrade, sodass externe Daten, die in Form einer Literaturrecherche identifiziert wurden, zur Unterteilung der in den Quelldaten angegebenen Codes herangezogen werden mussten.
+Es erfolgte daher eine Einteilung der Symptome und Prozeduren bei Covid 19-Erkrankung nach folgender Schweregradeinstufung nach SNOMED-CT Codes, die in den Quelldaten der Tabellen _procedures_, _conditions_ und _devices_ aufgeführt sind.
 
 | Ziffer | Schweregrad / Einteilung |
 | -- | -- |
@@ -50,7 +51,7 @@ Es erfolgt eine Einteilung der Symptome und Prozeduren bei Covid 19-Erkrankung n
 
 *** Die Angabe von Covid 19 als Code wurde in der Graduierungstabelle außerhalb der Einteilung nach tatsächlichen Schweregraden mit aufgeführt, um eine Vereinfachung der Datenanalyse sicherzustellen, da Covid 19 in den Codes der oben genannten Tabellen ebenfalls kodiert ist.
 
-Eine [genaue Dokumentation der Graduierung](XXXXXXXXXXXXXXXXXXXXXX) und der zugrundeliegenden Codes ist in unserem Repositorium separat zum ANTICOVIS Wiki hinterlegt.
+Eine [genaue Dokumentation der Graduierung](**XXXXXXXXXXXXXXXXXXXXXX**) und der zugrundeliegenden Codes ist in unserem Repositorium separat zum ANTICOVIS Wiki hinterlegt.
 
 **Quellen der Graduierungsinformation und Synopsis:**
 * Centers for Disease Control and Prevention. (2022). CDC Science Brief: Evidence used to update the list of underlying medical conditions that increase a person's risk of severe illness from COVID-19. Updated Feb. 15. https://www.cdc.gov/coronavirus/2019-ncov/science/science-briefs/underlying-evidence-table.html.
@@ -65,9 +66,18 @@ Eine [genaue Dokumentation der Graduierung](XXXXXXXXXXXXXXXXXXXXXX) und der zugr
 
 ### Klassifizierung der Medikation
 
-1 Heparin
-2 Thrombozytenaggregationshemmer
-3 Vitamin K-Antagonist
+Um zu beurteilen, ob ein Medikament zu der Gruppe der Antikoagulantien gehört, waren externe Daten bzw eine Klassifizierung erforderlich, um die Stratifizierung für jede einzelne Patient:in so einfach wie möglich zu gestalten.
+Es erfolgte daher eine Einteilung der blutverdünnenden Medikamente (Antikoagulation) in drei verschiedene aufgeführte Klassen: Heparine, Thrombozytenaggregationshemmer und Vitamin K-Antagonisten. Weitere Medikamente, die nicht zu Antikoagulatien zählen, werden unter "Andere Medikation" geführt. Symptome und Prozeduren bei Covid 19-Erkrankung nach folgender Schweregradeinstufung nach SNOMED-CT Codes, die in den Quelldaten der Tabellen _procedures_, _conditions_ und _devices_ aufgeführt sind.
+Untenstehend ist eine Auflistung der Einteilung zu finden. Eine genaue Dokumentation der Medikationsklassifizierung](**XXXXXXXXXXXXXXXXXXXXXXX**) und der zugrundeliegenden Codes ist in unserem Repositorium separat zum ANTICOVIS Wiki hinterlegt.
+
+| Ziffer | Medikationsklasse |
+| -- | -- |
+| 1 | Heparin
+| 2 | Thrombozytenaggregationshemmer |
+| 3 | Vitamin K-Antagonist |
+| 0 | Andere Medikation |
+
+* Alquwaizani, M., Buckley, L., Adams, C., Fanikos, J. Anticoagulants: A Review of the Pharmacology, Dosing, and Complications  (2013). Curr Emerg Hosp Med Rep., 1(2), 83-97. doi: 10.1007/s40138-013-0014-6.
 
 
 ## ETL-Star-Schema
