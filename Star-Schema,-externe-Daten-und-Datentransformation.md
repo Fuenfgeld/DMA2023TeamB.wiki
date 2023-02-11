@@ -79,4 +79,4 @@ Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt
 
 #### Data Warehouse Star Schema
 
-![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_v2.jpg)
+![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_V2.jpg)
