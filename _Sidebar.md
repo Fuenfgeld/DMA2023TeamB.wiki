@@ -44,7 +44,6 @@
    * [Implementation in ANTICOVIS-Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Implementation-in-ANTICOVIS-Data-Warehouse)
 
 ### **[Datenauswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung)**
-* [Externe Informationen zu Klassifizierung und Graduierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Externe-Informationen-zu-Klassifizierung-und-Graduierung)
 * [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenanalyse)
 * [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Ergebnisse)
 
