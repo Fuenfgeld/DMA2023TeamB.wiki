@@ -20,10 +20,23 @@ Blutverdünnende Medikamente werden eingesetzt, um die Bildung von Blutgerinnsel
 
 * In der zugrundeliegenden Population konnten 865 Patient:innen mit der Diagnose "Covid 19" identifiziert werden.
 * **Es liegt eine Geschlechtsverteilung von XXX Männern zu XXX Frauen vor.**
+
+![Geschlechterverteilung allgemein]()
+
 * **Die Altersverteilung bei Covid 19-Erkrankten legt XXX nahe.**
+
+![Altersverteilung allgemein]()
 
 ### Blutverdünnende Medikation
 * Davon erhielten 182 Patient:innen blutverdünnenden Medikamente; 683 Patient:innen erhielten keine oder eine andere, nicht blutverdünnende Medikation.
+* Die Geschlechterverteilung zwischen mit blutverdünnenden Medikamenten behandelten Patient:innen versus nicht behandelten Patient:innen ist vergleichbar.
+
+![Geschlechterverteilung behandelt vs. nicht behandelt]()
+
+* Die Altersverteilung unbehandelter Patient:innen versus behandelter Patient:innen reflektiert, dass behandelte Patient:innen durchschnittlich älter sind. **Ist dies signifikant?**
+
+![Altersverteilung behandelt vs. nicht behandelt]()
+
 * **Unter den blutverdünnenden Medikamenten wurden XXX Patient:innen mit Heparinen, XXX Patient:innen mit Thrombozytenaggregationshemmern und XXX Patient:innen mit Vitamin K-Antagonisten therapiert.**
 
 
@@ -33,14 +46,28 @@ Die Schwere des Erkrankungverlaufs wurde nach einem Grading-System bestimmt, unt
 
 * **Zunächst kann unabhängig von einer Blutverdünnung folgende Verteilung der Schweregrade in der Covid 19-Population ausgemacht werden:**
 
+![Verteilung Schweregrade]()
+
 **Dabei fällt auf, dass insbesondere leichte Schweregrade häufiger waren als ein schwerer Erkrankungsverlauf.** Dies gibt die in der Literatur beschriebenen Häufigkeiten wieder.
 
 * Schlüsselt man nun die Schweregradeinteilung nach Patient:innen mit blutverdünnender Medikation versus keine blutverdünnende Medikation auf, kann ein signifikanter Unterschied zwischen diesen beiden Gruppen festgestellt werden: In der fiktiven Population weisen Patient:innen mit blutverdünnender Medikation eine signifikant höhere Erkrankungsschwere auf.
 
+![Erkrankungsschwere Covid 19]()
+
+Hypothese 1 kann somit widerlegt werden.
+
 
 ## Hypothese 2: Heparinderivate sind mit einem besseren klinischen Covid 19-Verlauf als andere Antikoagulantien assoziiert.
 
-*
+Unter den betrachteten Antikoagulantien sind (1) Heparinderivate, (2) Vitamin K-Antagonisten und (3) Thrombozytenaggregationshemmer zu nennen. Anbei folgt eine Heatmap des Schweregrads einer Covid 19-Erkrankung in Abhängigkeit von der Art der Antikoagulation (1-3) bzw. ohne Antikoagulation (0).
+
+![Heatmap Schweregrad vs Antikoagulation]()
+
+* Der Schweregrad der Erkrankung bei Patient:innen, welche mit Heparinderivaten behandelt worden sind, ist signifikant höher, als der Patient:innen, welche mit anderen Antikoagulantien behandelt worden sind. Hypothese 2 kann somit widerlegt werden.
+
+![Schweregrad Covid Antikoagulantien]()
+
+Hypothese 2 kann somit widerlegt werden.
 
 
 Zusammenfassend lässt sich sagen, dass Covid 19 eine ansteckende Krankheit ist, die bei einem kleinen Teil der Patienten schwer verlaufen kann. Die Immunthrombose ist ein Zustand, der bei Covid 19-Patient:innen auftreten kann und das Risiko einer Schädigung von Organen erhöht. Entgegen der initial erwarteten wissenschaftlichen Hypothese, konnte in diesem Projekt klar gezeigt werden, dass blutverdünnende Medikamente mit einem schwereren Verlauf und folglich auch mit schlechteren Überlebenschancen verbunden sind.
