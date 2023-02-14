@@ -12,18 +12,37 @@ Blutverdünnende Medikamente werden eingesetzt, um die Bildung von Blutgerinnsel
 
  
 
-Zusammenfassend lässt sich sagen, dass COVID-19 eine ansteckende Krankheit ist, die bei einem kleinen Teil der Patienten schwer verlaufen kann. Die Immunthrombose ist ein Zustand, der bei COVID-19-Patienten auftreten kann und das Risiko einer Schädigung von Organen erhöht. Blutverdünnende Medikamente können dazu beitragen, das Risiko einer Immunthrombose zu verringern und die Überlebenschancen zu verbessern. Es ist wichtig zu beachten, dass jeder Patient individuell betrachtet werden muss und dass Ärzte die beste Vorgehensweise für die Behandlung bestimmen werden.
 
 
 ## Demographische Daten der Covid19-Population
 
+### Covid 19-Gesamtpopulation
 
+* In der zugrundeliegenden Population konnten 865 Patient:innen mit der Diagnose "Covid 19" identifiziert werden.
+* **Es liegt eine Geschlechtsverteilung von XXX Männern zu XXX Frauen vor.**
+* **Die Altersverteilung bei Covid 19-Erkrankten legt XXX nahe.**
 
+### Blutverdünnende Medikation
+* Davon erhielten 182 Patient:innen blutverdünnenden Medikamente; 683 Patient:innen erhielten keine oder eine andere, nicht blutverdünnende Medikation.
+* **Unter den blutverdünnenden Medikamenten wurden XXX Patient:innen mit Heparinen, XXX Patient:innen mit Thrombozytenaggregationshemmern und XXX Patient:innen mit Vitamin K-Antagonisten therapiert.**
 
 
 ## Hypothese 1: Patient:innen mit Antikoagulation weisen im Vergleich zu nicht-antikoagulierten Patient:innen einen leichteren klinischen Covid 19-Erkrankungsverlauf auf.
 
-## Hypothese 2: Heparinderivate sind mit einem besseren klinischen Covid-19-Verlauf als andere Antikoagulantien assoziiert.
+Die Schwere des Erkrankungverlaufs wurde nach einem Grading-System bestimmt, unterdessen mit 1-5 ein zunehmender Schweregrad anhand von Symptomen und Prozeduren beschrieben ist. Bei mehreren Prozeduren oder dokumentierten Symptomen pro Patient:in wird jeweils der höchste Schweregrad gewählt, um eine korrekte Einteilung zu ermöglichen.
+
+* **Zunächst kann unabhängig von einer Blutverdünnung folgende Verteilung der Schweregrade in der Covid 19-Population ausgemacht werden:**
+
+**Dabei fällt auf, dass insbesondere leichte Schweregrade häufiger waren als ein schwerer Erkrankungsverlauf.** Dies gibt die in der Literatur beschriebenen Häufigkeiten wieder.
+
+* Schlüsselt man nun die Schweregradeinteilung nach Patient:innen mit blutverdünnender Medikation versus keine blutverdünnende Medikation auf, kann ein signifikanter Unterschied zwischen diesen beiden Gruppen festgestellt werden: In der fiktiven Population weisen Patient:innen mit blutverdünnender Medikation eine signifikant höhere Erkrankungsschwere auf.
 
 
+## Hypothese 2: Heparinderivate sind mit einem besseren klinischen Covid 19-Verlauf als andere Antikoagulantien assoziiert.
+
+*
+
+
+Zusammenfassend lässt sich sagen, dass Covid 19 eine ansteckende Krankheit ist, die bei einem kleinen Teil der Patienten schwer verlaufen kann. Die Immunthrombose ist ein Zustand, der bei Covid 19-Patient:innen auftreten kann und das Risiko einer Schädigung von Organen erhöht. Entgegen der initial erwarteten wissenschaftlichen Hypothese, konnte in diesem Projekt klar gezeigt werden, dass blutverdünnende Medikamente mit einem schwereren Verlauf und folglich auch mit schlechteren Überlebenschancen verbunden sind.
+ Es ist wichtig zu beachten, dass jeder Patient individuell betrachtet werden muss und dass Ärzte die beste Vorgehensweise für die Behandlung bestimmen werden. Dennoch kann aus diesen Ergebnissen für eine fiktive Population hergeleitet werden, dass bei Covid 19 Erkrankung nicht empfohlen werden sollte, eine gleichzeitige Antikoagulation zu verabreichen.
 
