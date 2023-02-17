@@ -12,64 +12,65 @@ Blutverdünnende Medikamente werden eingesetzt, um die Bildung von Blutgerinnsel
 
  
 
-
-
 ## Demographische Daten der Covid19-Population
 
-### Covid 19-Gesamtpopulation
-
+### Gesamtzahl der von Covid 19 betroffenen Patient:innen und Übersicht der Antikoagulation
 * In der zugrundeliegenden Population konnten 865 Patient:innen mit der Diagnose "Covid 19" identifiziert werden.
-* **Es liegt eine Geschlechtsverteilung von XXX Männern zu XXX Frauen vor.**
-
-![Geschlechterverteilung allgemein]()
-
-* **Die Altersverteilung bei Covid 19-Erkrankten legt XXX nahe.**
-
-![Altersverteilung allgemein]()
-
-### Blutverdünnende Medikation
 * Davon erhielten 182 Patient:innen blutverdünnenden Medikamente; 683 Patient:innen erhielten keine oder eine andere, nicht blutverdünnende Medikation.
+* Unter den blutverdünnenden Medikamenten wurden 107 Patient:innen mit Heparinen, 49 Patient:innen mit Thrombozytenaggregationshemmern und 33 Patient:innen mit Vitamin K-Antagonisten therapiert.**
+
+### Geschlechterverteilung der Covid 19-Patient:innen
+* Es liegt eine Geschlechterverteilung von 430 Männern zu 435 Frauen vor. Dies entspricht einer gleichmäßigen Geschlechterverteilung (p-Wert 0,139).
 * Die Geschlechterverteilung zwischen mit blutverdünnenden Medikamenten behandelten Patient:innen versus nicht behandelten Patient:innen ist vergleichbar.
 
-![Geschlechterverteilung behandelt vs. nicht behandelt]()
+![Geschlechterverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Geschlechtsverteilung_Covid19.png)
 
-* Die Altersverteilung unbehandelter Patient:innen versus behandelter Patient:innen reflektiert, dass behandelte Patient:innen durchschnittlich älter sind. **Ist dies signifikant?**
+### Altersverteilung der Covid 19-Patient:innen
+* Die Altersverteilung unbehandelter Covid 19-Patient:innen zeigt Populationsspitzen in eher jüngeren Jahren, betont um das 15.-35. Lebensjahr. Insgesamt spiegelt sich, wie auch aus der Geschlechterverteilung oben, wider, dass die Anzahl unbehandelter Patient:innen deutlich größer ist, als die der behandelten Patient:innen. Schaut man sich die im Histogramm überlagerten behandelten Patient:innen an, so werden Populationsspitzen eher um das 50.-75. Lebensjahr verortet. Dieser Unterschied in der Altersverteilung zwischen behandelten und unbehandelten Patient:innen ist mit p < 0,05 signifikant.
 
-![Altersverteilung behandelt vs. nicht behandelt]()
+![Altersverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Altersverteilung_Covid19.png)
 
-* **Unter den blutverdünnenden Medikamenten wurden XXX Patient:innen mit Heparinen, XXX Patient:innen mit Thrombozytenaggregationshemmern und XXX Patient:innen mit Vitamin K-Antagonisten therapiert.**
+Ein Grund für den signifikanten Unterschied kann einerseits die große Differenz in der Anzahl behandelter versus nicht behandelter Patient:innen liegen. Andererseits - und hier gilt es zu beachten, dass explizit mit "behandelt" solche Patient:innen unter Antikoagulation selektiert wurden - ist aufgrund vieler Komorbiditäten die Behandlung mit blutverdünnenden Medikamenten im Alter deutlich häufiger als in jungen Jahren. Leider lässt der Quelldatensatz zu den Komorbiditäten der Patient:innen keine entsprechende Auswertung zur Verifizierung dieser Vermutung zu.
 
+---
 
-## Hypothese 1: Patient:innen mit Antikoagulation weisen im Vergleich zu nicht-antikoagulierten Patient:innen einen leichteren klinischen Covid 19-Erkrankungsverlauf auf.
+## **Hypothese 1:** Patient:innen mit Antikoagulation weisen im Vergleich zu nicht-antikoagulierten Patient:innen einen leichteren klinischen Covid 19-Erkrankungsverlauf auf.
 
 Die Schwere des Erkrankungverlaufs wurde nach einem Grading-System bestimmt, unterdessen mit 1-5 ein zunehmender Schweregrad anhand von Symptomen und Prozeduren beschrieben ist. Bei mehreren Prozeduren oder dokumentierten Symptomen pro Patient:in wird jeweils der höchste Schweregrad gewählt, um eine korrekte Einteilung zu ermöglichen.
 
-* **Zunächst kann unabhängig von einer Blutverdünnung folgende Verteilung der Schweregrade in der Covid 19-Population ausgemacht werden:**
+Im untenstehenden Balkendiagramm sind mit Antikoagulation behandelte und unbehandelte Patient:innen nach Schweregradeinteilung aufgelistet.
 
-![Verteilung Schweregrade]()
+![Verteilung Schweregrade](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Covid19_Schweregrad_Behandlungsstatus.png)
 
-**Dabei fällt auf, dass insbesondere leichte Schweregrade häufiger waren als ein schwerer Erkrankungsverlauf.** Dies gibt die in der Literatur beschriebenen Häufigkeiten wieder.
+* Es fällt hierbei auf, dass insgesamt leichte Schweregrade häufiger waren als ein schwerer Erkrankungsverlauf.** Dies gibt die in der Literatur beschriebenen Häufigkeiten wieder.
+* Schlüsselt man nun die Schweregradeinteilung nach Patient:innen mit blutverdünnender Medikation versus keine blutverdünnende Medikation auf, kann ein signifikanter Unterschied (p < 0,05) zwischen diesen beiden Gruppen festgestellt werden: In der fiktiven Population weisen Patient:innen mit blutverdünnender Medikation eine signifikant höhere Erkrankungsschwere auf.
 
-* Schlüsselt man nun die Schweregradeinteilung nach Patient:innen mit blutverdünnender Medikation versus keine blutverdünnende Medikation auf, kann ein signifikanter Unterschied zwischen diesen beiden Gruppen festgestellt werden: In der fiktiven Population weisen Patient:innen mit blutverdünnender Medikation eine signifikant höhere Erkrankungsschwere auf.
+> **Hypothese 1 kann somit widerlegt werden.**
 
-![Erkrankungsschwere Covid 19]()
+Ein möglicher Grund für dieses Ergebnis kann das synthetische Naturell der Quelldaten darstellen, welches keine natürlichen bzw. physiologischen und biopathologischen Beziehungsgefüge widerspiegelt, sondern lediglich Daten artifiziell generiert.
+Ein weitere Grund für dieses Ergebnis könnte sein, dass - wie oben beschrieben - die Patient:innen mit Antikoagulation signifikant älter sind und deutlich mehr Komorbiditäten haben könnten als unbehandelte Patient:innen. Komorbiditäten werden als relevanter Faktor für die Covid 19-Erkrankungsschwere erachtet. Leider lässt sich der Grad und die Art der Komorbiditäten für die Patient:innen nicht aus den Quelldaten gewinnen bzw. diese Begründung daher nicht verifizieren.
 
-Hypothese 1 kann somit widerlegt werden.
-
-
-## Hypothese 2: Heparinderivate sind mit einem besseren klinischen Covid 19-Verlauf als andere Antikoagulantien assoziiert.
+---
+## **Hypothese 2:** Heparinderivate sind mit einem besseren klinischen Covid 19-Verlauf als andere Antikoagulantien assoziiert.
 
 Unter den betrachteten Antikoagulantien sind (1) Heparinderivate, (2) Vitamin K-Antagonisten und (3) Thrombozytenaggregationshemmer zu nennen. Anbei folgt eine Heatmap des Schweregrads einer Covid 19-Erkrankung in Abhängigkeit von der Art der Antikoagulation (1-3) bzw. ohne Antikoagulation (0).
+Mittels Farbkodierung ist der Schweregrad der Covid-Erkrankung dargestellt. Zunächst sieht man eindeutig den zuvor beschriebenen signifikant leichteren Schweregrad bei unbehandelten Patient:innen (hier unter "0") durch hellere bzw. Türkisfarbtöne.
 
-![Heatmap Schweregrad vs Antikoagulation]()
+![Heatmap Schweregrad vs. Antikoagulation](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Covid19_Schweregrad_Behandlungsstatus.png)
 
-* Der Schweregrad der Erkrankung bei Patient:innen, welche mit Heparinderivaten behandelt worden sind, ist signifikant höher, als der Patient:innen, welche mit anderen Antikoagulantien behandelt worden sind. Hypothese 2 kann somit widerlegt werden.
+Auf die behandelten Patient:innen unter "1", "2" und "3" blickend, konnte festgestellt werden:
 
-![Schweregrad Covid Antikoagulantien]()
+* Der Schweregrad der Erkrankung bei Patient:innen, welche mit Heparinderivaten behandelt worden sind, ist signifikant höher (p-Wert < 0,05), als der Patient:innen, welche mit anderen Antikoagulantien behandelt worden sind.
 
-Hypothese 2 kann somit widerlegt werden.
+> **Hypothese 2 kann somit widerlegt werden.**
 
+Der Grund für das oben beschriebene Ergebnis kann wiederum das synthetische Naturell der Quelldaten darstellen, welches keine natürlichen bzw. physiologischen und biopathologischen Beziehungsgefüge widerspiegelt, sondern lediglich Daten artifiziell generiert.
+Zudem ist anzuführen, dass die Anzahl der antikoagulierten Patient:innen ungleich ist: Unter den blutverdünnenden Medikamenten wurden 107 Patient:innen mit Heparinen, 49 Patient:innen mit Thrombozytenaggregationshemmern und 33 Patient:innen mit Vitamin K-Antagonisten therapiert. Hierin könnten Verzerrungen in der Auswertungen begründet liegen.
 
-Zusammenfassend lässt sich sagen, dass Covid 19 eine ansteckende Krankheit ist, die bei einem kleinen Teil der Patienten schwer verlaufen kann. Die Immunthrombose ist ein Zustand, der bei Covid 19-Patient:innen auftreten kann und das Risiko einer Schädigung von Organen erhöht. Entgegen der initial erwarteten wissenschaftlichen Hypothese, konnte in diesem Projekt klar gezeigt werden, dass blutverdünnende Medikamente mit einem schwereren Verlauf und folglich auch mit schlechteren Überlebenschancen verbunden sind.
- Es ist wichtig zu beachten, dass jeder Patient individuell betrachtet werden muss und dass Ärzte die beste Vorgehensweise für die Behandlung bestimmen werden. Dennoch kann aus diesen Ergebnissen für eine fiktive Population hergeleitet werden, dass bei Covid 19 Erkrankung nicht empfohlen werden sollte, eine gleichzeitige Antikoagulation zu verabreichen.
+# Abschließende Einschätzung und Bewertung der Fragestellung
+
+Zusammenfassend lässt sich sagen, dass Covid 19 eine ansteckende Krankheit ist, die bei einem kleinen Teil der Patienten schwer verlaufen kann. Die Immunthrombose ist ein Zustand, der bei Covid 19-Patient:innen auftreten kann und das Risiko einer Schädigung von Organen erhöht.
+Entgegen der initial erwarteten wissenschaftlichen Hypothese, konnte in diesem Projekt klar gezeigt werden, dass blutverdünnende Medikamente in der betrachteten fiktiven Population mit einem schwereren Verlauf und folglich auch mit schlechteren Überlebenschancen verbunden sind. Besonders schwer ist der Verlauf bei Patient:innen unter Medikation mit Heparinderivaten.
+Es ist wichtig zu beachten, dass jeder Patient individuell betrachtet werden muss und dass Ärzte die beste Vorgehensweise für die Behandlung bestimmen sollten. Dennoch kann aus diesen Ergebnissen für eine fiktive Population hergeleitet werden, dass bei Covid 19 Erkrankung nicht empfohlen werden sollte, eine gleichzeitige Antikoagulation zu verabreichen, insbesondere nicht mit Heparinderivaten.
+In der Analyse sind zahlreiche Limitationen zu beachten, hierzu zählen die oben diskutierte Möglichkeit der Komorbiditäten in behandelter versus unbehandelter Population sowie der fiktive und damit ggf. nicht realitätsgetreue biologische bzw. biopathologische Zusammenhang hinter den Quelldaten.
 
