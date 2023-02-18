@@ -7,11 +7,11 @@ Informationen zur Struktur der Rohdaten ist in dem Kapitel [Quelldatenmodell](ht
 
 ## 1.2 SQL Quelldatenbank
 
-Die Rohdaten des Covid Datensatzeswurden mithilfe mithilfe eines [Google Collabaratory Skripts](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/source_covid19_ANTICOVIS_DB.ipynb) in eine SQL Qualldatenbank (source_covid19_ANTICOVIS_DB.ipynb) importiert, die auf [Google Drive](https://drive.google.com/drive/folders/1QG3EW7N8Ir-8RtQYhe_avuQvTre14SHw) abliegt. 
+Die Rohdaten des Covid Datensatzeswurden mithilfe mithilfe eines [Google Collabaratory Skripts](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/source_covid19_ANTICOVIS_DB.ipynb) in eine SQL Qualldatenbank (source_covid19_ANTICOVIS_DB.ipynb) importiert, die auf [Google Drive](https://drive.google.com/drive/shared-drives) abliegt. 
 
 ## 1.3 Data Warehouse 
 
-Anschließend wurde ein Data Warehouse aufgesetzt, welches zur Analyse und Beantwortung der [Hypothesen und Forschungsfragen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung---Hypothesen) dient. Hierzu wurde ein ETL Prozess erstellt, welcher in einem Google Collabarotory [Skript](https://github.com/Fuenfgeld/DMA2023TeamB/tree/main/code) dokumentiert worden ist. Das erzeugte Data Warehouse wurde ebenfalls im zentralen [Google Drive](https://drive.google.com/drive/folders/1QG3EW7N8Ir-8RtQYhe_avuQvTre14SHw) abgelegt. 
+Anschließend wurde ein Data Warehouse aufgesetzt, welches zur Analyse und Beantwortung der [Hypothesen und Forschungsfragen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen) dient. Hierzu wurde ein ETL Prozess erstellt, welcher in einem Google Collabarotory [Skript](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/ETL_and_Implementing_DWH.ipynb) dokumentiert worden ist. Das erzeugte Data Warehouse wurde ebenfalls im zentralen [Google Drive](https://drive.google.com/drive/shared-drives) abgelegt. 
 
 ## 1.4 ER-Diagramm der Quelldaten und Star Schema des DWH 
 
@@ -30,7 +30,7 @@ Als Entwicklungsumgebung diente [Google Colaboratory](https://colab.research.goo
 ## 2.3 Programmiersprachen, Pakete und unterstützende Software
 
 Zum Zeitpunkt des Projekts wurde die Programmiersprache [Python](https://www.python.org/) in der Version 3.11.1 verwendet. 
-Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle gelistet: #40: Muss noch geupdated werden
+Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle gelistet: 
 
 | Paket | Version |  Zweck |
 | -- | -- | -- | 
