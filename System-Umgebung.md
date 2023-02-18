@@ -34,29 +34,25 @@ Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tab
 
 | Paket | Version |  Zweck |
 | -- | -- | -- | 
-| requests | 2.23.0 |  Importieren von Code außerhalb des Colabbook |
-| sqlite3 | 2.6.0 | Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen) |
-| pandas | 1.3.5| Datenanalyse, Data Wrangling, Einlesen von CSV-Dateien |
-| numpy | 1.19.5 | Datenverarbeitung außerhalb SQLite |
-| google.colab | 1.0.0 | Zum Mounten von Google-Drive-Ordnern und Verzeichnissen |
-| seaborn | 0.11.1 | Graphische Darstellung von Ergebnissen |
-| matplotlib | 3.2.2 | Graphische Darstellung von Ergebnissen |
-| sklearn | 0.22.2.post1 | Datenanalyse, Preprocessing, Machine Learning |
-| graphviz | 0.10.1 | Darstellung von Decision Tree Learning Modellen |
-| ipython-sql | 0.10.1 | Zur Ausführung von SQL Anfragen auf der Datenbank |
-| SQLAlchemy  | 2.0.1 | SQL-Toolkit |
-| petl  | 1.7.12 | Zur Exkraktion, Transformation und Laden von Daten |
-| sys  | 3.7.0 | Zur Verfügungstellung von Informationen in Konstanten, Funktionen und Methoden über den Python-Interpreter|
 | datetime  | 1.7.12 | Zur Manipulation von Zeiten und Daten |
-| dmatplotlib.pyplot  | 3.1.2 | Zur Erstellung von Graphen |
+| google.colab | 1.0.0 | Zum Mounten von Google-Drive-Ordnern und Verzeichnissen |
+| matplotlib | 3.2.2 | Graphische Darstellung von Ergebnissen |
+| numpy | 1.21.6 | Datenverarbeitung außerhalb SQLite |
+| pandas | 1.3.5 | Datenanalyse, Data Wrangling, Einlesen von CSV-Dateien |
+| pandasql | 0.7.3 |  Python-Bibliothek, die eine SQL-Schnittstelle für Pandas-DataFrames bereitstellt.|
+| scipy.stats| 1.7.3 | Zur statistischen Analyse |
+| seaborn | 0.11.2 | Graphische Darstellung von Ergebnissen |
+| sqlalchemy | 1.4.46 | Python-Bibliothek für relationale Datenbanken. |
+| sqlite3 | 2.6.0 | Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen) |
+| sys (csv, random, string) | 3.8.10 | Python-Modul für Zugriffe auf systemspezifische Parameter und Funktionen |
 
 Zudem wurde außerhalb von Python die folgende Software verwendet: 
 
 | Software | Version |  Zweck |
 | -- | -- | -- | 
 | Drawio Desktop | 20.8.10 | Erstellung von ER-Diagrammen und Star Schema |
-| Microsoft PowerPoint | 2019  | Darstellung des Projekts und Datenflussschemas |
+| Microsoft PowerPoint | 2019 | Darstellung des Projekts und Datenflussschemas |
 | Microsoft Excel | 2019  | Zur Erstellung der externen Taballen |
-| sqliteonline| 0.0.4 beta | Analyse von Datenbanken und SQL-Tabellen |
+| sqliteonline| 0.0.4 beta | Analyse und Überprüfung von Datenbanken und SQL-Tabellen |
 | GitHub Desktop Client | 3.1.5 | Lokale GitHub Version |
 
