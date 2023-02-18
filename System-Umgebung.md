@@ -7,7 +7,7 @@ Informationen zur Struktur der Rohdaten ist in dem Kapitel [Quelldatenmodell](ht
 
 ## 1.2 SQL Quelldatenbank
 
-Die Rohdaten des Covid Datensatzeswurden mithilfe mithilfe eines Google Collabaratory [Skripts](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/code/Implementierung%20der%20SQL%20Quelldatenbank.ipynb) in eine [SQL Qualldatenbank](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/source_covid19_ANTICOVIS_DB.ipynb) (source_covid19_ANTICOVIS_DB.ipynb) importiert, die auf [Google Drive](https://drive.google.com/drive/folders/1QG3EW7N8Ir-8RtQYhe_avuQvTre14SHw) abliegt. 
+Die Rohdaten des Covid Datensatzeswurden mithilfe mithilfe eines [Google Collabaratory Skripts](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/source_covid19_ANTICOVIS_DB.ipynb) in eine SQL Qualldatenbank (source_covid19_ANTICOVIS_DB.ipynb) importiert, die auf [Google Drive](https://drive.google.com/drive/folders/1QG3EW7N8Ir-8RtQYhe_avuQvTre14SHw) abliegt. 
 
 ## 1.3 Data Warehouse 
 
