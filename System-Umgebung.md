@@ -34,8 +34,7 @@ Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tab
 
 | Paket | Version |  Zweck |
 | -- | -- | -- | 
-| datetime  | 1.7.12 | Zur Manipulation von Zeiten und Daten |
-| google.colab | 1.0.0 | Zum Mounten von Google-Drive-Ordnern und Verzeichnissen |
+| google.colab | 0.0.1a2 | Zum Mounten von Google-Drive-Ordnern und Verzeichnissen |
 | matplotlib | 3.2.2 | Graphische Darstellung von Ergebnissen |
 | numpy | 1.21.6 | Datenverarbeitung außerhalb SQLite |
 | pandas | 1.3.5 | Datenanalyse, Data Wrangling, Einlesen von CSV-Dateien |
@@ -44,7 +43,7 @@ Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tab
 | seaborn | 0.11.2 | Graphische Darstellung von Ergebnissen |
 | sqlalchemy | 1.4.46 | Python-Bibliothek für relationale Datenbanken. |
 | sqlite3 | 2.6.0 | Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen) |
-| sys (csv, random, string) | 3.8.10 | Python-Modul für Zugriffe auf systemspezifische Parameter und Funktionen |
+| sys (csv, random, string, datetime) | 3.8.10 | Python-Modul für Zugriffe auf systemspezifische Parameter und Funktionen |
 
 Zudem wurde außerhalb von Python die folgende Software verwendet: 
 
