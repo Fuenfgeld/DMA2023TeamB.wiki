@@ -15,7 +15,7 @@ Anschließend wurde ein Data Warehouse aufgesetzt, welches zur Analyse und Beant
 
 ## 1.4 ER-Diagramm der Quelldaten und Star Schema des DWH 
 
-Das ER-Diagramm zum Quelldatenmodell, sowie das Star Schema des Date Warehouse wurden im GitHub Repository unter [Darstellungen](https://github.com/Fuenfgeld/DMA2023TeamB/tree/main/Darstellungen) abgelegt. 
+Das ER-Diagramm zum Quelldatenmodell, sowie das Star Schema des Date Warehouse wurden mithilfe von Draw.io, einem Online-Diagramm- und Flussdiagramm-Tool, erstellt und im GitHub Repository unter [Darstellungen](https://github.com/Fuenfgeld/DMA2023TeamB/tree/main/Darstellungen) abgelegt. Ausführliche Beschreibungen zum Quelldatenmodell und Star-Schema finden sich im WIKI ([Erhobene Quelldaten und ER-Modell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Erhobene-Quelldaten) und [Star Schema, externe Daten und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation). 
 
 # 2. Software 
 
