@@ -2,12 +2,12 @@
 
 ## 1.1 Rohdaten
 
-Die synthetischen Rohdaten für das Anticovis liegen im CSV Format vor. Sie sind in einem [Google Shared Drive](https://drive.google.com/drive/folders/1IvZ1BXfn_-s6OpOXp0Pn-_h6aTluPNLT?usp=share_link) hochgeladen. Die externen Tabellen, welche zu einem späteren Zeitpunkt für die Beantwortung der Forschungsfrage herangezogen werden, wurden ebenfalls im CSV Format erstellt und liegen im Google Drive vor (https://drive.google.com/drive/folders/0AB_dMgpVq8tnUk9PVA).
+Die synthetischen Rohdaten für das Anticovis liegen im CSV Format vor. Sie sind frei zugänglich und wurden im Rahmen des ANTICOVIS Projekts in einem [Google Shared Drive](https://drive.google.com/drive/folders/1IvZ1BXfn_-s6OpOXp0Pn-_h6aTluPNLT?usp=share_link) hochgeladen. Die externen Tabellen, welche zu einem späteren Zeitpunkt für die Beantwortung der Forschungsfrage herangezogen werden, wurden ebenfalls im CSV Format erstellt und liegen im Google Drive vor (https://drive.google.com/drive/folders/0AB_dMgpVq8tnUk9PVA).
 Informationen zur Struktur der Rohdaten ist in dem Kapitel [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Erhobene-Quelldaten) hinterlegt. 
 
 ## 1.2 SQL Quelldatenbank
 
-Die Rohdaten des Covid Datensatzes und die [Externen Tabellen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Externe-Tabellen) wurden mithilfe mithilfe eines Google Collabaratory [Skripts](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/code/Implementierung%20der%20SQL%20Quelldatenbank.ipynb) in eine [SQL Qualldatenbank](https://drive.google.com/drive/folders/0AB_dMgpVq8tnUk9PVA) (source_covid_test.db) importiert, die auf [Google Drive](https://drive.google.com/drive/folders/1QG3EW7N8Ir-8RtQYhe_avuQvTre14SHw) abliegt. 
+Die Rohdaten des Covid Datensatzeswurden mithilfe mithilfe eines Google Collabaratory [Skripts](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/code/Implementierung%20der%20SQL%20Quelldatenbank.ipynb) in eine [SQL Qualldatenbank](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/source_covid19_ANTICOVIS_DB.ipynb) (source_covid19_ANTICOVIS_DB.ipynb) importiert, die auf [Google Drive](https://drive.google.com/drive/folders/1QG3EW7N8Ir-8RtQYhe_avuQvTre14SHw) abliegt. 
 
 ## 1.3 Data Warehouse 
 
