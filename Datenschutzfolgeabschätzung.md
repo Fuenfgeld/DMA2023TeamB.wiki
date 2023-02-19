@@ -35,13 +35,20 @@ c) Systematische umfangreiche Überwachung öffentlich zugänglicher Bereiche.
 Siehe Punkte (1.) und (2.) unserer Datenschutzfolgeabschätzung.
 Die intern erhobenen persönlichen Daten sind unter Punkt (3.b) aufgeführt.
 
-Zugang zu unverschlüsselten Daten haben nur die folgenden Projektbearbeitenden:
+Zugang zu unverschlüsselten Daten haben nur die folgenden Projektbearbeitenden
 - Glenn Geidel
 - Jonathan Takoh
-- Anastasia Viebock
+- Anastasia Vieboc
+sowie der Modul- und Studienleiter:
+- Maximilian Fünfgeld
 
-Nach Laden der selektierten Quelldaten aus dem Pool aller vorhandenen Quelldaten in eine Datenbank erfolgt im Rahmen eines Extraktions- und Transformationsprozesses die Entfernung aller patientenidentifizierenden Merkmale, z.B. also von Namen, Adresse, Versicherungsnummer. Das zuvor bereits bestehende Pseudonym wird alleinig mit dem Geschlecht und Geburts- bzw. ggf. Sterbedatum in den Quelldaten belassen. Zudem ist ein weiterer wesentlicher Punkt eine Anonymisierung der Pseudonym-ID der Patietn:innen mithilfe des [ARX Daten-Anonymisierungs-Tools](https://arx.deidentifier.org/). Diese Anonymisierung ist irreversibel.
-Die anonymisierten Daten werden in das ANTICOVIS Data Warehouse geladen, welches öffentlich zugänglich ist. Eine Rückverfolgung auf die ursprünglichen Patient:innen und eine Identifizierung ist nur mit erheblichem Aufwand und Zugriff auf nicht-pseudonymisierte Quelldaten möglich.
+Nach Laden der selektierten Quelldaten aus dem Pool aller vorhandenen Quelldaten in eine Datenbank erfolgt im Rahmen eines Extraktions- und Transformationsprozesses die Verarbeitung der Patient:innendaten im ANTICOVIS Projekt nach vorheriger zweischrittiger Pseudonymisierung:
+Zunächst erfolgt eine Reduktion der Spalten inkl. enthaltenen patient:innenidentifizierenden Merkmalen wie Name, Adresse oder Versicherungsnummer. Es wird somit lediglich die Pseudonym-ID der Patient:innen, Angabe zu Geschlecht und Geburts-/Sterbedatum belassen. Hierdurch wird die Zurückverfolgung maßgeblich erschwert. In einem weiteren Schritt erfolgt dann die weitere Pseudonymisierung der Pseudonym-ID bei [Erstellung des Datawarehouses](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/ETL_and_Implementing_DWH.ipynb) mittels [Python Random choice()](https://docs.python.org/3/library/random.html) Methode. Diese Methode gibt einen willkürlichen String in Kleinbuchstaben in einer Länge von 10 Buchstaben pro Patienten-ID wieder. Es wird eine Schlüsselliste der erstellten Pseudonyme mit zugeordneter Patienten-ID erstellt und im SharedDrive der Projektleitung zugriffssicher aufbewahrt, sodass nur diese Zugriff hierauf hat.
+Durch diesen zweiten Schritt der Pseudonymisierung und die getrennte Lagerung der Schlüsselliste (ohne Zugriff durch Sekundärnutzer:innen) wird somit lediglich das 2. Pseudonym, Geschlecht sowie Geburts- und Sterbedatum in das DataWarehouse geladen. Dies bedeutet, dass die abschließende Datawarehouse-Datenbank-Datei für Sekundärnutzer:innen ohne Zugriff auf die Schlüsselliste ohne erheblichen Mehraufwand und Zusammenarbeit mit der Projektleitung praktisch minimale Möglichkeiten zur Identifizierung der Patient:innen bietet und quasi einer "Anonymisierung" entsprechend nahekommt.
+> Eine Rückverfolgung auf die ursprünglichen Patient:innen und eine Identifizierung ist nur mit erheblichem Aufwand und Zugriff auf nicht-pseudonymisierte Quelldaten möglich.
+
+Bezüglich der [extern generierten Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation#externe-daten) ist keine Anonymisierung erforderlich, da sie keine identifizierenden Merkmale, sondern lediglich allgemeine klassifizierende Elemente enthalten.
+Allgemein ist hinsichtlich der DSGVO zu konstatieren, dass die Auswertung der Quelldaten angesichts unserer drängenden medizinischen Fragestellung ebenfalls einem höheren öffentlichen Interesse dienen.
 
 ### 4.2. Bewertung der Risiken für die Rechte und Freiheiten der betroffenen Personen gemäß Abs. 1 und die zur Bewältigung der Risiken geplanten Abhilfemaßnahmen, einschließlich Garantien, Sicherheitsvorkehrungen und Verfahren, durch die der Schutz personenbezogener Daten sichergestellt und der Nachweis dafür erbracht wird, dass diese Verordnung eingehalten wird, wobei den Rechten und berechtigten Interessen der betroffenen Personen und sonstiger Betroffener Rechnung getragen wird.
 
@@ -97,9 +104,16 @@ _Definition Hohes Risiko:_
 Bei einer Datenschutzverletzung ohne Risiko muss demnach die Datenschutzaufsichtsbehörde nicht informiert werden.
 Ein Verzeichnis der Verarbeitungstätigkeiten ist entsprechend nicht zu erstellen. Dennoch wird dies im Rahmen des ANTICOVIS-Projekts aufgrund der Lehr- bzw. Lernzwecke durchgeführt und ist unter [GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/%C3%9Cbersicht-GitHub-Repository) sowie dokumentiert im [ANTICOVIS Wiki](https://github.com/Fuenfgeld/DMA2023TeamB/wiki) einsehbar.
 
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Ebenfalls ist zu betonten, dass aufgrund der Lehr- und Lernzwecke die Quelldaten als CSV-Dateien im GitHub Repository hinterlegt sind. Dies wird speziell beim ANTICOVIS-Projekt damit begründet, dass die Daten ohnehin in den GitHub Repositories des Moduls öffentlich zugänglich sind und primär edukativer, weil synthetischer Natur sind. Generell ist bei reellen Daten natürlich zu beachten, diese nicht öffentlich ohne ausreichenden Zugriffsschutz auf personenidentifizierende Merkmale im GitHub Repository des Projekts zur Verfügung zu stellen.
+Dennoch ist die Schlüsselliste der Pseudonymisierung der Patienten-ID lediglich im SharedDrive hinterlegt, was dem Zugriffsschutz auch reeller Patient:innendateninformationen entsprechen soll.
+Neben den im GitHub Repository hinterlegten Codes für Quelldatenbank, Datawarehouse und Analyse sind die Datenbankdateien lediglich im SharedDrive Ordner des Projekts hinterlegt.
+
 #### 4.2.2. Schutzmaßnahmen
 Es sind keine weiteren Schutzmaßnahmen erforderlich.
 
 ### 4.3. Bewertung der Notwendigkeit und Verhältnismäßigkeit der Verarbeitungsvorgänge in Bezug auf den Zweck
 
-Die oben beschriebenen Verarbeitungsvorgänge der erweiterten Pseudonymisierung und Anonymisierung sind insofern erforderlich, da personenidentifizierende Daten unter keinen Umständen öffentlich zugänglich sein dürfen. Die oben aufgeführten geplanten Verarbeitungsvorgänge werden als verhältnismäßig eingestuft.
+Die oben beschriebenen Verarbeitungsvorgänge der erweiterten Pseudonymisierung sind insofern erforderlich, da personenidentifizierende Daten unter keinen Umständen öffentlich zugänglich sein dürfen. Die oben aufgeführten geplanten Verarbeitungsvorgänge werden als verhältnismäßig eingestuft.
