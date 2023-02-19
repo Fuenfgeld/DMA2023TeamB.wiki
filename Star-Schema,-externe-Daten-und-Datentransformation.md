@@ -63,6 +63,17 @@ Eine [genaue Dokumentation der Graduierung](**XXXXXXXXXXXXXXXXXXXXXX**) und der 
 * Lechien, J.R., Chiesa-Estomba, C.M., Place, S., Laethem, Y.V., Cabaraux, P., Mat, Q.,... COVID-19 Task Force of YO-IFOS. (2020). Clinical and epidemiological characteristics of 1,420 European patients with mild-to-moderate coronavirus disease. 2019. J Intern Med, 288(3):335-344. doi: 10.1111/joim.13089.
 * Zue, Z.Y., Jiang, M.D., Xu, P.P., Chen, W., Ni, Q.Q., Lu, G.N., Zhang, L.J. Coronavirus Disease 2019 (COVID-19): A Perspective from China. 2020. Radiology, 296(2):E15-E25. doi: 10.1148/radiol.2020200490.
 
+## ETL-Star-Schema
+Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt sich folgendes Star-Schema (inklusive Pseudonymisierungsvorgang):
+
+#### Bulleted
+
+![Star Schema Abbildung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets_v2.jpg)
+
+#### Data Warehouse Star Schema
+
+![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_V2.jpg)
+
 
 ### Klassifizierung der Medikation
 
@@ -79,14 +90,20 @@ Untenstehend ist eine Auflistung der Einteilung zu finden. Eine genaue Dokumenta
 
 * Alquwaizani, M., Buckley, L., Adams, C., Fanikos, J. Anticoagulants: A Review of the Pharmacology, Dosing, and Complications  (2013). Curr Emerg Hosp Med Rep., 1(2), 83-97. doi: 10.1007/s40138-013-0014-6.
 
-
 ## ETL-Star-Schema
-Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt sich folgendes Star-Schema
+Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt sich folgendes Star-Schema (inklusive Pseudonymisierungsvorgang):
 
 #### Bulleted
 
-![Star Schema Abbildung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets_v2.jpg)
+![Star Schema Abbildung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets_v3.jpg)
 
 #### Data Warehouse Star Schema
 
-![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_V2.jpg)
+![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_v2.jpg)
+
+
+## Pseudonymisierung der Patienten-ID
+Mit dem Ziel einer weiteren Erschwerung der Reidentifizierung von Patient:innen durch Sekundärnutzer:innen wird die Pseudonym-ID in einem weiteren Schritt in unserem DataWarehouse mittels [Python Random choice()](https://docs.python.org/3/library/random.html) Methode pseudonymisiert. Die choice() Methode gibt einen willkürlichen String in Kleinbuchstaben in einer Länge von 10 Buchstaben pro Patienten-ID wieder. Durch Pseudonymisierung der Patienten-ID und belassen lediglich des Pseudonyms inkl. Geschlecht, Geburts- und Sterbedatum, wird Sekundärnutzern die Rückverfolgung der Patient:innen hin zu den Quelldaten und damit Identifizierung maximal erschwert und entspricht für diese quasi einer "Anonymisierung", da keine logische Verbindung zwischen Pseudonym-ID und Patienten-ID besteht. Die [Schlüsseltabelle](https://drive.google.com/drive/folders/1R6IePO4NgtzEbQ0RKjOuiprP5PQKb-d-) wird als CSV Datei im Shared-Drive der Projektleitenden und somit zugriffssicher aufbewahrt.
+
+
+
