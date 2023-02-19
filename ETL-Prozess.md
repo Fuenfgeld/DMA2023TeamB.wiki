@@ -9,7 +9,7 @@ In diesem Kapitel haben wir den ETL-Prozess des ANTICOVIS-Projekts dokumentiert.
 3. In dem Subkapitel [Externe Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation#externe-daten) ist unsere Literaturrecherche bzw. die nähere Erläuterung der Schweregradeinstufung (Grading) der Covid19 Symptom- und Prozedurendaten aufgeführt. Ebenfalls ist hier die Erläuterung der Klassifikation der Medikation des Quelldatensatzes zu finden.
 4. In dem Subkapitel ["Pseudonymisierung"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation#pseudonymisierung-der-patienten-id) wird die Methode der Pseudonymisierung der Pseudonym-ID der Patient:innen näher erläutert.
 4. Die einzelnen Mapping-Tabellen sind zur benutzerfreundlichen Übersicht ebenfalls dokumentiert und unter den folgenden Links direkt abrufbar:
-    * [Mapping-Faktentabelle "f_erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22f_erkrankungsverlauf%22)
+    * [Mapping-Faktentabelle "F_ANTICOVIS"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22F_ANTICOVIS%22)
     * [Mapping-Dimensionstabelle "d_patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_patients%22)
     * [Mapping-Dimensionstabelle "d_devices"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensiontabelle-%22d_devices%22)
     * [Mapping-Dimensionstabelle "d_medications"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22d_medications%22)
