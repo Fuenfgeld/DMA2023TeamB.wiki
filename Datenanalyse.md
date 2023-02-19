@@ -11,7 +11,7 @@ Obwohl die [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Ergebniss
 
 ## Schritte der Datenanalyse im ANTICOVIS-Skript
 
-* Überprüfung der Tabellen im DWH inkl. Anzeiten der Attributinformationen und Darstellung der Faktentabelle bzw. ihrer Spalten zur Überprüfung der geladenen Daten.
+* Überprüfung der Tabellen im DWH inkl. Anzeigen der Attributinformationen und Darstellung der Faktentabelle bzw. ihrer Spalten zur Überprüfung der geladenen Daten.
 * Anweisung zur Selektion von Patient:innen, bei denen Covid 19 diagnostiziert wurde mit "all_patients_that_had_covid" aus der Faktentabelle über "conditions_code = 840539006".
 * Diese Patient:innen werden sodann nach Behandlung grob aufgeschlüsselt: Darstellung der Patient:innen ohne Antikoagulation (MED-CLASSIFICATION "0") bzw. mit Antikoagulation (MED_CLASSIFICATION "!= 0")
 * Abfrage der Schweregrade des Covid 19-Verlaufs für jede Patient:in über jeweils maximale COV_GRADING Ziffer pro Pat. (Rationale: Eine Patient:in mit mehreren Ziffern weist den Schweregrad der höchstgenannten Ziffer auf).
