@@ -55,6 +55,12 @@ Die einzelnen Änderungen sind für die jeweiligen Quelldatenbanktabellen einzel
 
 ![ER-Modell spezialisiert](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ER_Modell_selektierte_Quelldaten_v2.jpg)
 
+# Begriffserklärung "primäre" Datenbank-Tabellen und "Staging"-Tabellen
+Zur erfolgreichen Implementierung der Daten aus den o.g. selektierten Quelltabellen - im Folgenden "primäre" Datenbank-Tabellen genannt - werden im [ANTICOVIS-Skript](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/source_covid19_ANTICOVIS_DB.ipynb) sogenannte "Staging"-Tabellen erzeugt, die sich an den "primären" Tabellen orientieren. Diese "Staging"-Tabellen werden in der ANTICOVIS-Datenbank angelegt, um eine Reduktion der Spalten der Ursprungstabellen vorab insoweit vorzunehmen, dass die resultierenden Staging-Tabellen nur die Spalten enthalten, die für die spätere Erzeugung von Dimensions- und Faktentabellen im ANTICOVIS-Datawarehouse (und somit auch die spätere Auswertung) relevant sind.
+
+# "Staging"-Tabellen
+Während zunächst über die im [Skript](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/source_covid19_ANTICOVIS_DB.ipynb) aufgeführten "S" Staging-Tabellen ein "Befüllen" der späteren Dimensionstabellen ermöglicht wird, kann mittels den "SSS" Staging-Tabellen die Faktentabelle später "befüllt" werden. Tiefergehende Informationen zu den im ANTICOVIS-Projekt formulierten Dimensions- und Faktentabellen (sogenannte Mapping-Tabellen), deren exaktem Aufbau die im Quelldatenbankskript erstellten Staging-Tabellen entsprechen, sind [hier](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation) dargelegt.
+
 # Implementierung der Quelldaten in die ANTICOVIS SQL-Quelldatenbank
 
-Die Implementierung der Quelldaten erfolgte über ein Python Script unter Nutzung eines Google Colab Notebooks, eine Cloud-gehostete Version von Jupyter Notebook. Der Code zur Implementierung der Datenbank ist im ANTICOVIS Repository öffentlich als [SQL-Quelldatenbank-Skript](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/code/ANTICOVIS_SQL_Quelldatenbank_Erstellung.ipynb) hinterlegt.
+Die Implementierung der Quelldaten erfolgte über ein Python Script unter Nutzung eines Google Colab Notebooks, eine Cloud-gehostete Version von Jupyter Notebook. Der Code zur Implementierung der Datenbank ist im ANTICOVIS Repository öffentlich als [SQL-Quelldatenbank-Skript](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/source_covid19_ANTICOVIS_DB.ipynb) hinterlegt.
