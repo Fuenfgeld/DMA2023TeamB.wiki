@@ -11,7 +11,7 @@ _2) [Planungs- und Organisationsphase](https://github.com/Fuenfgeld/DMA2023TeamB
 
 _3) [Datenverarbeitungsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung):_
     Diese umfasst den ETL-Prozess des ANTICOVIS-Projekts. Oben beschriebene Quelldaten 
-    werden exploriert und hinsichtlich ihrer Datenqualität analysiert. Es wird das Star-Schema beschrieben sowie die Implementierung der Mapping-Tabellen in das ANTICOVIS Data Warehouse beschrieben.
+    werden exploriert und hinsichtlich ihrer Datenqualität analysiert. Es werden das Star-Schema sowie die Verwendung externer Daten (MED_Classification und COV_Grading), "Pseudonymisierung" sowie die Implementierung der Mapping-Tabellen in das ANTICOVIS Data Warehouse beschrieben.
 
 _4) [Datenauswertungsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung):_
     Überlegen zielführender Analysepfade und Exploration von Methoden, diese zu 
