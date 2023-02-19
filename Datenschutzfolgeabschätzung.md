@@ -39,7 +39,8 @@ Zugang zu unverschlüsselten Daten haben nur die folgenden Projektbearbeitenden
 - Glenn Geidel
 - Jonathan Takoh
 - Anastasia Vieboc
-sowie der Modul- und Studienleiter:
+
+sowie der Modul- und Projektleiter:
 - Maximilian Fünfgeld
 
 Nach Laden der selektierten Quelldaten aus dem Pool aller vorhandenen Quelldaten in eine Datenbank erfolgt im Rahmen eines Extraktions- und Transformationsprozesses die Verarbeitung der Patient:innendaten im ANTICOVIS Projekt nach vorheriger zweischrittiger Pseudonymisierung:
@@ -95,7 +96,7 @@ _Definition Hohes Risiko:_
 - Unter der DSGVO wird dieses Risiko-Level im Verhältnis aller Verarbeitungen eher selten vorkommen. Da ein hohes Risiko aber wesentliche Rechtsfolgen für den Verantwortlichen hat, muss das mögliche Vorkommen eines hohen Risikos zwangsläufig im Blick behalten werden.
 
 **Bewertung von Eintrittswahrscheinlichkeit und Risikoschwere:**
-- Die Wahrscheinlichkeit eines Interesses Dritter die personenidentifizierenden Daten für diese wissenschaftliche Fragestellung explizit zu nutzen (1) und dafür den oben beschriebenen erheblichen Aufwand zu betreiben, um diesen Schaden herbeizuführen (2) durch z.B. Ausspähen von Zugangsberechtigungen wird als gering eingeschätzt. Die Wahrscheinlichkeit der Entdeckung eines solchen Missbrauchs durch unbefugte Dritte ist aufgrund einer überwiegenden Dokumentation und Lagerung der öffentlich zugänglichen Dateien mit ausführlicher Versionierung und Nachverfolgungsmöglichkeit auf GitHub eher gering. Dennoch könnte ein Ausspähen von Zugangsberechtigungen ohne Nachverfolgungsmöglichkeit geschehen, sofern die entsprechenden Zugangspfade bekannt sind, sodass (3) als mittelgradig eingeschätzt wird. Die Verarbeitungshäufigkeit der Quelldaten ist sehr gering, da unverschlüsselte personenbezogene Daten lediglich in die zugriffsbeschränkte Datenbank von ANTICOVIS geladen werden. Nach Anonymisierung wird die Verarbeitungshäufigkeit aufgrund der Entkoppelung von identifizierenden Merkmalen und weiterverarbeiteter Informationen nicht mehr als wesentlich für die Eintrittswahrscheinlichkeit eines schädigenden Ereignisses erachtet.
+- Die Wahrscheinlichkeit eines Interesses Dritter die personenidentifizierenden Daten für diese wissenschaftliche Fragestellung explizit zu nutzen (1) und dafür den oben beschriebenen erheblichen Aufwand zu betreiben, um diesen Schaden herbeizuführen (2) durch z.B. Ausspähen von Zugangsberechtigungen wird als gering eingeschätzt. Die Wahrscheinlichkeit der Entdeckung eines solchen Missbrauchs durch unbefugte Dritte ist aufgrund einer überwiegenden Dokumentation und Lagerung der öffentlich zugänglichen Dateien mit ausführlicher Versionierung und Nachverfolgungsmöglichkeit auf GitHub eher gering. Dennoch könnte ein Ausspähen von Zugangsberechtigungen ohne Nachverfolgungsmöglichkeit geschehen, sofern die entsprechenden Zugangspfade bekannt sind, sodass (3) als mittelgradig eingeschätzt wird. Die Verarbeitungshäufigkeit der Quelldaten ist sehr gering, da unverschlüsselte personenbezogene Daten lediglich in die zugriffsbeschränkte Datenbank von ANTICOVIS geladen werden. Nach Pseudonymisierung, die aus Sekundärnutzer:innen-Sicht einer Anonymisierung nahe kommt, wird die Verarbeitungshäufigkeit aufgrund der Entkoppelung von identifizierenden Merkmalen und weiterverarbeiteter Informationen nicht mehr als wesentlich für die Eintrittswahrscheinlichkeit eines schädigenden Ereignisses erachtet.
 => Insgesamt wird die Eintrittswahrscheinlichkeit als geringfügig erachtet.
 => Risikoschwereeinschätzung: Es handelt sich prinzipiell um eine Verarbeitung sensibler personenbezogener Daten, deren Risikoschwere gemäß obiger Definition als geringfügig bis überschaubar einzuschätzen ist.
 
@@ -104,15 +105,20 @@ _Definition Hohes Risiko:_
 Bei einer Datenschutzverletzung ohne Risiko muss demnach die Datenschutzaufsichtsbehörde nicht informiert werden.
 Ein Verzeichnis der Verarbeitungstätigkeiten ist entsprechend nicht zu erstellen. Dennoch wird dies im Rahmen des ANTICOVIS-Projekts aufgrund der Lehr- bzw. Lernzwecke durchgeführt und ist unter [GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/%C3%9Cbersicht-GitHub-Repository) sowie dokumentiert im [ANTICOVIS Wiki](https://github.com/Fuenfgeld/DMA2023TeamB/wiki) einsehbar.
 
-
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
-Ebenfalls ist zu betonten, dass aufgrund der Lehr- und Lernzwecke die Quelldaten als CSV-Dateien im GitHub Repository hinterlegt sind. Dies wird speziell beim ANTICOVIS-Projekt damit begründet, dass die Daten ohnehin in den GitHub Repositories des Moduls öffentlich zugänglich sind und primär edukativer, weil synthetischer Natur sind. Generell ist bei reellen Daten natürlich zu beachten, diese nicht öffentlich ohne ausreichenden Zugriffsschutz auf personenidentifizierende Merkmale im GitHub Repository des Projekts zur Verfügung zu stellen.
-Dennoch ist die Schlüsselliste der Pseudonymisierung der Patienten-ID lediglich im SharedDrive hinterlegt, was dem Zugriffsschutz auch reeller Patient:innendateninformationen entsprechen soll.
+**Ergänzende Einschätzungen und Erklärungen**
+Es ist zu betonten, dass aufgrund der Lehr- und Lernzwecke die Quelldaten als CSV-Dateien im GitHub Repository hinterlegt sind. Dies wird speziell beim ANTICOVIS-Projekt damit begründet, dass die Daten ohnehin in den GitHub Repositories des Moduls öffentlich zugänglich sind und primär edukativer, insbesondere aber auch synthetischer Natur sind. Generell ist bei reellen Daten selbstverständlich zu beachten, diese nicht öffentlich ohne ausreichenden Zugriffsschutz auf personenidentifizierende Merkmale im GitHub Repository des Projekts zur Verfügung zu stellen.
+Die Schlüsselliste der Pseudonymisierung der Patienten-ID ist jedoch explizit im SharedDrive hinterlegt, was dem Zugriffsschutz korrespondierender reeller Patient:innendateninformationen entsprechen soll.
 Neben den im GitHub Repository hinterlegten Codes für Quelldatenbank, Datawarehouse und Analyse sind die Datenbankdateien lediglich im SharedDrive Ordner des Projekts hinterlegt.
 
 #### 4.2.2. Schutzmaßnahmen
-Es sind keine weiteren Schutzmaßnahmen erforderlich.
+Als wesentliche unternommene Schutzmaßnahmen, das Risiko eines Schadens für betroffene Patient:innen möglichst gering zu halten, sind insbesondere zu nennen: Minimierung einer Diskriminierungsmöglichkeit durch Eliminierung von Gesundheits- und Krankenversicherungsinformationen mit Ausnahme von Codes für Symptome und Prozeduren sowie Medikation der Patient:innen. Minimierung des Risikos eines Identitätsdiebstahls oder -betrugs mittels
+
+* Diskriminierung: allenfalls bezüglich Gesundheitsinformationen und Krankenversicherungsinformationen (z.B. Patient:innen können sich nur Basis-Versorgungspläne finanziell leisten).
+    * Identitätsdiebstahl oder -betrug: Dies ist in jedem Fall ein ernst zu nehmender Punkt, der auch bezüglich der internen Quelldaten von ANTICOVIS zu beachten ist.
+    * Finanzieller Verlust: nicht zutreffend
+    * Rufschädigung: nicht zutreffend
+    * Verlust der Vertraulichkeit oder Kontrollmöglichkeit von Daten, die dem Berufsgeheimnis unterliegen, von Gesundheitsdaten oder Profiling-Daten (vgl. Art. 4 Abs. 4 DSGVO): zutreffend und zentrales Risiko der internen Quelldaten.
+
 
 ### 4.3. Bewertung der Notwendigkeit und Verhältnismäßigkeit der Verarbeitungsvorgänge in Bezug auf den Zweck
 
