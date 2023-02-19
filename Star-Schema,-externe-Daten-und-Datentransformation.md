@@ -1,4 +1,4 @@
-## Transformation der Datentypen der Mapping-Tabellen des Data Warehouses
+## Transformation der Datentypen der Mapping-Tabellen des DataWarehouses
 Die folgenden Datentypen sind im Synthea Data Dictionary hinterlegt. Nach Sichtung der Werte der Attribute haben wir uns teilweise um Anpassung dieser Werte für unsere Datenbank entschieden (bezüglich SQL-Datenbank siehe [dort](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/SQL-Datenbank-und-Datenbankschema). Diese Transformation wurde für eine weitere Implementierung der Quelldaten von der Datenbank in das ANTICOVIS Data Warehouse beibehalten.
 Unter Anderem umfassen diese:
 
@@ -30,28 +30,25 @@ Im Einzelnen sind die Mapping-Tabellen wie folgt benannt und unter entsprechende
 
 In die zentrale Faktentabelle werden externe Graduierungs- und Klassifizierungsdaten als jeweilige Spalten integriert, um eine einfache Zuordnung der Symptom- und Prozedurencodes sowie der Medikationsklassen zu ermöglichen. Der Bedeutungshintergrund dieser Graduierung und Klassifizierung wird nicht direkt in das Data Warehouse geladen. Hintergrund ist die Absicht einer Entkoppelung von klinischer Wertung der Daten und dem Datensatz an sich, um mögliche Sekundärbetrachter:innen, welche mittels Rückverfolgung der Daten eine rasche Information über z.B. Schwere der Erkrankung einer Patient:in erhalten wollen, bei öffentlicher Zugänglichkeit des Data Warehouses eine sinnhafte isolierte Information deutlich zu erschweren und somit die Patient:innensicherheit zu erhöhen.
 
+---
 ## Externe Daten
 
 ### Graduierung des Covid 19-Erkrankungsschweregrades
 
 Aus den Quelldaten gehen Symptome und Prozeduren hervor, die bei Covid 19-Erkrankung bei den Patient:innen dokumentiert wurden. Dennoch fehlt hier eine Einteilung in Schweregrade, sodass externe Daten, die in Form einer Literaturrecherche identifiziert wurden, zur Unterteilung der in den Quelldaten angegebenen Codes herangezogen werden mussten.
-Es erfolgte daher eine Einteilung der Symptome und Prozeduren bei Covid 19-Erkrankung nach folgender Schweregradeinstufung nach SNOMED-CT Codes, die in den Quelldaten der Tabellen _procedures_, _conditions_ und _devices_ aufgeführt sind.
+Es erfolgte daher eine Einteilung der Symptome und Prozeduren bei Covid 19-Erkrankung nach folgender Schweregradeinstufung nach SNOMED-CT Codes, die in den Quelldaten der Tabellen [d_procedures](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_procedures%22), [d_conditions](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_conditions%22) und [d_devices](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensiontabelle-%22d_devices%22) aufgeführt sind. Untenstehend ist eine Auflistung der Einteilung zu finden. Zu jeder der Schweregrade sind zudem die zugehörigen SNOMED-CT-Codes aus den jeweiligen Quelldatenbank-Tabellen bzw. Dimensionstabellen aufgelistet.
 
-| Ziffer | Schweregrad / Einteilung |
-| -- | -- |
-| 0 |  nicht Covid 19-relevant**| 
-| 1 | mild |
-| 2 | moderat |
-| 3 | schwer |
-| 4 | sehr schwer|
-| 5 | kritisch |
-| 6 | Covid 19*** |
+| Ziffer | Schweregrad / Einteilung | SNOMED-CT Codes | Beispiel
+| -- | -- | -- | --
+| 1 | mild | 386661006, 25064002, 36955009, 267102003, 261352009 | Sore throat symptom (finding)
+| 2 | moderat | 43724002, 49727002, 267060006, 84229001, 57676002, 68962001, 68235000, 422587007, 249497008 | Joint pain (finding)
+| 3 | schwer | 234466008, 132281000119108, 267036007, 233604007, 56018004, 371908008 | Oxygen administration by mask (procedure)
+| 4 | sehr schwer| 706870000, 66857006, 389087006, 86175003, 40095003, 271825005, 112798008, 433112001, 431182000 | Placing subject in prone position (procedure)
+| 5 | kritisch | 67782005, 65710008, 84114007, 770349000, 76571007, 36965003, 449071006, 26763009, 180325003, 302497006 | Sepsis caused by virus (disorder)
+| 0 | nicht Covid 19-relevant**| alle anderen Codes mit Ausnahme von 840539006 (kodiert Covid 19-Erkrankung) |
 
 ** Die Angabe der Ziffer "0" für nicht Covid 19-relevante Codes ist erforderlich, um eine Differenzierung zu den Codes der Schweregrade durchzuführen, da die oben aufgeführten Tabellen entsprechend alle zu den Patient:innen dokumentierten Codes umfassen, hinter denen Informationen unabhängig von einer Aussage zum Schweregrad der Covid 19-Erkrankung der jeweiligen Patient:innen vorliegen.
 
-*** Die Angabe von Covid 19 als Code wurde in der Graduierungstabelle außerhalb der Einteilung nach tatsächlichen Schweregraden mit aufgeführt, um eine Vereinfachung der Datenanalyse sicherzustellen, da Covid 19 in den Codes der oben genannten Tabellen ebenfalls kodiert ist.
-
-Eine [genaue Dokumentation der Graduierung](**XXXXXXXXXXXXXXXXXXXXXX**) und der zugrundeliegenden Codes ist in unserem Repositorium separat zum ANTICOVIS Wiki hinterlegt.
 
 **Quellen der Graduierungsinformation und Synopsis:**
 * Centers for Disease Control and Prevention. (2022). CDC Science Brief: Evidence used to update the list of underlying medical conditions that increase a person's risk of severe illness from COVID-19. Updated Feb. 15. https://www.cdc.gov/coronavirus/2019-ncov/science/science-briefs/underlying-evidence-table.html.
@@ -62,33 +59,23 @@ Eine [genaue Dokumentation der Graduierung](**XXXXXXXXXXXXXXXXXXXXXX**) und der 
 * Gold, J.A.W., Wong, K.K., Szablewskiet, C.M., Patel, P.R., Rossaw, J., da Silva, J., …Jackson, B.R. (2020). Characteristics and Clinical Outcomes of Adult Patients Hospitalized with COVID-19 - Georgia, March 2020. MMWR Morb Mortal Wkly Rep. 2020. 69(18);545-550.
 * Lechien, J.R., Chiesa-Estomba, C.M., Place, S., Laethem, Y.V., Cabaraux, P., Mat, Q.,... COVID-19 Task Force of YO-IFOS. (2020). Clinical and epidemiological characteristics of 1,420 European patients with mild-to-moderate coronavirus disease. 2019. J Intern Med, 288(3):335-344. doi: 10.1111/joim.13089.
 * Zue, Z.Y., Jiang, M.D., Xu, P.P., Chen, W., Ni, Q.Q., Lu, G.N., Zhang, L.J. Coronavirus Disease 2019 (COVID-19): A Perspective from China. 2020. Radiology, 296(2):E15-E25. doi: 10.1148/radiol.2020200490.
-
-## ETL-Star-Schema
-Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt sich folgendes Star-Schema (inklusive Pseudonymisierungsvorgang):
-
-#### Bulleted
-
-![Star Schema Abbildung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_bullets_v2.jpg)
-
-#### Data Warehouse Star Schema
-
-![Data Warehouse Star Schema ](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_V2.jpg)
-
-
+---
 ### Klassifizierung der Medikation
 
 Um zu beurteilen, ob ein Medikament zu der Gruppe der Antikoagulantien gehört, waren externe Daten bzw eine Klassifizierung erforderlich, um die Stratifizierung für jede einzelne Patient:in so einfach wie möglich zu gestalten.
 Es erfolgte daher eine Einteilung der blutverdünnenden Medikamente (Antikoagulation) in drei verschiedene aufgeführte Klassen: Heparine, Thrombozytenaggregationshemmer und Vitamin K-Antagonisten. Weitere Medikamente, die nicht zu Antikoagulatien zählen, werden unter "Andere Medikation" geführt. Symptome und Prozeduren bei Covid 19-Erkrankung nach folgender Schweregradeinstufung nach SNOMED-CT Codes, die in den Quelldaten der Tabellen _procedures_, _conditions_ und _devices_ aufgeführt sind.
-Untenstehend ist eine Auflistung der Einteilung zu finden. Eine genaue Dokumentation der Medikationsklassifizierung](**XXXXXXXXXXXXXXXXXXXXXXX**) und der zugrundeliegenden Codes ist in unserem Repositorium separat zum ANTICOVIS Wiki hinterlegt.
+Untenstehend ist eine Auflistung der Einteilung zu finden. Zu jeder der o.g. drei Medikamentenklassen sind zudem die zugehörigen Rx Norm-Codes aus der Medikationstabelle der [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-medications) bzw. in der korrespondierenden [Dimensionstabelle](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22d_medications%22) aufgelistet.
 
-| Ziffer | Medikationsklasse |
-| -- | -- |
-| 1 | Heparin
-| 2 | Thrombozytenaggregationshemmer |
-| 3 | Vitamin K-Antagonist |
-| 0 | Andere Medikation |
+| Ziffer | Medikationsklasse | Rx Norm-Codes |  Beispiel
+| -- | -- | -- | --
+| 1 | Heparin | 854235, 854252, 854228 | Enoxaparin
+| 2 | Thrombozytenaggregationshemmer | 309362 | Clopidogrel
+| 3 | Vitamin K-Antagonist | 855332 | Warfarin
+| 0 | Andere Medikation | alle anderen Codes in [d_medications.code](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22d_medications%22) |
 
+**Quelle:**
 * Alquwaizani, M., Buckley, L., Adams, C., Fanikos, J. Anticoagulants: A Review of the Pharmacology, Dosing, and Complications  (2013). Curr Emerg Hosp Med Rep., 1(2), 83-97. doi: 10.1007/s40138-013-0014-6.
+---
 
 ## ETL-Star-Schema
 Entsprechend den oben benannten Extraktions- und Transformationsschritten ergibt sich folgendes Star-Schema (inklusive Pseudonymisierungsvorgang):
