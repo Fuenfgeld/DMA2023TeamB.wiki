@@ -1,6 +1,6 @@
-### Die erste Phase des ANTICOVIS-Projekts beschreibt die initiale Sichtung interner Quelldaten und darauf aufbauend die Formulierung von Forschungsfragen bzw. Hypothesen.
+**Die erste Phase des ANTICOVIS-Projekts beschreibt die initiale Sichtung interner Quelldaten und darauf aufbauend die Formulierung von Forschungsfragen bzw. Hypothesen.**
 
-**Das Kapitel "Initiation" ist daher in folgende Abschnitte gegliedert:**
+Das Kapitel "Initiation" ist daher in folgende Abschnitte gegliedert:
 
 * [Datengrundlage und Quellmodell intern erhobener Daten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datengrundlage-und-Quelldatenmodell-intern-erhobener-Daten)
     * [Konfiguration Tabelle careplans](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-careplans)
