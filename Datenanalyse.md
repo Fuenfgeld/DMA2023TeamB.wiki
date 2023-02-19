@@ -1,5 +1,5 @@
 ## Einleitung Datenanalyse
-Die Datenanalyse basiert auf dem ANTICOVIS Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/ETL_and_Implementing_DWH.ipynb), in welchem bereits die im [ANTICOVIS Star-Schema](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_v2.jpg) hinterlegten Tabellen geladen wurden.
+Die Datenanalyse basiert auf dem [ANTICOVIS Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Codes/ETL_and_Implementing_DWH.ipynb), in welchem bereits die im [ANTICOVIS Star-Schema](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/StarSchema_ANTICOVIS_v2.jpg) hinterlegten Tabellen geladen wurden.
 
 Zur Übersicht wird das Star-Schema hier nochmals aufgezeigt:
 
