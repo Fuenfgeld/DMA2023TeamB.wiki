@@ -73,7 +73,7 @@ _5) [Projektübersicht](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C
 ## [4.2. Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Ergebnisse)
 
 # [5. Projektübersichten](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C3%BCbersichten)
-## [5.1. Datenflussdiagramm](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenflussdiagramm)
-## [5.2. Übersicht GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/%C3%9Cbersicht-GitHub-Repository)
+## [5.1. Übersicht GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/%C3%9Cbersicht-GitHub-Repository)
+## [5.2. Visuelle Projektzusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Visuelle-Projektzusammenfassung)
 ## [5.3. Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/System-Umgebung)
 ## [5.4. Data Sharing, Access und Archivierung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Data-Sharing,-Access-und-Archivierung)
