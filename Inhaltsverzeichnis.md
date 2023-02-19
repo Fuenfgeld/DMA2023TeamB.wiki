@@ -1,4 +1,4 @@
-# Einleitende Worte zu Struktur und Inhalt des ANTICOVIS-Wikis:
+# Schnellzugriff auf phasenhafte Einteilung des ANTICOVIS-Projekts
 **Das ANTICOVIS-Wiki ist für eine intuitive Einsicht von Sekundärnutzer:innen und Interessierten gemäß unseres Vorgehens im Rahmen des Moduls Datenmanagement und Archivierung aufgebaut:**
 
 _1) [Initiationsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation):_
@@ -24,8 +24,9 @@ _5) [Projektübersicht](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Projekt%C
     unserer benutzten Methoden (Systemumgebung) erstellt werden. Ferner sind hier zentrale 
     Ausführungen zu Data Sharing, Access Management und Archivierung zu hinterlegen.
 
-Nachfolgend sind die einzelnen Wiki-Abschnitte in Form eines verlinkten Inhaltsverzeichnisses zur Übersicht aufgeführt:
+---
 
+# Komplettes verlinktes Verzeichnis der ANTICOVIS-Wiki Inhalte
 
 # [1. Initiation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation)
 ## [1.1. Erhobene Quelldaten und ER-Modell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Erhobene-Quelldaten)
