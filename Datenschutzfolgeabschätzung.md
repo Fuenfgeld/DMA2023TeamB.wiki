@@ -111,13 +111,10 @@ Die Schlüsselliste der Pseudonymisierung der Patienten-ID ist jedoch explizit i
 Neben den im GitHub Repository hinterlegten Codes für Quelldatenbank, Datawarehouse und Analyse sind die Datenbankdateien lediglich im SharedDrive Ordner des Projekts hinterlegt.
 
 #### 4.2.2. Schutzmaßnahmen
-Als wesentliche unternommene Schutzmaßnahmen, das Risiko eines Schadens für betroffene Patient:innen möglichst gering zu halten, sind insbesondere zu nennen: Minimierung einer Diskriminierungsmöglichkeit durch Eliminierung von Gesundheits- und Krankenversicherungsinformationen mit Ausnahme von Codes für Symptome und Prozeduren sowie Medikation der Patient:innen. Minimierung des Risikos eines Identitätsdiebstahls oder -betrugs mittels
-
-* Diskriminierung: allenfalls bezüglich Gesundheitsinformationen und Krankenversicherungsinformationen (z.B. Patient:innen können sich nur Basis-Versorgungspläne finanziell leisten).
-    * Identitätsdiebstahl oder -betrug: Dies ist in jedem Fall ein ernst zu nehmender Punkt, der auch bezüglich der internen Quelldaten von ANTICOVIS zu beachten ist.
-    * Finanzieller Verlust: nicht zutreffend
-    * Rufschädigung: nicht zutreffend
-    * Verlust der Vertraulichkeit oder Kontrollmöglichkeit von Daten, die dem Berufsgeheimnis unterliegen, von Gesundheitsdaten oder Profiling-Daten (vgl. Art. 4 Abs. 4 DSGVO): zutreffend und zentrales Risiko der internen Quelldaten.
+Als wesentliche unternommene Schutzmaßnahmen, das Risiko eines Schadens für betroffene Patient:innen möglichst gering zu halten, sind insbesondere zu nennen:
+* Minimierung einer Diskriminierungsmöglichkeit durch Eliminierung von Gesundheits- und Krankenversicherungsinformationen mit Ausnahme von Codes für Symptome und Prozeduren sowie Medikation der Patient:innen.
+* Minimierung des Risikos eines Identitätsdiebstahls oder -betrugs sowie des Risikos eines Vertraulichkeits- und Kontrollverlusts mittels Entfernen nicht für weitere Analyse erforderlicher personenidentifizierender Merkmale, insbesondere des Klarnamens, sowie nachfolgend Ersetzen des Pseudonyms (Pat-ID) durch eine willkürliche Kombination aus Buchstaben in Kleinschrift als neues Pseudonym. Dieses Pseudonym erhält (durch Fehlen einer rückführenden Verbindung durch Sekundärnutzer:innen aufgrund einer zugriffsgesicherten Lagerung als Schlüsselliste) dabei eine der Anonymisierung nahekommende Funktion für Sekundärnutzer:innen. Dieser Schritt ist gewährleistet im Rahmen der Erstellung des ANTICOVIS-Datawarehouses mittels [Python Random choice()](https://docs.python.org/3/library/random.html) Methode. Eine genauere Erkärung dieser Methode ist im [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan) sowie [hier](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation) hinterlegt.
+* Ferner ist das Missbrauchsinteresse, die Daten bestimmungswidrig zu nutzen, insbesondere verglichen mit dem unter o.g. Bedingungen erforderlichen Aufwand, diesen Schaden herbeizuführen unverhältnismäßig. Um ein Risiko eines Datenleaks im Rahmen einer Datenübertragung zu minimieren, wird die Verarbeitungshäufigkeit im Sinne einer Verarbeitung/Übertragung betroffener Daten möglichst gering gehalten. Zudem ist mittels Versionierung der Einträge im GitHub Repositorium und Wiki eine Änderung ebenjener durch Dritte leicht nachvollziehbar.
 
 
 ### 4.3. Bewertung der Notwendigkeit und Verhältnismäßigkeit der Verarbeitungsvorgänge in Bezug auf den Zweck
