@@ -10,7 +10,7 @@
     
     3.2. [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#32-datenverarbeitung)
 
-    3.3. [Datenauswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#33-datenauswertung-xxx-bearbeiten)
+    3.3. [Datenauswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#33-datenauswertung)
 
     3.4. [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan#34-datenspeicherung-und-datenzugriff)
 
