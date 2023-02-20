@@ -8,12 +8,12 @@ Unter Anderem umfassen diese:
     * d_medications.code
     * d_procedures.code
     * d_conditions_code
-    * f_erkrankungsverlauf (jeweilige Codes, Grading und Klassifikation)
+    * F_ANTICOVIS (jeweilige Codes, Grading und Klassifikation)
 * STRING -> Ebenso differenziert das Synthea Data Dictionary nicht zwischen VARCHAR oder CHAR. Hierdurch können aber die Kosten des Prozesses gesenkt werden. So haben wir an entsprechenden Stellen Änderungen vorgenommen. Betrifft:
     * d_devices.description
     * d_medications.description
     * d_procedures.description
-    * conditions.description
+    * d_conditions.description
 
 
 ## Transformation in Mapping-Tabellen
@@ -21,7 +21,7 @@ Unter Anderem umfassen diese:
 Aus den oben und im [vorgenannten Kapitel](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t) benannten Überlegungen und Vorhaben wurden somit **fünf Dimensions-Tabellen**, jeweils mit einem Primärschlüssel, sowie eine Faktentabelle (f_erkrankungsverlauf) mit lediglich Fremdschlüsseln, welche ihrerseits als Grundgesamtheit einen zusammengesetzten Schlüssel darstellen, formuliert.
 Im Einzelnen sind die Mapping-Tabellen wie folgt benannt und unter entsprechender Verlinkung im ANTICOVIS Wiki zu finden:
 
-* [Mapping-Faktentabelle "f_erkrankungsverlauf"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22f_erkrankungsverlauf%22)
+* [Mapping-Faktentabelle "F_ANTICOVIS"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Faktentabelle-%22F_ANTICOVIS%22)
 * [Mapping-Dimensionstabelle "d_patients"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensionstabelle-%22d_patients%22)
 * [Mapping-Dimensionstabelle "d_devices"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Dimensiontabelle-%22d_devices%22)
 * [Mapping-Dimensionstabelle "d_medications"](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Mapping-Tabelle-%22d_medications%22)
