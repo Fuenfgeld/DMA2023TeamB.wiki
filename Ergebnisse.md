@@ -48,7 +48,7 @@ Im untenstehenden Balkendiagramm sind mit Antikoagulation behandelte und unbehan
 > **Hypothese 1 kann somit widerlegt werden.**
 
 Ein möglicher Grund für dieses Ergebnis kann das synthetische Naturell der Quelldaten darstellen, welches keine natürlichen bzw. physiologischen und biopathologischen Beziehungsgefüge widerspiegelt, sondern lediglich Daten artifiziell generiert.
-Ein weitere Grund für dieses Ergebnis könnte sein, dass - wie oben beschrieben - die Patient:innen mit Antikoagulation signifikant älter sind und deutlich mehr Komorbiditäten haben könnten als unbehandelte Patient:innen. Komorbiditäten werden als relevanter Faktor für die Covid 19-Erkrankungsschwere erachtet. Leider lässt sich der Grad und die Art der Komorbiditäten für die Patient:innen nicht aus den Quelldaten gewinnen bzw. diese Begründung daher nicht verifizieren.
+Ein weitere Grund für dieses Ergebnis könnte sein, dass - wie oben beschrieben - die Patient:innen mit Antikoagulation signifikant älter sind und deutlich mehr Komorbiditäten haben könnten als unbehandelte Patient:innen. Komorbiditäten werden als relevanter Faktor für die Covid 19-Erkrankungsschwere erachtet. Leider lässt sich der Grad und die Art der Komorbiditäten für die Patient:innen nicht aus den Quelldaten gewinnen bzw. diese Begründung daher nicht verifizieren. 
 
 ---
 ## **Hypothese 2:** Heparinderivate sind mit einem besseren klinischen Covid 19-Verlauf als andere Antikoagulantien assoziiert.
