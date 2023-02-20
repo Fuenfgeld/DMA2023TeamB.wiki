@@ -23,12 +23,12 @@ Blutverdünnende Medikamente werden eingesetzt, um die Bildung von Blutgerinnsel
 * Es liegt eine Geschlechterverteilung von 430 Männern zu 435 Frauen vor. Dies entspricht einer gleichmäßigen Geschlechterverteilung (p-Wert 0,139).
 * Die Geschlechterverteilung zwischen mit blutverdünnenden Medikamenten behandelten Patient:innen versus nicht behandelten Patient:innen ist vergleichbar.
 
-![Geschlechterverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Geschlechtsverteilung_Covid19.png)
+![Geschlechterverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Geschlechtsverteilung_Covid19.png)
 
 ### Altersverteilung der Covid 19-Patient:innen
 * Die Altersverteilung unbehandelter Covid 19-Patient:innen zeigt Populationsspitzen in eher jüngeren Jahren, betont um das 15.-35. Lebensjahr. Insgesamt spiegelt sich, wie auch aus der Geschlechterverteilung oben, wider, dass die Anzahl unbehandelter Patient:innen deutlich größer ist, als die der behandelten Patient:innen. Schaut man sich die im Histogramm überlagerten behandelten Patient:innen an, so werden Populationsspitzen eher um das 50.-75. Lebensjahr verortet. Dieser Unterschied in der Altersverteilung zwischen behandelten und unbehandelten Patient:innen ist mit p < 0,05 signifikant.
 
-![Altersverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Altersverteilung_Covid19.png)
+![Altersverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Altersverteilung_Covid19.png)
 
 Ein Grund für den signifikanten Unterschied kann einerseits die große Differenz in der Anzahl behandelter versus nicht behandelter Patient:innen liegen. Andererseits - und hier gilt es zu beachten, dass explizit mit "behandelt" solche Patient:innen unter Antikoagulation selektiert wurden - ist aufgrund vieler Komorbiditäten die Behandlung mit blutverdünnenden Medikamenten im Alter deutlich häufiger als in jungen Jahren. Leider lässt der Quelldatensatz zu den Komorbiditäten der Patient:innen keine entsprechende Auswertung zur Verifizierung dieser Vermutung zu.
 
@@ -40,7 +40,7 @@ Die Schwere des Erkrankungverlaufs wurde nach einem Grading-System bestimmt, unt
 
 Im untenstehenden Balkendiagramm sind mit Antikoagulation behandelte und unbehandelte Patient:innen nach Schweregradeinteilung aufgelistet.
 
-![Verteilung Schweregrade](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Covid19_Schweregrad_Behandlungsstatus.png)
+![Verteilung Schweregrade](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Covid19_Schweregrad_Behandlungsstatus.png)
 
 * Es fällt hierbei auf, dass insgesamt leichte Schweregrade häufiger waren als ein schwerer Erkrankungsverlauf.** Dies gibt die in der Literatur beschriebenen Häufigkeiten wieder.
 * Schlüsselt man nun die Schweregradeinteilung nach Patient:innen mit blutverdünnender Medikation versus keine blutverdünnende Medikation auf, kann ein signifikanter Unterschied (p < 0,05) zwischen diesen beiden Gruppen festgestellt werden: In der fiktiven Population weisen Patient:innen mit blutverdünnender Medikation eine signifikant höhere Erkrankungsschwere auf.
@@ -56,7 +56,7 @@ Ein weitere Grund für dieses Ergebnis könnte sein, dass - wie oben beschrieben
 Unter den betrachteten Antikoagulantien sind (1) Heparinderivate, (2) Vitamin K-Antagonisten und (3) Thrombozytenaggregationshemmer zu nennen. Anbei folgt eine Heatmap des Schweregrads einer Covid 19-Erkrankung in Abhängigkeit von der Art der Antikoagulation (1-3) bzw. ohne Antikoagulation (0).
 Mittels Farbkodierung ist der Schweregrad der Covid-Erkrankung dargestellt. Zunächst sieht man eindeutig den zuvor beschriebenen signifikant leichteren Schweregrad bei unbehandelten Patient:innen (hier unter "0") durch hellere bzw. Türkisfarbtöne.
 
-![Heatmap Schweregrad vs. Antikoagulation](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Covid19_Schweregrad_Behandlungsstatus.png)
+![Heatmap Schweregrad vs. Antikoagulation](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Heatmap_Antikoagulation_Schweregrad_Covid19.png)
 
 Auf die behandelten Patient:innen unter "1", "2" und "3" blickend, konnte festgestellt werden:
 
