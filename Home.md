@@ -8,8 +8,13 @@
 
 Dieses Wiki dient als Dokumentation der Datenverwaltung sowie des Projektverlaufes.
 
+Das Projekt orientiert sich an der Data Roadmap nach Briney et al., welche 2015 im Buch "Data Management for Researchers" erstmals vorgestellt wurde. Sie beschreibt den Lebenszyklus der Daten, beginnend von der [Planung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Organisation) über [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung) und [-auswertung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenauswertung), lässt dabei die zunehmend wichtiger werdenden Aspekte einer [Langzeitaufbewahrung und Nachnutzbarkeit](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Data-Sharing,-Access-und-Archivierung) nicht außer acht. Diese Elemente sind in unserem Wiki, wie nachfolgend diskutiert, nachvollziehbar dokumentiert.
+
+![Data Roadmap](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Data_Roadmap_Briney.png)
+
 ## Struktur und Inhalt des ANTICOVIS-Wikis:
-Das ANTICOVIS-Wiki ist für eine intuitive Einsicht von Sekundärnutzer:innen und Interessierten gemäß unseres Vorgehens im Rahmen des Moduls Datenmanagement und Archivierung aufgebaut:
+
+Orientierend an der Data Roadmap nach Briney et al., ist das ANTICOVIS-Wiki für eine intuitive Einsicht von Sekundärnutzer:innen und Interessierten gemäß unseres Vorgehens im Rahmen des Moduls Datenmanagement und Archivierung aufgebaut:
 
 1) [Initiationsphase](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation): Beschreibt unsere initiale interne Quelldatensichtung und darauf basierende Formulierung von Forschungsfrage bzw. Hypothesen.
 
