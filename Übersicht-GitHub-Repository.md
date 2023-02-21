@@ -13,6 +13,8 @@ Diese Seite dient der Übersicht und einfachen Nachverfolgung der im GitHub-Repo
 **3. Darstellungen**
 > Visualisierungen und Schemata, die in den o.g. Skripten sowie im ANTICOVIS-Wiki zur Dokumentation des Projektes herangezogen werden.
 * [Visuelle Projektzusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ANTICOVIS%20Projekt%C3%BCbersicht.jpg)
+* [Data Roadmap nach Briney](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Data_Roadmap_Briney.png)
+    * [Colorierte Fassung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Data_Roadmap_Briney_coloured.png)
 * [ER-Modell aller Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ER_Modell_alle_Quelldaten.jpg)
 * [ER-Modell selektierte Quelldaten (Quelldatenbank ANTICOVIS)](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ER_Modell_selektierte_Quelldaten_v2.jpg)
 * [ETL-Schemadarstellung von ANTICOVIS](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/ETL_Schema_ANTICOVIS.jpg)
