@@ -1,11 +1,29 @@
 ## Archivierung des Projekts
 
+> Daten sollen langfristig und unabhängig vom Datenerzeuger zugänglich, nachnutzbar und nachprüfbar sein.
+
+Ziel des Projektes ist im Sinne der Data Roadmap nach Briney et al. neben der Datenerhebung, -bearbeitung und -auswertung auch eine langfristige Zugänglichkeit und Nachnutzbarkeit der Daten zu gewährleisten.
+
+![Data Roadmap](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Darstellungen/Data_Roadmap_Briney_coloured.png?raw=true)
+Nach: Briney et al. 2015. Data Management for Researchers: Organize, maintain and share your data for research success.
+
 ### GitHub
 
 Die Archivierung des Projekts, inklusive der Daten und der Skripte erfolgt auf der GitHub Plattform im [GitHub Repositorium](https://github.com/Fuenfgeld/DMA2023TeamB) und [Wiki](https://github.com/Fuenfgeld/DMA2023TeamB/wiki) des ANTICOVIS-Projekts, die eine Versionierung der gesamten Projektdokumentation ermöglicht. Dies erleichtert die Nachverfolgbarkeit - einerseits bei intentionell schadhaften Änderungen durch Sekundärnutzer:innen, andererseits bei Wunsch der Reproduzierbarkeit und Nachvollziehbarkeit von Datenverarbeitung und -analyse durch ebenjene.
 Wie bereits ausführlich in der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung) diskutiert, werden die [Synthea Quelldateien für den Covid 19-Datensatz](https://github.com/Fuenfgeld/DMA2023TeamB/tree/main/CSV_Data) aus edukativen Gründen vor dem Hintergrund einer synthetischen Population (ohne Bezug zu realen Personen) ebenfalls im GitHub Repositorium des Projekts öffentlich zur Verfügung gestellt und erfahren keine Zugriffsrestriktion. Das Repositorium des Projekts wird auf GitHub nach Abschluss unter einer Creative Commons lizensiert. Die Synthea Quelldaten selbst sind unter einer Apache License 2.0 lizensiert.
 
-### Zudem erfüllt das Projekt durch seiner Nutzung von GitHub (s. oben) sowie nach Abschluss zusätzlich von Dryad (s. unten) die "FAIR"-Kriterien. 
+### Zudem erfüllt das Projekt durch seiner Nutzung von GitHub (s. oben) sowie nach Abschluss zusätzlich von Dryad (s. unten) die "FAIR"-Kriterien.
+
+**Durch FAIRes Datenmanagement werden unsere Daten**
+* effizienter managebar und prozessierbar
+* wissenschaftlich verständlich und nachvollziehbar
+* referenzierbar
+* unabhängig von der Erzeugersoftware
+* leichter gefunden
+* nutzbar für Folgeprojekte und Fragestellungen
+
+Im Folgenden sind die FAIR-Kriterien im Einzelnen mit Bezug zu unserem Projekt aufgeführt:
+
 ### 1. Findable - Auffindbar: 
 GitHub ermöglicht es, Daten und Analysen auf einfache und effiziente Weise zu organisieren und zu verwalten. Durch die Verwendung von Repository-Labels und einer gut strukturierten Ordnerstruktur kann sichergestellt werden, dass die hinterlegten Daten und Analysen leicht zu finden sind. Durch die Verwendung von indexierten Schlagworten wie beispielweise DataWarehouse (DWH) oder SNOWMET-CT werden auch die Anforderungen an Suchmaschinenoptimierung (SEO) erfüllt. (Meta-)Daten erhalten ferner eine global eindeutige und dauerhafte Kennung (ID) und werden mit Verweisen auf Codes und anderen korrespondierenden Daten sowie mittels einer durchsuchbaren Ressource indexiert. Das Projekt stellt neben GitHub (Meta-)Daten auf Dryad mittels einer DOI als dauerhafter identifizierender Nummer bei Veröffentlichung nach Projektabschluss bereit.
 
