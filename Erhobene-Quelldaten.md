@@ -15,7 +15,7 @@ Die Quelldatensätze liegen im CSV Format vor und umfassen die Erkrankungen
 # Struktur des COVID-19 CSV Quelldatensatzes
 
 Die Struktur des COVID-19 Quelldatensatzes ist im Folgenden aufgeführt.
-Es werden Patient:innen gelistet, denen Fälle (Encounter) mit jewweiligen Symptomen, Medikation und Prozeduren zugeordnet werden können. Zudem existiert eine mit Patient:innen verlinkte Auflistung der jeweiligen Versicherer, die einen bestimmten Betrag der entstandenen Kosten übernehmen. Items, die in einem Fall Anwendung finden, haben eine Preiszuweisung. Zudem existieren Daten zu Leistungserbringern (Ärzt:innendaten) in der Tabelle "Providers".
+Es werden Patient:innen gelistet, denen Fälle (Encounter) mit jeweiligen Symptomen, Medikation und Prozeduren zugeordnet werden können. Zudem existiert eine mit Patient:innen verlinkte Auflistung der jeweiligen Versicherer, die einen bestimmten Betrag der entstandenen Kosten übernehmen. Items, die in einem Fall Anwendung finden, haben eine Preiszuweisung. Zudem existieren Daten zu Leistungserbringern (Ärzt:innendaten) in der Tabelle "Providers".
 
 In der untenstehenden Tabelle ist eine Übersicht der Quelldatentabellen pro Erkrankung mit Verlinkung zu der in unserem Wiki einzeln aufgeführten Tabellen dargestellt.
 Die einzelnen Tabellen werden basierend auf dem von Synthea bereitgestellten [CSV File Data Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) gelistet. Wir haben die im Synthea Data Dictionary gemachten Angaben mit dem Quelldatensatz verglichen und Diskordanzen entsprechend erläutert.
