@@ -265,8 +265,10 @@ Alle Daten werden verfügbar gemacht. Es bestehen jedoch unterschiedliche Zugrif
 Ferner wurde von letzterer die nieder-"sensitive" Datenebene pseudonymisierter Daten differenziert. Daten dieser Ebene sind öffentlich zugänglich und im Rahmen einer Datenbankdatei des DataWarehouses in einem öffentlichen GoogleDrive zugänglich.
 Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das öffentliche GitHub-Repositorium [Fuenfgeld/DMA2023TeamB](https://github.com/Fuenfgeld/DMA2023TeamB).
 
-Lizenztyp: Apache License 2.0
-Urheberrechte: synthetichealth/Synthea
+Es ist zwischen der Datenlizenz und Codelizenz in diesem Projekt zu unterscheiden. Während die Daten vom synthetischen Patient:innengenerator Synthea stammen, wurden die Codes unter Hilfestellung des Modulleiters Maximilian Fünfgeld durch die Projektdurchführenden verfasst und wird unter einer eigenen Lizenz geführt:
+
+Datenlizenz: Apache License 2.0; Urheberrechte: synthetichealth/Synthea
+Codelizenz: GNU General Public License 3; Urheberrechte: DMA2023TeamB
 
 
 ****Langzeitarchivierung****
