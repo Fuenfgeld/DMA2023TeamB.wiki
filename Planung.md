@@ -1,6 +1,6 @@
 **Die erste Phase des ANTICOVIS-Projekts beschreibt die initiale Sichtung interner Quelldaten und darauf aufbauend die Formulierung von Forschungsfragen bzw. Hypothesen.**
 
-Das Kapitel "Initiation" ist daher in folgende Abschnitte gegliedert:
+Das Kapitel "Planung" ist daher in folgende Abschnitte gegliedert:
 
 * [Erhobene Quelldaten und ER-Modell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Erhobene-Quelldaten)
     * [Konfiguration Tabelle careplans](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-careplans)
