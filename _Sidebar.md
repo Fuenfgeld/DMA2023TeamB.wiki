@@ -1,7 +1,11 @@
 ### **[Startseite ANTICOVIS Wiki](https://github.com/Fuenfgeld/DMA2023TeamB/wiki)**
 * [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Inhaltsverzeichnis)
 
-### **[Initiation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Initiation)**
+### **[Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)**
+
+### **[Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)**
+
+### **[Planung und Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Datenerhebung)**
 * [Erhobene Quelldaten und ER-Modell](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Erhobene-Quelldaten)
    * [Konfiguration Tabelle careplans](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-careplans)
    * [Konfiguration Tabelle conditions](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-conditions)
@@ -21,9 +25,7 @@
    * [Konfiguration Tabelle supplies](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Konfiguration-Tabelle-supplies)
 * [Fragestellung und Hypothesen](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Fragestellung-und-Hypothesen)
 
-### **[Planung und Organisation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Planung-und-Organisation)**
-* [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenmanagementplan)
-* [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)
+### **[Quelldatenverarbeitung und Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenverarbeitung-und-Datenbankerstellung)**
 * [SQL-Quelldatenbank und Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/SQL-Datenbank-und-Datenbankschema)
    * [Quelldatenbanktabelle conditions](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-conditions)
    * [Quelldatenbanktabelle devices](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-devices)
@@ -31,7 +33,7 @@
    * [Quelldatenbanktabelle patients](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-patients)
    * [Quelldatenbanktabelle procedures](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Quelldatenbanktabelle-procedures)
 
-### **[Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenverarbeitung)**
+### **[ETL-Prozess und Data Warehouse-Erstellung](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess-und-Data-Warehouse-Erstellung)**
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/ETL-Prozess)
    * [Präliminäre Datenexploration und Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Pr%C3%A4limin%C3%A4re-Datenexploration-und-Datenqualit%C3%A4t)
    * [Star-Schema, externe Daten und Datentransformation](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Star-Schema,-externe-Daten-und-Datentransformation)
