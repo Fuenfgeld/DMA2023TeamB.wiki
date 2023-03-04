@@ -1,4 +1,4 @@
-Die Datenverarbeitungsphase umfasste den ETL-Prozess des ANTICOVIS-Projekts.
+Diese datenverarbeitende Phase umfasste den ETL-Prozess sowie die Erstellung des Data Warehouses des ANTICOVIS-Projekts.
 
 Die in die zuvor in die ANTICOVIS Quelldatenbank geladenen Daten wurden weiter exploriert und hinsichtlich ihrer Datenqualität analysiert. Es wurde sich dabei auf die für unsere Hypothesenbeantwortung relevanten Quelldaten (COVID-19 Datensatz) sowie darin entsprechende Tabellen konzentriert.
 Neben dem Verfassen eines Star-Schemas und Mapping-Tabellen ist in diesem Wiki-Kapitel auch die Implementation der Daten in das ANTICOVIS Data Warehouse beschrieben.
