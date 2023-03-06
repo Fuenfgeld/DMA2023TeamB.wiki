@@ -46,7 +46,7 @@ Im untenstehenden Balkendiagramm sind mit Antikoagulation behandelte und unbehan
 
 ![Verteilung Schweregrade](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Covid19_Schweregrad_Behandlungsstatus.png)
 
-Siehe auch Codeblock für [Schweregrad von Covid Patient:innen nach Behandlungsstatus](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=gjmk0rMU_fD5&line=1&uniqifier=1).
+Siehe auch [Codeblock für Schweregrad von Covid Patient:innen nach Behandlungsstatus](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=gjmk0rMU_fD5&line=1&uniqifier=1).
 
 * Es fällt hierbei auf, dass insgesamt leichte Schweregrade häufiger waren als ein schwerer Erkrankungsverlauf.** Dies gibt die in der Literatur beschriebenen Häufigkeiten wieder.
 * Schlüsselt man nun die Schweregradeinteilung nach Patient:innen mit blutverdünnender Medikation versus keine blutverdünnende Medikation auf, kann ein signifikanter Unterschied (p < 0,05) zwischen diesen beiden Gruppen festgestellt werden: In der fiktiven Population weisen Patient:innen mit blutverdünnender Medikation eine signifikant höhere Erkrankungsschwere auf.
@@ -64,7 +64,7 @@ Mittels Farbkodierung ist der Schweregrad der Covid-Erkrankung dargestellt. Zun�
 
 ![Heatmap Schweregrad vs. Antikoagulation](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Heatmap_Antikoagulation_Schweregrad_Covid19.png)
 
-Siehe auch Codeblock für [Heatmap Schweregrad vs. Antikoagulation](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=HBmr9kmL7zRb&line=4&uniqifier=1).
+Siehe auch [Codeblock für Heatmap Schweregrad vs. Antikoagulation](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=HBmr9kmL7zRb&line=4&uniqifier=1).
 
 Auf die behandelten Patient:innen unter "1", "2" und "3" blickend, konnte festgestellt werden:
 
