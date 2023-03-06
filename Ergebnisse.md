@@ -10,7 +10,7 @@ Immunthrombose ist ein Zustand, bei dem Blutgerinnsel in kleinen Gefäßen des K
 
 Blutverdünnende Medikamente werden eingesetzt, um die Bildung von Blutgerinnseln zu verhindern und das Risiko von Thrombosen zu reduzieren. Diese Medikamente können bei der Behandlung von Covid 19-Patienten eingesetzt werden, insbesondere bei schwer erkrankten Patient:innen, um das Risiko einer Immunthrombose zu verringern. Die Verwendung von blutverdünnenden Medikamenten kann dazu beitragen, das Risiko einer Schädigung von Organen zu verringern und die Überlebenschancen zu verbessern.
 
- 
+> **Für jede Abbildung ist der Codeblock verlinkt. Es ist hier jedoch zu beachten, dass bei Sichtung bzw. Versuch des Nachvollziehens einzelner Codeblöcke das aufeinander aufbauende Prinzip des Codes gemäß Beschreibung im Wiki-Eintrag Datenanalyse im Unterkapitel [Schritte der Datenanalyse im ANTICOVIS-Skript](https://github.com/Fuenfgeld/DMA2023TeamB/wiki/Datenanalyse#schritte-der-datenanalyse-im-anticovis-skript) gilt.**
 
 ## Demographische Daten der Covid19-Population
 
@@ -21,14 +21,18 @@ Blutverdünnende Medikamente werden eingesetzt, um die Bildung von Blutgerinnsel
 
 ### Geschlechterverteilung der Covid 19-Patient:innen
 * Es liegt eine Geschlechterverteilung von 430 Männern zu 435 Frauen vor. Dies entspricht einer gleichmäßigen Geschlechterverteilung (p-Wert 0,139).
-* Die Geschlechterverteilung zwischen mit blutverdünnenden Medikamenten behandelten Patient:innen versus nicht behandelten Patient:innen ist [vergleichbar](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=gjmk0rMU_fD5&line=1&uniqifier=1).
+* Die Geschlechterverteilung zwischen mit blutverdünnenden Medikamenten behandelten Patient:innen versus nicht behandelten Patient:innen ist vergleichbar.
 
 ![Geschlechterverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Geschlechtsverteilung_Covid19.png)
+
+Siehe auch [Codeblock für Abbildung Geschlechterverteilung](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=gjmk0rMU_fD5&line=1&uniqifier=1).
 
 ### Altersverteilung der Covid 19-Patient:innen
 * Die Altersverteilung unbehandelter Covid 19-Patient:innen zeigt Populationsspitzen in eher jüngeren Jahren, betont um das 15.-35. Lebensjahr. Insgesamt spiegelt sich, wie auch aus der Geschlechterverteilung oben, wider, dass die Anzahl unbehandelter Patient:innen deutlich größer ist, als die der behandelten Patient:innen. Schaut man sich die im Histogramm überlagerten behandelten Patient:innen an, so werden Populationsspitzen eher um das 50.-75. Lebensjahr verortet. Dieser Unterschied in der Altersverteilung zwischen behandelten und unbehandelten Patient:innen ist mit p < 0,05 signifikant.
 
 ![Altersverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Altersverteilung_Covid19.png)
+
+Siehe auch [Codeblock für Abbildung Altersverteilung](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=vUqO_AIEhV9l&line=4&uniqifier=1).
 
 Ein Grund für den signifikanten Unterschied kann einerseits die große Differenz in der Anzahl behandelter versus nicht behandelter Patient:innen liegen. Andererseits - und hier gilt es zu beachten, dass explizit mit "behandelt" solche Patient:innen unter Antikoagulation selektiert wurden - ist aufgrund vieler Komorbiditäten die Behandlung mit blutverdünnenden Medikamenten im Alter deutlich häufiger als in jungen Jahren. Leider lässt der Quelldatensatz zu den Komorbiditäten der Patient:innen keine entsprechende Auswertung zur Verifizierung dieser Vermutung zu.
 
@@ -41,6 +45,8 @@ Die Schwere des Erkrankungverlaufs wurde nach einem Grading-System bestimmt, unt
 Im untenstehenden Balkendiagramm sind mit Antikoagulation behandelte und unbehandelte Patient:innen nach Schweregradeinteilung aufgelistet.
 
 ![Verteilung Schweregrade](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Covid19_Schweregrad_Behandlungsstatus.png)
+
+Siehe auch Codeblock für [Schweregrad von Covid Patient:innen nach Behandlungsstatus](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=gjmk0rMU_fD5&line=1&uniqifier=1).
 
 * Es fällt hierbei auf, dass insgesamt leichte Schweregrade häufiger waren als ein schwerer Erkrankungsverlauf.** Dies gibt die in der Literatur beschriebenen Häufigkeiten wieder.
 * Schlüsselt man nun die Schweregradeinteilung nach Patient:innen mit blutverdünnender Medikation versus keine blutverdünnende Medikation auf, kann ein signifikanter Unterschied (p < 0,05) zwischen diesen beiden Gruppen festgestellt werden: In der fiktiven Population weisen Patient:innen mit blutverdünnender Medikation eine signifikant höhere Erkrankungsschwere auf.
@@ -57,6 +63,8 @@ Unter den betrachteten Antikoagulantien sind (1) Heparinderivate, (2) Vitamin K-
 Mittels Farbkodierung ist der Schweregrad der Covid-Erkrankung dargestellt. Zunächst sieht man eindeutig den zuvor beschriebenen signifikant leichteren Schweregrad bei unbehandelten Patient:innen (hier unter "0") durch hellere bzw. Türkisfarbtöne.
 
 ![Heatmap Schweregrad vs. Antikoagulation](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Heatmap_Antikoagulation_Schweregrad_Covid19.png)
+
+Siehe auch Codeblock für [Heatmap Schweregrad vs. Antikoagulation](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=HBmr9kmL7zRb&line=4&uniqifier=1).
 
 Auf die behandelten Patient:innen unter "1", "2" und "3" blickend, konnte festgestellt werden:
 
