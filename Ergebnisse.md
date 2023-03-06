@@ -21,7 +21,7 @@ Blutverdünnende Medikamente werden eingesetzt, um die Bildung von Blutgerinnsel
 
 ### Geschlechterverteilung der Covid 19-Patient:innen
 * Es liegt eine Geschlechterverteilung von 430 Männern zu 435 Frauen vor. Dies entspricht einer gleichmäßigen Geschlechterverteilung (p-Wert 0,139).
-* Die Geschlechterverteilung zwischen mit blutverdünnenden Medikamenten behandelten Patient:innen versus nicht behandelten Patient:innen ist vergleichbar.
+* Die Geschlechterverteilung zwischen mit blutverdünnenden Medikamenten behandelten Patient:innen versus nicht behandelten Patient:innen ist [vergleichbar](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamB/blob/main/Codes/DWH_Analysis.ipynb#scrollTo=gjmk0rMU_fD5&line=1&uniqifier=1).
 
 ![Geschlechterverteilung](https://github.com/Fuenfgeld/DMA2023TeamB/blob/main/Ergebnisse/Geschlechtsverteilung_Covid19.png)
 
